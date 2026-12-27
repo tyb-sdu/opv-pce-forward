@@ -86,8 +86,8 @@ for i, (ax, model, title) in enumerate(
 
     stats = ax.text(
         0.031, 0.975,
-        f"N = {score['n']:,}\nRMSE = {score['rmse_pce_pp']:.3f}\nMAE = {score['mae_pce_pp']:.3f}"
-        f"\nR² = {score['r_squared']:.4f}\nPearson r = {score['pearson_r']:.4f}",
+        f"N = {score['n']:,}\nRMSE = {score['rmse_pce_pp']:.2f}\nMAE = {score['mae_pce_pp']:.2f}"
+        f"\nR² = {score['r_squared']:.2f}\nPearson r = {score['pearson_r']:.2f}",
         transform=ax.transAxes, ha="left", va="top", linespacing=1.06, fontsize=7.35,
         bbox=dict(boxstyle="round,pad=0.26,rounding_size=0.18",
                   facecolor="white", edgecolor="#9aa1a7", linewidth=0.65),

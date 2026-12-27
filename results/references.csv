@@ -348,3 +348,4 @@ p504,p504,R002,全新分子九块,LightGBM（Morgan）,原工艺与标记，推�
 p505,p505,R002,全新分子九块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,both6,results/tables/molecular/transfer/forward_diagnostics.csv,prediction
 p506,p506,R002,全新分子九块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,both7,results/tables/molecular/transfer/forward_diagnostics.csv,prediction
 p507,p507,R002,全新分子九块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,both8,results/tables/molecular/transfer/forward_diagnostics.csv,prediction
+p508,p508,S053,Chemprop 回归算法比较,Chemprop 128 维 + LightGBM,供体和受体各 128 维 Chemprop 向量、原工艺参数、聚合物标记,42,results/tables/molecular/chemprop_lightgbm/test_scores.csv,LightGBM

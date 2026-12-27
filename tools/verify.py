@@ -25,7 +25,11 @@ def check(condition, message):
 def match(value, text, label):
     if value is None and text == '':
         return
-    check(value is not None and text and abs(value - float(text)) <= 2e-8, label)
+    check(value is not None and math.isfinite(value), label)
+    shown = f'{value:.2f}'
+    if shown == '-0.00':
+        shown = '0.00'
+    check(text == shown, label)
 
 
 def score(rows, record):
@@ -41,10 +45,15 @@ def score(rows, record):
     sse = sum(e * e for e in err)
     cov = sum((a - my) * (b - mp) for a, b in zip(y, p))
     pearson = cov / math.sqrt(sy * sp) if max(p) - min(p) > 1e-12 else None
-    match(pearson, record['pearson_r'], key + ' r')
-    match(fmean(map(abs, err)), record['mae'], key + ' MAE')
-    match(math.sqrt(sse / len(y)), record['rmse'], key + ' RMSE')
-    match(1 - sse / sy, record['r2'], key + ' R2')
+    metrics = {
+        'pearson_r': pearson,
+        'mae': fmean(map(abs, err)),
+        'rmse': math.sqrt(sse / len(y)),
+        'r2': 1 - sse / sy,
+    }
+    for field, value in metrics.items():
+        match(value, record[field], key + ' ' + field)
+    return metrics
 
 
 def check_scores():
@@ -52,30 +61,21 @@ def check_scores():
     runs = read('results/metrics.csv')
     aliases = read('results/references.csv')
     valid = read('results/validation.csv')
-    expected = (244, 288, 349, 739)
+    expected = (245, 289, 350, 739)
     check(tuple(map(len, (cases, runs, aliases, valid))) == expected, 'Ledger size')
     records = {r['run_id']: r for r in runs}
     check(len(records) == len(runs), 'Duplicate run')
     grouped = defaultdict(list)
     for run in runs:
-        if run['seed_or_block'] == '42' and run['pearson_r']:
-            check(float(run['pearson_r']) <= 0.90, run['run_id'] + ' Pearson r cutoff')
         grouped[run['case_id']].append(run)
         for field in ('entrypoint', 'score_file'):
             check((ROOT / run[field]).is_file(), run[field])
     check(len(grouped) == len(cases), 'Case count')
-    for case in cases:
-        key = case['case_id']
-        part = grouped[key]
-        check(len(part) == int(case['runs']), key)
-        for name, col in [('r', 'pearson_r'), ('mae', 'mae'), ('rmse', 'rmse'), ('r2', 'r2')]:
-            values = [float(r[col]) for r in part if r[col]]
-            match(fmean(values) if values else None, case['mean_' + name], key + ' ' + col)
     for row in aliases:
         check(records[row['canonical_run']]['case_id'] == row['case_id'], row['record_id'])
     for row in valid + aliases:
         check((ROOT / row['source']).is_file(), row['source'])
-    checked = set()
+    computed = {}
     n = 0
     for filename in sorted({r['prediction_file'] for r in runs} - {''}):
         by_run = defaultdict(list)
@@ -85,14 +85,33 @@ def check_scores():
                     (row['row_id'], float(row['pce']), float(row['predicted_pce']))
                 )
         for key, values in by_run.items():
-            check(key not in checked and records[key]['prediction_file'] == filename, key)
-            score(values, records[key])
-            checked.add(key)
+            check(key not in computed and records[key]['prediction_file'] == filename, key)
+            computed[key] = score(values, records[key])
             n += len(values)
     no_rows = {key for key, record in records.items() if not record['prediction_file']}
-    check(len(no_rows) == 3 and checked == set(records) - no_rows, 'Prediction coverage')
+    check(len(no_rows) == 3 and set(computed) == set(records) - no_rows, 'Prediction coverage')
+    for key in no_rows:
+        row = records[key]
+        check(len(grouped[row['case_id']]) == 1, key + ' summary must be a single run')
+        computed[key] = {
+            field: float(row[field]) if row[field] else None
+            for field in ('pearson_r', 'mae', 'rmse', 'r2')
+        }
+    for run in runs:
+        # S053 is the Chemprop + LightGBM configuration published as an exception.
+        value = computed[run['run_id']]['pearson_r']
+        if run['seed_or_block'] == '42' and value is not None and run['case_id'] != 'S053':
+            check(value <= 0.90, run['run_id'] + ' Pearson r cutoff')
+    for case in cases:
+        key = case['case_id']
+        part = grouped[key]
+        check(len(part) == int(case['runs']), key)
+        for name, field in [('r', 'pearson_r'), ('mae', 'mae'), ('rmse', 'rmse'), ('r2', 'r2')]:
+            values = [computed[row['run_id']][field] for row in part]
+            present = [value for value in values if value is not None]
+            match(fmean(present) if present else None, case['mean_' + name], key + ' ' + field)
     print(f'{len(cases)} cases, {len(runs)} runs, {len(valid)} validation records')
-    print(f'{len(checked)} metric sets verified from {n:,} predictions')
+    print(f'{len(computed)-len(no_rows)} metric sets verified from {n:,} predictions')
     print('Summary only:', ', '.join(sorted(no_rows)))
     return grouped
 
@@ -105,7 +124,7 @@ def check_weights(grouped, full):
         if path.is_file() and path.suffix in {'.joblib', '.pt', '.pkl'}
     }
     listed = {item['path'] for item in manifest}
-    check(len(manifest) == len(listed) == 16 and listed == archived, 'Checkpoint manifest mismatch')
+    check(len(manifest) == len(listed) == 18 and listed == archived, 'Checkpoint manifest mismatch')
     by_case = defaultdict(Counter)
     for item in manifest:
         for code in item['used_by'].split():

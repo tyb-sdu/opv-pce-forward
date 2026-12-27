@@ -75,6 +75,21 @@ def check_graph(source, paths):
         variant = p.parent.name
         folder = variant.removeprefix('selected_')
         base = variant == 'base'
+        if variant == 'chemprop128_lightgbm':
+            frame = pd.read_pickle(source / 'process_and_flags.pkl')
+            with np.load(source / 'inputs_and_split.npz', allow_pickle=False) as split:
+                indices = split['b']
+                expected = split['y'][indices]
+            with np.load(source / 'chemprop_embeddings.npz', allow_pickle=False) as embeddings:
+                vectors = embeddings['test']
+            reference = pd.read_csv(ROOT / 'results/predictions/chemprop-lightgbm.csv.gz')
+            np.testing.assert_allclose(expected, reference['pce'], rtol=0, atol=1e-12)
+            context = bundle['context_transformer'].transform(frame.iloc[indices])
+            features = np.column_stack((context, vectors[:, bundle['embedding_columns_used']]))
+            matrix = pd.DataFrame(features, columns=bundle['feature_names'])
+            compare('Chemprop 128 + LightGBM', bundle['model'].predict(matrix), reference['predicted_pce'])
+            continue
+
         if 'unseen' in p.parts:
             ref = pd.read_csv(unseen / 'test_predictions.csv')
             frame = pd.read_pickle(unseen / 'context.pkl')

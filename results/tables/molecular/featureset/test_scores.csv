@@ -1,2 +1,2 @@
 model,test_n,validation_r,r,mae,selected,includes_roughness
-process_only_QMLACV_none,1461,0.8585916637422821,0.8818684915968478,1.5773968699420946,False,False
+process_only_QMLACV_none,1461,0.86,0.88,1.58,False,False

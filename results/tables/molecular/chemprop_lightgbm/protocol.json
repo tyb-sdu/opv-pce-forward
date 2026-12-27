@@ -1,0 +1,72 @@
+{
+  "train_n": 5841,
+  "test_n": 1461,
+  "split_seed": 42,
+  "embedding_dimensions_per_molecule": 128,
+  "retained_embedding_columns": 216,
+  "encoded_context_columns": 93,
+  "source_workbooks": [
+    {
+      "workbook": "OPV_database_b02_renormalized.xlsx",
+      "sha256": "97d88653ebe3a13f86ab968175de77ede7c2b960f94e77c36e843ea81210e138",
+      "records": 6265
+    },
+    {
+      "workbook": "2025.1-2026.7终.xlsx",
+      "sha256": "bf9f3aea1fbd9a4156f93a9f77e729cece3a62ddb86da34efa5ecf4b5dfc8f0b",
+      "records": 1037
+    }
+  ],
+  "sha256": {
+    "inputs_and_split.npz": "61d50d4fdf41657fe739fad0207faae1a7aeab68f144314b1a3f2ae4bfe311bd",
+    "chemprop_embeddings.npz": "828c1b9e7ea8af529dbf026152e6301fc6d4a92841f3b6df0aad8d764cc0a557",
+    "assignment_42.csv": "dbf5df79e5292c370182fa9f2327d3b415cf0ecbc9847daf565bd164b652ec9f",
+    "test_predictions.csv": "084c44b1428fe015ae7fc017d87667dc52314e8caa2c294fd0f7ce2487e94639",
+    "chemprop_extra_trees.joblib": "fcc738f9a45db086b4dab19e61eb48ddc3a1f99abfca3f7d8ec040c5bfe29e3e"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1"
+  },
+  "parameters": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 0.25,
+    "importance_type": "split",
+    "learning_rate": 0.025,
+    "max_depth": 6,
+    "min_child_samples": 25,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 260,
+    "n_jobs": 4,
+    "num_leaves": 42,
+    "objective": "regression",
+    "random_state": 42,
+    "reg_alpha": 0.35,
+    "reg_lambda": 6.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 1,
+    "max_bin": 63,
+    "force_col_wise": true,
+    "deterministic": true,
+    "verbosity": -1
+  },
+  "case_id": "S053",
+  "run_id": "p508",
+  "regressor": "LightGBM",
+  "encoder_was_reused": true,
+  "encoder_pretrained_on_external_data": false,
+  "encoder_epochs": 40,
+  "original_process_features": 9,
+  "polymer_flags": 2,
+  "test_predictions": "results/predictions/chemprop-lightgbm.csv.gz",
+  "feature_preprocessing": "Reuse the archived training-fitted process transformer and the original non-constant embedding columns."
+}

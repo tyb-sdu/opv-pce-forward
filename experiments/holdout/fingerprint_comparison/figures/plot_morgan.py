@@ -75,8 +75,8 @@ def draw_panel(ax, model, letter, observed, values, m):
     ax.scatter(observed, values, s=10.7, color=BLUE, alpha=0.52, linewidths=0, edgecolors="none", zorder=2)
     ax.plot([LOWER,XMAX], [LOWER,XMAX], color=RED, linestyle=(0,(4.1,2.4)), linewidth=1.15, zorder=3)
     text = ax.text(
-        0.030, 0.974, f"N = {m['n']:,}\nRMSE = {m['rmse_pce_pp']:.3f}\nMAE = {m['mae_pce_pp']:.3f}"
-        f"\nR² = {m['r_squared']:.4f}\nPearson r = {m['pearson_r']:.4f}",
+        0.030, 0.974, f"N = {m['n']:,}\nRMSE = {m['rmse_pce_pp']:.2f}\nMAE = {m['mae_pce_pp']:.2f}"
+        f"\nR² = {m['r_squared']:.2f}\nPearson r = {m['pearson_r']:.2f}",
         transform=ax.transAxes, ha="left", va="top", linespacing=1.03, fontsize=8.1,
         bbox=dict(boxstyle="round,pad=0.26,rounding_size=0.18", facecolor="white",
                   edgecolor="#9aa1a7", linewidth=.75), zorder=5,

@@ -26,8 +26,8 @@
   "frozen_config_sha256": "5cd756c25d57794235681816f41fe12d709e0e588b7678b1ab6efd5130ed298a",
   "original_reference": {
     "GBRT_original_Morgan": {
-      "old_r": 0.7983647347279849,
-      "old_mae": 2.438073434494911
+      "old_r": 0.80,
+      "old_mae": 2.44
     }
   }
 }
