@@ -61,7 +61,7 @@ def check_scores():
     runs = read('results/metrics.csv')
     aliases = read('results/references.csv')
     valid = read('results/validation.csv')
-    expected = (245, 289, 350, 739)
+    expected = (240, 284, 345, 729)
     check(tuple(map(len, (cases, runs, aliases, valid))) == expected, 'Ledger size')
     records = {r['run_id']: r for r in runs}
     check(len(records) == len(runs), 'Duplicate run')
@@ -124,7 +124,7 @@ def check_weights(grouped, full):
         if path.is_file() and path.suffix in {'.joblib', '.pt', '.pkl'}
     }
     listed = {item['path'] for item in manifest}
-    check(len(manifest) == len(listed) == 18 and listed == archived, 'Checkpoint manifest mismatch')
+    check(len(manifest) == len(listed) == 9 and listed == archived, 'Checkpoint manifest mismatch')
     by_case = defaultdict(Counter)
     for item in manifest:
         for code in item['used_by'].split():

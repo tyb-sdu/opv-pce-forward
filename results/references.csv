@@ -329,11 +329,6 @@ p447,p190,D079,原论文划分复核,CDK_role_ridge,CDK 角色岭回归,42,resul
 p449,p449,C003,相同测试行剔除重叠,doi_purge,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,doi_purge
 p451,p451,C005,相同测试行剔除重叠,pair_purge,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,pair_purge
 p474,p474,S038,增加或删减工艺特征,process_only_QMLACV_none,无分子向量 · 基础工艺＋扩展工艺与器件信息,42,results/tables/molecular/featureset/test_scores.csv,process_only_QMLACV_none
-p489,p489,U001,严格分子隔离 · Morgan,Morgan 1024 位,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,Morgan
-p490,p490,U002,严格分子隔离 · 固定40轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,fixed40_128
-p491,p491,U003,严格分子隔离 · 验证选轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,selected_128
-p492,p492,U004,严格分子隔离 · 固定40轮,Chemprop 2048 维,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,fixed40_2048
-p493,p493,U005,严格分子隔离 · 验证选轮,Chemprop 2048 维,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,selected_2048
 p494,p494,R001,新组合五块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,pair0,results/tables/molecular/transfer/forward_diagnostics.csv,prediction
 p495,p495,R001,新组合五块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,pair1,results/tables/molecular/transfer/forward_diagnostics.csv,prediction
 p496,p496,R001,新组合五块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,pair2,results/tables/molecular/transfer/forward_diagnostics.csv,prediction

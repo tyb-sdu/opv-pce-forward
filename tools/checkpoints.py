@@ -59,7 +59,6 @@ def check_graph(source, paths):
 
     torch.set_num_threads(2)
     dims = source / ('dimensions' if (source / 'dimensions').exists() else 'dim_compare_01')
-    unseen = source / ('unseen' if (source / 'unseen').exists() else 'unseen_both_dim_01')
     for p in paths:
         if p.suffix == '.pt':
             state = torch.load(p, map_location='cpu', weights_only=True)
@@ -90,27 +89,16 @@ def check_graph(source, paths):
             compare('Chemprop 128 + LightGBM', bundle['model'].predict(matrix), reference['predicted_pce'])
             continue
 
-        if 'unseen' in p.parts:
-            ref = pd.read_csv(unseen / 'test_predictions.csv')
-            frame = pd.read_pickle(unseen / 'context.pkl')
-            indices = np.load(unseen / 'locked.npz')['b']
-            if variant == 'morgan':
-                vectors = np.load(unseen / 'morgan.npy')[indices].reshape(len(indices), -1)
-                key = 'Morgan'
-            else:
-                vectors = np.load(unseen / folder / 'embeddings.npz')['test']
-                key = variant
+        frame = pd.read_pickle(source / 'process_and_flags.pkl')
+        indices = np.load(source / 'inputs_and_split.npz')['b']
+        if base:
+            ref = pd.read_csv(source / 'test_predictions.csv')
+            vectors = np.load(source / 'chemprop_embeddings.npz')['test']
+            key = 'Chemprop_ExtraTrees'
         else:
-            frame = pd.read_pickle(source / 'process_and_flags.pkl')
-            indices = np.load(source / 'inputs_and_split.npz')['b']
-            if base:
-                ref = pd.read_csv(source / 'test_predictions.csv')
-                vectors = np.load(source / 'chemprop_embeddings.npz')['test']
-                key = 'Chemprop_ExtraTrees'
-            else:
-                ref = pd.read_csv(dims / 'predictions.csv')
-                vectors = np.load(dims / folder / 'embeddings.npz')['test']
-                key = variant
+            ref = pd.read_csv(dims / 'predictions.csv')
+            vectors = np.load(dims / folder / 'embeddings.npz')['test']
+            key = variant
         context = bundle['context_transformer'].transform(frame.iloc[indices])
         mask = bundle['embedding_columns_used']
         matrix = np.column_stack([context, vectors[:, mask]])

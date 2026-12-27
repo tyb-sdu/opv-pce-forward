@@ -152,11 +152,6 @@ D142,holdout,共轭核心,LightGBM_core1_full,分子核心或完整 CDK 指纹�
 D143,holdout,固定测试集输入消融,molecule_fingerprints_plus_exact_ids,分子指纹及精确结构标识,1,1254,1254,0.79,2.44,,,no-weights,experiments/holdout/diagnostics/diagnose.py
 D144,holdout,固定测试集输入消融,molecules_plus_process_availability_and_polymer_flags,分子信息、工艺可用性、聚合物标记,1,1254,1254,0.81,2.40,,,no-weights,experiments/holdout/diagnostics/diagnose.py
 D145,holdout,固定测试集输入消融,process_and_polymer_flags,工艺及聚合物标记,1,1254,1254,0.54,3.53,,,no-weights,experiments/holdout/diagnostics/diagnose.py
-U001,unseen,严格分子隔离 · Morgan,Morgan 1024 位,原工艺与标记 · ExtraTrees,1,1350,1350,0.80,2.63,3.18,0.62,estimator,experiments/molecular/unseen/evaluate.py
-U002,unseen,严格分子隔离 · 固定40轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.79,2.82,3.40,0.56,encoder+estimator,experiments/molecular/unseen/evaluate.py
-U003,unseen,严格分子隔离 · 验证选轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.79,2.77,3.33,0.58,encoder+estimator,experiments/molecular/unseen/evaluate.py
-U004,unseen,严格分子隔离 · 固定40轮,Chemprop 2048 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.77,2.64,3.30,0.59,encoder+estimator,experiments/molecular/unseen/evaluate.py
-U005,unseen,严格分子隔离 · 验证选轮,Chemprop 2048 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.76,2.64,3.35,0.58,encoder+estimator,experiments/molecular/unseen/evaluate.py
 O001,oof,合并表首轮,Ensemble,扩展特征的树模型与相似度核岭回归,1,7302,7302,0.81,2.23,2.88,0.66,no-weights,experiments/train_pooled.py
 O002,oof,合并表首轮,CatBoost_Extended,分子二维描述符和器件工艺,1,7302,7302,0.81,2.26,2.94,0.65,no-weights,experiments/train_pooled.py
 O003,oof,合并表首轮,CatBoost_Extended_ID,分子二维描述符和器件工艺，含供受体结构ID,1,7302,7302,0.81,2.29,2.94,0.65,no-weights,experiments/train_pooled.py

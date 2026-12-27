@@ -727,14 +727,4 @@ v0725,联合旋涂插补,LightGBM_imputed_aux,validation_r,,,0.79,,,,results/tab
 v0726,联合旋涂插补,XGBoost_imputed,validation_r,,,0.78,,,,results/tables/holdout/interactions/imputation_joint_spin/plan.json
 v0727,联合旋涂插补,Ridge_imputed,validation_r,,,0.76,,,,results/tables/holdout/interactions/imputation_joint_spin/plan.json
 v0728,联合旋涂插补,Ridge_blended_imputation,validation_r,,,0.76,,,,results/tables/holdout/interactions/imputation_joint_spin/plan.json
-v0804,未见分子训练集内选轮,Chemprop 128 维,8 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
-v0805,未见分子训练集内选轮,Chemprop 128 维,16 轮,42,810,0.93,1.01,,,results/tables/molecular/unseen/inner_validation.csv
-v0806,未见分子训练集内选轮,Chemprop 128 维,24 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
-v0807,未见分子训练集内选轮,Chemprop 128 维,32 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
-v0808,未见分子训练集内选轮,Chemprop 128 维,40 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
-v0809,未见分子训练集内选轮,Chemprop 2048 维,8 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
-v0810,未见分子训练集内选轮,Chemprop 2048 维,16 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
-v0811,未见分子训练集内选轮,Chemprop 2048 维,24 轮,42,810,0.93,1.01,,,results/tables/molecular/unseen/inner_validation.csv
-v0812,未见分子训练集内选轮,Chemprop 2048 维,32 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
-v0813,未见分子训练集内选轮,Chemprop 2048 维,40 轮,42,810,0.93,1.02,,,results/tables/molecular/unseen/inner_validation.csv
 v0858,工艺特征基准,process_only,新增 QMLACV · 移除 none · 240 棵树,,,0.86,1.70,,分块 r 0.87005 / 0.86433 / 0.84139,results/tables/molecular/featureset/anchors.csv

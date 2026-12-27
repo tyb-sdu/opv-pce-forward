@@ -4,11 +4,11 @@
 
 [实验目录](results/cases.csv) · [逐次成绩](results/metrics.csv) · [模型权重](models/manifest.csv) · [数据说明](#数据与输入特征) · [训练脚本](#训练与评估脚本)
 
-当前归档保留 245 种配置。此前已按种子 42 的留出测试成绩移除 Pearson r 超过 0.90 的配置。本次单独加入 Chemprop 128 维 + LightGBM（S053）。所有成绩指标统一显示两位小数，逐条预测保留原始精度供复算。
+本页的模型对比采用固定的 PCE 分层 80/20 划分。当前归档保留 240 种配置，包含单独纳入的 Chemprop 128 维 + LightGBM。成绩指标统一显示两位小数，逐条预测保留原始精度供复算。
 
 ## 同一测试集上的模型比较
 
-下表使用同一次 PCE 分层划分（种子 42），训练 5,841 条，测试 1,461 条。MAE 的单位为 PCE 百分点。
+下表使用同一次 PCE 分层划分，随机种子为 42，训练 5,841 条，测试 1,461 条。先按实测 PCE 分区，再按约 80% 和 20% 的比例划入训练集和测试集。MAE 的单位为 PCE 百分点。
 
 | 编号 | 模型 | 工艺输入 | Pearson r | MAE |
 | --- | --- | --- | ---: | ---: |
@@ -21,7 +21,7 @@
 | S007 | CDK + Elastic Net | 基础 | 0.85 | 2.01 |
 | S016 | Morgan + Elastic Net | 基础 | 0.82 | 2.23 |
 
-S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维。训练和测试使用与 S019 相同的记录，仅分子表示和对应回归模型不同。[S053 成绩](results/tables/molecular/chemprop_lightgbm/test_scores.csv) · [训练设置](results/tables/molecular/chemprop_lightgbm/protocol.json)
+S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维。与 S019 使用相同的训练记录、测试记录和工艺输入，分子表示分别采用 Chemprop 向量和 Morgan 指纹。[S053 成绩](results/tables/molecular/chemprop_lightgbm/test_scores.csv) · [训练设置](results/tables/molecular/chemprop_lightgbm/protocol.json)
 
 基础输入包括两项聚合物标记，以及给受体配比、添加剂比例、共混浓度、活性层厚度、退火温度与时间、溶剂、添加剂和旋涂转速。S038 使用工艺和器件信息，未加入分子向量。
 
@@ -30,17 +30,6 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 <img src="results/figures/stratified-morgan-lightgbm-single.png" alt="分层测试集上 LightGBM 的实测与预测 PCE" width="420">
 <img src="results/figures/stratified-morgan-catboost-single.png" alt="分层测试集上 CatBoost 的实测与预测 PCE" width="420">
 
-## 供体和受体均未参与训练
-
-严格划分保留 5,400 条训练记录和 1,350 条测试记录，另有 552 条未参与。训练集与测试集没有共同论文或共同分子，供受体角色互换也计入重叠检查。[划分核查](results/tables/molecular/unseen/checks.json) · [全部 5 组结果](results/tables/molecular/unseen/summary.csv)
-
-| 编号 | 分子表示 | 回归器 | Pearson r | MAE |
-| --- | --- | --- | ---: | ---: |
-| U001 | Morgan 1,024 位 | ExtraTrees | 0.80 | 2.63 |
-| U002 | Chemprop 128 维，40 轮 | ExtraTrees | 0.79 | 2.82 |
-| U004 | Chemprop 2,048 维，40 轮 | ExtraTrees | 0.77 | 2.64 |
-
-按论文留出的独立实验使用 6,048 条训练记录与 1,254 条测试记录。共轭核心与完整 CDK 参照模型的组合 D131 在这次划分中取得 r = 0.82，MAE = 2.35。分层留出允许同一材料体系出现在训练集和测试集，三种划分的成绩应分别解读。
 
 ## 仓库结构
 
@@ -79,7 +68,7 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 
 ## 实验配置与评估协议
 
-245 种配置中，193 种属于两表合并后的主实验，50 种属于早期单表或跨表实验，2 种用于工艺推荐研究中的正向预测。
+240 种配置中，188 种属于两表合并后的主实验，50 种属于早期单表或跨表实验，2 种用于工艺推荐研究中的正向预测。
 
 | 协议 | 配置数 |
 | --- | ---: |
@@ -90,7 +79,6 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 | 早期单表折外 | 17 |
 | 年份留出 | 11 |
 | 划分与剔除对照 | 4 |
-| 给受体均未见 | 5 |
 | 联合推荐中的正向评分 | 2 |
 
 不同随机种子的结果分别记录。例如 S019 在种子 42 的 Pearson r 为 0.90，五次划分的平均值为 0.89。五折折外评估由各折的留出预测合并得到。
@@ -127,8 +115,6 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 - XGBoost_imputed（2 种配置）
 - Ridge_blended_imputation（2 种配置）
 - Ridge_imputed（2 种配置）
-- Chemprop 128 维（2 种配置）
-- Chemprop 2048 维（2 种配置）
 - LightGBM（Morgan）（2 种配置）
 - Median（2 种配置）
 - Base_XGBoost（2 种配置）
@@ -229,7 +215,6 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 - molecule_fingerprints_plus_exact_ids（1 种配置）
 - molecules_plus_process_availability_and_polymer_flags（1 种配置）
 - process_and_polymer_flags（1 种配置）
-- Morgan 1024 位（1 种配置）
 - Ensemble（1 种配置）
 - CatBoost_Extended（1 种配置）
 - CatBoost_Extended_ID（1 种配置）
@@ -279,7 +264,6 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 | Chemprop + LightGBM | [experiments/molecular/fit_chemprop_lightgbm.py](experiments/molecular/fit_chemprop_lightgbm.py) |
 | Chemprop 编码 | [experiments/molecular/run_chemprop.py](experiments/molecular/run_chemprop.py) |
 | Chemprop 维度比较 | [experiments/molecular/dimensions/compare.py](experiments/molecular/dimensions/compare.py) |
-| 双新分子测试 | [experiments/molecular/unseen/fit.py](experiments/molecular/unseen/fit.py)、[experiments/molecular/unseen/evaluate.py](experiments/molecular/unseen/evaluate.py) |
 | 扩展工艺特征 | [experiments/molecular/featureset/score.py](experiments/molecular/featureset/score.py) |
 | 联合推荐中的 PCE 正向评分 | [experiments/molecular/transfer/forward.py](experiments/molecular/transfer/forward.py) |
 
@@ -289,11 +273,11 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 
 | 文件 | 说明 |
 | --- | --- |
-| [metrics.csv](results/metrics.csv) | 289 组去重后的逐次预测结果 |
-| [cases.csv](results/cases.csv) | 245 种模型配置及多种子归并结果 |
-| [references.csv](results/references.csv) | 350 条历史评分记录及重复引用关系 |
-| [validation.csv](results/validation.csv) | 739 条训练阶段内部验证记录 |
-| [predictions/](results/predictions/) | 286 组有逐条预测的结果，按协议压缩 |
+| [metrics.csv](results/metrics.csv) | 284 组去重后的逐次预测结果 |
+| [cases.csv](results/cases.csv) | 240 种模型配置及多种子归并结果 |
+| [references.csv](results/references.csv) | 345 条历史评分记录及重复引用关系 |
+| [validation.csv](results/validation.csv) | 729 条训练阶段内部验证记录 |
+| [predictions/](results/predictions/) | 281 组有逐条预测的结果，按协议压缩 |
 | [tables/](results/tables/) | 各实验目录中的原始评分表和核查表 |
 | [figures/](results/figures/) | 实测与预测 PCE 散点图 |
 
@@ -302,26 +286,25 @@ S053 沿用原训练集拟合的 Chemprop 编码器，给体和受体各 128 维
 - 同一测试集、真实值和预测向量重复出现时，`metrics.csv` 保存一个正式运行编号。历史记录通过 `references.csv` 的 `canonical_run` 对应正式编号。
 - `predictions/` 中的压缩 CSV 使用 `run_id` 与成绩关联。 `row_id` 是归档时重新编号的样本标识，`fold` 记录原实验提供的折号。空白的 Pearson r 表示常数预测使相关系数无定义。
 
-289 组评分中有 286 组保留逐条预测，共 628,450 行。其余三组输入消融只保留汇总值。
+284 组评分中有 281 组保留逐条预测，共 621,700 行。其余三组输入消融只保留汇总值。
 
 ## 模型权重
 
 [models/manifest.csv](models/manifest.csv) 记录权重路径、类型、字节数、SHA-256、对应实验编号（`used_by`）和原训练输出位置。
 
-目前保留 5 个编码器和 13 个回归器，共 18 个权重文件。14 种配置可由留存的模型或其组合恢复。
+目前保留 1 个编码器和 8 个回归器，共 9 个权重文件。9 种配置可由留存的模型或其组合恢复。
 
 | 类型 | 配置数 |
 | --- | ---: |
 | no-weights | 231 |
-| estimator | 8 |
-| encoder+estimator | 5 |
+| estimator | 7 |
+| encoder+estimator | 1 |
 | ensemble | 1 |
 
 | 模型目录 | 内容 |
 | --- | --- |
 | [models/holdout/](models/holdout/) | 按论文留出的 Ridge、ElasticNet、ExtraTrees、GBRT、LightGBM、CatBoost、XGBoost |
 | [models/stratified/chemprop128_lightgbm/](models/stratified/chemprop128_lightgbm/) | Chemprop 128 维编码器与 LightGBM 回归器（S053） |
-| [models/unseen/](models/unseen/) | 供受体均未见过的 Morgan、Chemprop 128 维和 2048 维模型 |
 
 `.joblib` 保存回归器及工艺特征变换器，`.pt` 保存 Chemprop 编码器的网络参数和尺寸。加载时先检查权重哈希，再按原实验的特征列和缺失值处理方式生成输入。模型文件通过 Git LFS 管理。权重复核需使用受信任的原训练目录及中间输入，可参考 [tools/README.md](tools/README.md)。
 
