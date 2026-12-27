@@ -1,1 +1,1 @@
-"""Shared code for the eight seed-42 OPV regressions."""
+"""Shared code for the eight fixed split OPV regressions."""

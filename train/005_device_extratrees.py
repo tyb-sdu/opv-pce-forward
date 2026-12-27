@@ -1,4 +1,4 @@
-"""S038 | Process, polymer flags and device information without molecular vectors."""
+"""005 | Process, polymer flags and device information without molecular vectors."""
 import re
 
 import numpy as np
@@ -52,4 +52,4 @@ def predict(split):
 
 
 if __name__ == "__main__":
-    run("S038", predict, device_columns=[c for group in BLOCKS for c in group])
+    run("005", predict, device_columns=[c for group in BLOCKS for c in group])

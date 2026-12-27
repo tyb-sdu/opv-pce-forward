@@ -1,4 +1,4 @@
-"""S003 | Morgan fingerprints and gradient boosting."""
+"""004 | Morgan fingerprints and gradient boosting."""
 from sklearn.ensemble import GradientBoostingRegressor
 
 from opv.cli import run
@@ -17,4 +17,4 @@ def predict(split):
 
 
 if __name__ == "__main__":
-    run("S003", predict)
+    run("004", predict)

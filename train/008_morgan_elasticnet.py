@@ -1,4 +1,4 @@
-"""S016 | Morgan fingerprints and Elastic Net."""
+"""008 | Morgan fingerprints and Elastic Net."""
 from opv.cli import run
 from opv.fingerprints import elastic_net
 from opv.molecules import morgan
@@ -9,4 +9,4 @@ def predict(split):
 
 
 if __name__ == "__main__":
-    run("S016", predict)
+    run("008", predict)

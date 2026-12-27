@@ -26,7 +26,7 @@ def dependencies():
     cache = Path(os.environ.get("OPV_CDK_DIR", Path.home() / ".cache/opv-cdk/2.13"))
     cache.mkdir(parents=True, exist_ok=True)
     jars = []
-    for line in (HERE / "cdk.sha256").read_text(encoding="ascii").splitlines():
+    for line in (HERE / "cdk_checksums.txt").read_text(encoding="ascii").splitlines():
         digest, name = line.split()
         jar = cache / name
         artifact, version = jar.stem.rsplit("-", 1)

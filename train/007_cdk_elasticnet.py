@@ -1,4 +1,4 @@
-"""S007 | CDK path-8 fingerprints and Elastic Net."""
+"""007 | CDK path-8 fingerprints and Elastic Net."""
 from opv.cli import run
 from opv.fingerprints import elastic_net
 from opv.cdk import cdk
@@ -9,4 +9,4 @@ def predict(split):
 
 
 if __name__ == "__main__":
-    run("S007", predict)
+    run("007", predict)

@@ -21,7 +21,7 @@ def run(case, predict, *, device_columns=(), chemprop=False):
     split, test_ids, actual = read_split(
         args.data_dir, device_columns, molecular=not device_columns,
     )
-    print(f"{case} | seed={SEED} | train={len(split.train)} | test={len(split.test)}", flush=True)
+    print(f"{case} | split_setting={SEED} | train={len(split.train)} | test={len(split.test)}", flush=True)
     pred = predict(split, args.device) if chemprop else predict(split)
     pred = np.asarray(pred, dtype=float)
     if pred.shape != actual.shape or not np.isfinite(pred).all() or np.ptp(pred) == 0:
@@ -36,8 +36,8 @@ def run(case, predict, *, device_columns=(), chemprop=False):
         "predicted_pce": pred,
     }).to_csv(dest / "predictions.csv", index=False)
     report = {
-        "case": case, "seed": SEED, "train": len(split.train), "test": len(split.test),
-        "test_id_sha256": TEST_HASH, "pearson_r": round(r, 2), "mae_pce_pp": round(mae, 2),
+        "case": case, "split_setting": SEED, "train": len(split.train), "test": len(split.test),
+        "test_id_check": TEST_HASH, "pearson_r": round(r, 2), "mae_pce_pp": round(mae, 2),
     }
     if chemprop:
         report["device"] = args.device

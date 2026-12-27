@@ -1,4 +1,4 @@
-"""Read the two original workbooks and reproduce the ordered seed-42 partition."""
+"""Read the two original workbooks and reproduce the ordered fixed partition."""
 from dataclasses import dataclass
 from hashlib import file_digest, sha256
 import re

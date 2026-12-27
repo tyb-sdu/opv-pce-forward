@@ -8,17 +8,17 @@ from pathlib import Path
 import statistics
 import struct
 
-# Hash of the ordered test pairs (sample ID, measured PCE). No raw data needed.
+# Ordered test pairs (sample ID and measured PCE), used to check the split.
 TRUTH = "10df6408246db31ffe20f68462d8fd3d7f89b759bb7ef553c52faebcd910ffa4"
 REFERENCE = {
-    "S003": (0.88, 1.79),
-    "S005": (0.89, 1.69),
-    "S006": (0.87, 1.86),
-    "S007": (0.85, 2.01),
-    "S016": (0.82, 2.23),
-    "S019": (0.90, 1.62),
-    "S038": (0.88, 1.58),
-    "S053": (0.92, 1.38),
+    "004": (0.88, 1.79),
+    "003": (0.89, 1.69),
+    "006": (0.87, 1.86),
+    "007": (0.85, 2.01),
+    "008": (0.82, 2.23),
+    "002": (0.90, 1.62),
+    "005": (0.88, 1.58),
+    "001": (0.92, 1.38),
 }
 
 
@@ -40,7 +40,7 @@ def check(folder, case):
     mae = statistics.fmean(abs(x - y) for x, y in zip(actual, predicted))
     print(f"{case} | n={len(rows)} | Pearson r = {r:.2f} | MAE = {mae:.2f} pp")
     report = json.loads((folder / "metrics.json").read_text(encoding="utf-8"))
-    if (report["case"], report["seed"], report["train"], report["test"]) != (case, 42, 5841, 1461):
+    if (report["case"], report["split_setting"], report["train"], report["test"]) != (case, 42, 5841, 1461):
         raise ValueError("实验标识或划分信息不一致")
     scores = round(r, 2), round(mae, 2)
     if scores != (report["pearson_r"], report["mae_pce_pp"]):

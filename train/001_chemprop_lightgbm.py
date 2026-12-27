@@ -1,4 +1,4 @@
-"""S053 | Chemprop 128 + 128, process variables and polymer flags."""
+"""001 | Chemprop 128 + 128, process variables and polymer flags."""
 import os
 
 os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
@@ -24,4 +24,4 @@ def predict(split, device):
 
 
 if __name__ == "__main__":
-    run("S053", predict, chemprop=True)
+    run("001", predict, chemprop=True)
