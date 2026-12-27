@@ -1,0 +1,87 @@
+{
+  "train": {
+    "n": 5400,
+    "D": 235,
+    "A": 731,
+    "pairs": 1023,
+    "papers": 488,
+    "bins": [
+      300,
+      377,
+      582,
+      689,
+      749,
+      908,
+      743,
+      443,
+      430,
+      179
+    ],
+    "sources": {
+      "OPV_database_b02_renormalized.xlsx": 4948,
+      "2025.1-2026.7终.xlsx": 452
+    },
+    "mean": 9.77612462962963,
+    "std": 4.662374673861749
+  },
+  "test": {
+    "n": 1350,
+    "D": 102,
+    "A": 176,
+    "pairs": 252,
+    "papers": 158,
+    "bins": [
+      74,
+      97,
+      137,
+      162,
+      173,
+      196,
+      180,
+      96,
+      112,
+      123
+    ],
+    "sources": {
+      "OPV_database_b02_renormalized.xlsx": 1097,
+      "2025.1-2026.7终.xlsx": 253
+    },
+    "mean": 10.311225185185185,
+    "std": 5.138314165642968
+  },
+  "excluded": {
+    "n": 552,
+    "D": 41,
+    "A": 95,
+    "pairs": 144,
+    "papers": 147,
+    "bins": [
+      26,
+      51,
+      22,
+      26,
+      17,
+      23,
+      58,
+      47,
+      119,
+      163
+    ],
+    "sources": {
+      "2025.1-2026.7终.xlsx": 332,
+      "OPV_database_b02_renormalized.xlsx": 220
+    },
+    "mean": 13.508605072463768,
+    "std": 5.965223951039996
+  },
+  "layout_seed": 42,
+  "overlap": {
+    "structure": 0,
+    "ignoring_stereo": 0,
+    "doi": 0
+  },
+  "n_old_test_without_any_seen_molecule": 0,
+  "retained_fraction": 0.924404272801972,
+  "drop_mixed": 510,
+  "drop_doi": 42
+}

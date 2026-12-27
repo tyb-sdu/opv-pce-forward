@@ -1,0 +1,79 @@
+{
+  "target": "PCE_max_percent",
+  "random_seed": 42,
+  "morgan": {
+    "radius": 2,
+    "bits_per_component": 1024,
+    "chirality": true
+  },
+  "historical": {
+    "n": 6265,
+    "doi_count": 531,
+    "pce_median": 9.45
+  },
+  "recent": {
+    "n": 1037,
+    "doi_count": 145,
+    "pce_median": 17.29
+  },
+  "smiles_parse_failure_rows": {
+    "historical": {
+      "Donor": 0,
+      "Acceptor": 0
+    },
+    "recent": {
+      "Donor": 0,
+      "Acceptor": 0
+    }
+  },
+  "all_nine_process_fields_present": {
+    "historical": 388,
+    "recent": 7
+  },
+  "recent_material_exposure": {
+    "new_donor_or_acceptor": 329,
+    "new_pair_both_components_seen": 258,
+    "seen_pair": 450
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "n": 1253,
+      "doi_count": 106
+    },
+    {
+      "fold": 2,
+      "n": 1253,
+      "doi_count": 106
+    },
+    {
+      "fold": 3,
+      "n": 1253,
+      "doi_count": 106
+    },
+    {
+      "fold": 4,
+      "n": 1253,
+      "doi_count": 106
+    },
+    {
+      "fold": 5,
+      "n": 1253,
+      "doi_count": 107
+    }
+  ],
+  "software": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "rdkit": "2026.09.3",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1"
+  },
+  "bootstrap": {
+    "unit": "DOI",
+    "repetitions": 1200,
+    "confidence": 0.95
+  },
+  "best_model_by_historical_oof_r": "CatBoost"
+}

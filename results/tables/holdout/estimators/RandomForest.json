@@ -1,0 +1,58 @@
+{
+  "name": "RandomForest",
+  "selected": {
+    "n_estimators": 230,
+    "max_features": 0.16,
+    "max_depth": 16,
+    "min_samples_leaf": 4
+  },
+  "validation": [
+    {
+      "option": 1,
+      "parameters": {
+        "n_estimators": 220,
+        "max_features": 0.24,
+        "max_depth": 20,
+        "min_samples_leaf": 2
+      },
+      "n": 1184,
+      "pearson_r": 0.8176617535733269,
+      "mae_pce_pp": 2.352048528909471,
+      "rmse_pce_pp": 3.0386106289308636,
+      "r_squared": 0.6529385946408721,
+      "bias_pce_pp": 0.4944799108299623
+    },
+    {
+      "option": 2,
+      "parameters": {
+        "n_estimators": 240,
+        "max_features": 0.1,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "n": 1184,
+      "pearson_r": 0.8153122048798515,
+      "mae_pce_pp": 2.375262676554088,
+      "rmse_pce_pp": 3.0935320056384885,
+      "r_squared": 0.6402792891895899,
+      "bias_pce_pp": 0.5631423957885762
+    },
+    {
+      "option": 3,
+      "parameters": {
+        "n_estimators": 230,
+        "max_features": 0.16,
+        "max_depth": 16,
+        "min_samples_leaf": 4
+      },
+      "n": 1184,
+      "pearson_r": 0.8205644053853226,
+      "mae_pce_pp": 2.317698013802282,
+      "rmse_pce_pp": 3.0027690043256077,
+      "r_squared": 0.6610777629579778,
+      "bias_pce_pp": 0.44462270628482253
+    }
+  ],
+  "warnings": [],
+  "seconds": 38.2
+}

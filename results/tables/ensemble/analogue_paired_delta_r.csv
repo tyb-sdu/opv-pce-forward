@@ -1,0 +1,5 @@
+model,comparator,delta_r,low95,high95
+Previous_Ensemble,Previous_Ensemble,0.0,0.0,0.0
+Nearest_Experimental_Analogues,Previous_Ensemble,-0.06053431609005089,-0.08196489838176292,-0.04076034109818348
+CatBoost_with_Analogues,Previous_Ensemble,-0.006686055694357651,-0.01862697699608091,0.004931279532959765
+Ensemble_with_Analogues,Previous_Ensemble,0.0027798432218991698,-0.0019672304296208614,0.007697958078449269

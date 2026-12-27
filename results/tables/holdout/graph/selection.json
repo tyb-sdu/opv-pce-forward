@@ -1,0 +1,37 @@
+{
+  "best_epoch": {
+    "Graph_only": 6,
+    "Graph_and_CDK": 6,
+    "Graph_residual": 6
+  },
+  "main_model": "Graph_only",
+  "models": {
+    "Graph_only": {
+      "mode": "graph",
+      "hidden": 32,
+      "steps": 3,
+      "dropout": 0.15,
+      "lr": 0.002
+    },
+    "Graph_and_CDK": {
+      "mode": "hybrid",
+      "hidden": 32,
+      "steps": 3,
+      "dropout": 0.16,
+      "lr": 0.002
+    },
+    "Graph_residual": {
+      "mode": "residual",
+      "hidden": 32,
+      "steps": 2,
+      "dropout": 0.16,
+      "lr": 0.0016
+    }
+  },
+  "split_digest": "7340e5e0c1d2796784f9e941f4cd569a33364e2d6f582393c9ae6f6b0652abd9",
+  "source_digest": "8b74494597e57a0cd089b7466eb1e3133db84799bd0211dcc5d7926fdbfe6dfa",
+  "seeds": [
+    42,
+    103
+  ]
+}

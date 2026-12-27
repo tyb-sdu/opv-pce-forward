@@ -1,0 +1,82 @@
+{
+  "validation_r": [
+    [
+      0.7883252224612551,
+      "LightGBM_imputed_aux"
+    ],
+    [
+      0.7870237510882089,
+      "LightGBM_imputed"
+    ],
+    [
+      0.7802887752711113,
+      "XGBoost_imputed"
+    ],
+    [
+      0.7614465209306819,
+      "Ridge_imputed"
+    ],
+    [
+      0.7606955097795368,
+      "Ridge_blended_imputation"
+    ]
+  ],
+  "parameters": {
+    "Ridge_imputed": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "encoding": "poly",
+      "balance": true,
+      "params": {
+        "alpha": 350,
+        "scale": 9
+      }
+    },
+    "Ridge_blended_imputation": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "encoding": "poly",
+      "balance": true,
+      "params": {
+        "alpha": 350,
+        "scale": 9
+      }
+    },
+    "LightGBM_imputed": {
+      "family": "LightGBM",
+      "view": "count3",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "LightGBM_imputed_aux": {
+      "family": "LightGBM",
+      "view": "count3",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "XGBoost_imputed": {
+      "family": "XGBoost",
+      "view": "morgan",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    }
+  },
+  "test_set": "fixed DOI holdout",
+  "numeric_fields": [
+    "DA_ratio_num",
+    "Additive_ratio_vol_percent",
+    "Blend_concentration_mg_ml",
+    "Active_layer_thickness_nm",
+    "Annealing_temperature_c",
+    "Annealing_time_min",
+    "Spin_first_rpm",
+    "Spin_last_rpm",
+    "Spin_stage_count"
+  ],
+  "selected": "LightGBM_imputed_aux"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "ElasticNet",
+  "selected": {
+    "alpha": 0.08,
+    "l1_ratio": 0.1
+  },
+  "validation": [
+    {
+      "option": 1,
+      "parameters": {
+        "alpha": 0.025,
+        "l1_ratio": 0.25
+      },
+      "n": 1184,
+      "pearson_r": 0.8037276356040809,
+      "mae_pce_pp": 2.3764910934440433,
+      "rmse_pce_pp": 3.0751985235006503,
+      "r_squared": 0.6445303466448111,
+      "bias_pce_pp": 0.19331131461320797
+    },
+    {
+      "option": 2,
+      "parameters": {
+        "alpha": 0.08,
+        "l1_ratio": 0.1
+      },
+      "n": 1184,
+      "pearson_r": 0.8200714789187704,
+      "mae_pce_pp": 2.3447288248940747,
+      "rmse_pce_pp": 2.964389720266465,
+      "r_squared": 0.6696861279929522,
+      "bias_pce_pp": 0.09645697473600835
+    },
+    {
+      "option": 3,
+      "parameters": {
+        "alpha": 0.01,
+        "l1_ratio": 0.5
+      },
+      "n": 1184,
+      "pearson_r": 0.7863402603194041,
+      "mae_pce_pp": 2.437346204621086,
+      "rmse_pce_pp": 3.212969733825725,
+      "r_squared": 0.6119662643657366,
+      "bias_pce_pp": 0.2729457517623116
+    }
+  ],
+  "warnings": [],
+  "seconds": 25.46
+}

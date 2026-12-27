@@ -1,0 +1,440 @@
+{
+  "main": "LightGBM_core1",
+  "test_models": [
+    "LightGBM_core1",
+    "LightGBM_core1_full",
+    "XGBoost_core1_full",
+    "LightGBM_core3",
+    "XGBoost_core3_full",
+    "Whole_CDK_smooth_5",
+    "Whole_CDK_smooth_2",
+    "Core1_ridge_smooth",
+    "Core1_full_smooth",
+    "Core3_ridge_smooth",
+    "Reference_CDK_ridge"
+  ],
+  "blend_weights": {
+    "LightGBM_core1": 0.333772390334819,
+    "LightGBM_core1_full": 0.13471260088248221,
+    "XGBoost_core1_full": 0.15192039831723922,
+    "LightGBM_core3": 0.0,
+    "XGBoost_core3_full": 0.0,
+    "Whole_CDK_smooth_5": 0.29980744996678504,
+    "Whole_CDK_smooth_2": 0.06190880598400353,
+    "Core1_ridge_smooth": 0.017878354514671117,
+    "Core1_full_smooth": 0.0,
+    "Core3_ridge_smooth": 0.0,
+    "Reference_CDK_ridge": 0.0
+  },
+  "split_sha256": "7340e5e0c1d2796784f9e941f4cd569a33364e2d6f582393c9ae6f6b0652abd9",
+  "source_sha256": "8b74494597e57a0cd089b7466eb1e3133db84799bd0211dcc5d7926fdbfe6dfa",
+  "configurations": {
+    "Reference_CDK_ridge": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_ridge": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_ridge_smooth": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 2.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_with_exact_core": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 4.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_donor": {
+      "donor": "cut1_CDK",
+      "acceptor": "cdk8",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_acceptor": {
+      "donor": "cdk8",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_and_full": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_full_smooth": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 2.0,
+      "full": 1.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_full_core_id": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 300.0,
+      "exact": 6.0,
+      "core_id": 4.5,
+      "smooth": 0.0,
+      "full": 1.25,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core1_full_sidechain": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 300.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "Ridge",
+      "params": {
+        "side": 0.42
+      }
+    },
+    "Morgan_core1": {
+      "donor": "cut1_Morgan",
+      "acceptor": "cut1_Morgan",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "LightGBM_core1": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "LightGBM",
+      "params": {
+        "num_leaves": 31,
+        "n_estimators": 330
+      }
+    },
+    "LightGBM_core1_full": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "LightGBM",
+      "params": {
+        "num_leaves": 31,
+        "n_estimators": 380
+      }
+    },
+    "XGBoost_core1_full": {
+      "donor": "cut1_CDK",
+      "acceptor": "cut1_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "XGBoost",
+      "params": {
+        "n_estimators": 330,
+        "colsample_bytree": 0.25
+      }
+    },
+    "Core3_ridge": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_ridge_smooth": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 2.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_with_exact_core": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 4.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_donor": {
+      "donor": "cut3_CDK",
+      "acceptor": "cdk8",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_acceptor": {
+      "donor": "cdk8",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_and_full": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_full_smooth": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 2.0,
+      "full": 1.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_full_core_id": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 300.0,
+      "exact": 6.0,
+      "core_id": 4.5,
+      "smooth": 0.0,
+      "full": 1.25,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Core3_full_sidechain": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 300.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "Ridge",
+      "params": {
+        "side": 0.42
+      }
+    },
+    "Morgan_core3": {
+      "donor": "cut3_Morgan",
+      "acceptor": "cut3_Morgan",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "LightGBM_core3": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "LightGBM",
+      "params": {
+        "num_leaves": 31,
+        "n_estimators": 330
+      }
+    },
+    "LightGBM_core3_full": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "LightGBM",
+      "params": {
+        "num_leaves": 31,
+        "n_estimators": 380
+      }
+    },
+    "XGBoost_core3_full": {
+      "donor": "cut3_CDK",
+      "acceptor": "cut3_CDK",
+      "alpha": 240.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 1.0,
+      "family": "XGBoost",
+      "params": {
+        "n_estimators": 330,
+        "colsample_bytree": 0.25
+      }
+    },
+    "Whole_CDK_smooth_0": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 150,
+      "exact": 6,
+      "core_id": 0.0,
+      "smooth": 2.5,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Whole_CDK_smooth_1": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 240,
+      "exact": 6,
+      "core_id": 0.0,
+      "smooth": 2,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Whole_CDK_smooth_2": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 360,
+      "exact": 6,
+      "core_id": 0.0,
+      "smooth": 3.5,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Whole_CDK_smooth_3": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 100,
+      "exact": 3,
+      "core_id": 0.0,
+      "smooth": 2.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Whole_CDK_smooth_4": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 280,
+      "exact": 9,
+      "core_id": 0.0,
+      "smooth": 2.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Whole_CDK_smooth_5": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 480,
+      "exact": 10,
+      "core_id": 0.0,
+      "smooth": 4.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Whole_CDK_low_alpha": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 90.0,
+      "exact": 6.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    },
+    "Whole_CDK_heavy_exact": {
+      "donor": "cdk8",
+      "acceptor": "cdk8",
+      "alpha": 260.0,
+      "exact": 12.0,
+      "core_id": 0.0,
+      "smooth": 0.0,
+      "full": 0.0,
+      "family": "Ridge",
+      "params": {}
+    }
+  }
+}

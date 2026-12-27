@@ -1,0 +1,65 @@
+{
+  "name": "MLP",
+  "selected": {
+    "hidden_layer_sizes": [
+      128,
+      32
+    ],
+    "alpha": 0.2,
+    "learning_rate_init": 0.001
+  },
+  "validation": [
+    {
+      "option": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 1.0,
+        "learning_rate_init": 0.002
+      },
+      "n": 1184,
+      "pearson_r": 0.7853165343481867,
+      "mae_pce_pp": 2.4407964826397968,
+      "rmse_pce_pp": 3.2636512332132877,
+      "r_squared": 0.5996279977104375,
+      "bias_pce_pp": 0.3127401957289443
+    },
+    {
+      "option": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128,
+          32
+        ],
+        "alpha": 0.2,
+        "learning_rate_init": 0.001
+      },
+      "n": 1184,
+      "pearson_r": 0.7872716556179818,
+      "mae_pce_pp": 2.5675757629903915,
+      "rmse_pce_pp": 3.454755086552928,
+      "r_squared": 0.5513674856464079,
+      "bias_pce_pp": 0.8138550177636834
+    },
+    {
+      "option": 3,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64,
+          16
+        ],
+        "alpha": 2.0,
+        "learning_rate_init": 0.002
+      },
+      "n": 1184,
+      "pearson_r": 0.78545372244109,
+      "mae_pce_pp": 2.492720659281074,
+      "rmse_pce_pp": 3.2852083476391747,
+      "r_squared": 0.5943214445266777,
+      "bias_pce_pp": 0.5010153398039899
+    }
+  ],
+  "warnings": [],
+  "seconds": 44.23
+}

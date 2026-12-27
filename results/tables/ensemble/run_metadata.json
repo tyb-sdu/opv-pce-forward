@@ -1,0 +1,58 @@
+{
+  "input_workbooks": [
+    {
+      "data": "data/historical.xlsx",
+      "workbook": "OPV_database_b02_renormalized.xlsx",
+      "sha256": "8e9fc1f8a933cddad21e1b3678d633343cc8cb81dabd1f29ec0a08aa06de3c83"
+    },
+    {
+      "data": "data/recent.xlsx",
+      "workbook": "2025.1-2026.7终.xlsx",
+      "sha256": "bf9f3aea1fbd9a4156f93a9f77e729cece3a62ddb86da34efa5ecf4b5dfc8f0b"
+    }
+  ],
+  "n": 7302,
+  "doi_count": 676,
+  "seed": 42,
+  "reference": "pooled_01, exactly the same five held-out DOI groups",
+  "r3_count": {
+    "radius": 3,
+    "size": 768
+  },
+  "feature_morgan": {
+    "radius": 2,
+    "size": 768
+  },
+  "PCE_bands": [
+    3.0,
+    6.0,
+    9.0,
+    12.0,
+    15.0,
+    18.0
+  ],
+  "fixed_blends": {
+    "Refined_Ensemble": {
+      "Previous_Ensemble": 0.45,
+      "CatBoost_Refined": 0.2,
+      "XGBoost_Refined": 0.15,
+      "MultiKernel_Ridge": 0.15,
+      "MultiKernel_SVR": 0.05
+    },
+    "Refined_Ensemble_with_Bands": {
+      "Refined_Ensemble": 0.8,
+      "CatBoost_PCE_Bands": 0.2
+    }
+  },
+  "recipe_fields": [
+    "D/A concentrations derived from mass ratio and total",
+    "concentration divided by sqrt(spin speed)"
+  ],
+  "stack_fields": [
+    "Stack_substrate",
+    "Stack_transparent_electrode",
+    "Stack_top_electrode"
+  ],
+  "extra_data_sources": [],
+  "validation_notes": "The formulas and model settings were fixed for this comparison. Scores use the same cross-validation folds as the preceding experiments."
+}

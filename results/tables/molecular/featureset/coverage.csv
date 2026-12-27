@@ -1,0 +1,15 @@
+,all,train,test
+ETL_thickness_nm,2056,1648,408
+HTL_thickness_nm,3856,3110,746
+ETL_concentration_mg_ml,3130,2510,620
+HTL_concentration_mg_ml,324,253,71
+Device_area_cm2,5907,4707,1200
+Donor_concentration_mg_ml,1343,1064,279
+Acceptor_concentration_mg_ml,249,192,57
+Solvent_vapor_annealing_time_s,390,308,82
+Vac_annealing_time_h,49,40,9
+Device_structure_type,7302,5841,1461
+ETL_material,7265,5814,1451
+HTL_material,7271,5819,1452
+Solvent_vapor_annealing,412,327,85
+RMS_rough_blends_nm,1407,1118,289

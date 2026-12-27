@@ -1,0 +1,72 @@
+{
+  "name": "LightGBM",
+  "selected": {
+    "n_estimators": 530,
+    "learning_rate": 0.05,
+    "num_leaves": 12,
+    "max_depth": 5,
+    "min_child_samples": 28,
+    "reg_lambda": 12,
+    "reg_alpha": 0.5
+  },
+  "validation": [
+    {
+      "option": 1,
+      "parameters": {
+        "n_estimators": 850,
+        "learning_rate": 0.035,
+        "num_leaves": 15,
+        "max_depth": 6,
+        "min_child_samples": 22,
+        "reg_lambda": 7,
+        "reg_alpha": 0.3
+      },
+      "n": 1184,
+      "pearson_r": 0.8197391919394668,
+      "mae_pce_pp": 2.292526322768667,
+      "rmse_pce_pp": 2.987332241539672,
+      "r_squared": 0.6645534975740128,
+      "bias_pce_pp": 0.34469072323930516
+    },
+    {
+      "option": 2,
+      "parameters": {
+        "n_estimators": 720,
+        "learning_rate": 0.045,
+        "num_leaves": 31,
+        "max_depth": 8,
+        "min_child_samples": 15,
+        "reg_lambda": 3,
+        "reg_alpha": 0.1
+      },
+      "n": 1184,
+      "pearson_r": 0.8110346248045414,
+      "mae_pce_pp": 2.3778735211122344,
+      "rmse_pce_pp": 3.089689826016702,
+      "r_squared": 0.641172283532576,
+      "bias_pce_pp": 0.44859532918139017
+    },
+    {
+      "option": 3,
+      "parameters": {
+        "n_estimators": 530,
+        "learning_rate": 0.05,
+        "num_leaves": 12,
+        "max_depth": 5,
+        "min_child_samples": 28,
+        "reg_lambda": 12,
+        "reg_alpha": 0.5
+      },
+      "n": 1184,
+      "pearson_r": 0.8296740109720881,
+      "mae_pce_pp": 2.256070767380283,
+      "rmse_pce_pp": 2.899259064440562,
+      "r_squared": 0.6840413401867422,
+      "bias_pce_pp": 0.31701947252702867
+    }
+  ],
+  "warnings": [
+    "Constructing a Categorical with a dtype and values containing non-null entries not in that dtype's categories is deprecated and will raise in a future version."
+  ],
+  "seconds": 9.91
+}

@@ -1,0 +1,6 @@
+seed,test_records,train_records,train_doi,test_doi,shared_doi,test_with_train_doi,test_with_train_pair,test_only_donor_unseen,test_only_acceptor_unseen,test_both_unseen,seconds
+42,1461,5841,666,477,467,1448,1342,23,69,0,50.1
+103,1461,5841,664,479,467,1444,1316,25,91,0,52.5
+2026,1461,5841,659,468,451,1435,1321,24,85,0,51.8
+31415,1461,5841,661,485,470,1440,1317,20,94,0,55.1
+92821,1461,5841,657,484,465,1435,1335,25,69,0,54.1

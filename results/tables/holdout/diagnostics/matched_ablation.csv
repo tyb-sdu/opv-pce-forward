@@ -1,0 +1,17 @@
+split,model,n,pearson_r,mae
+0,molecule_fingerprints_plus_exact_ids_and_process,2016,0.7240585744432376,2.6480664185698584
+0,molecule_fingerprints_plus_exact_ids,2016,0.7148719233189536,2.7810405957965503
+0,molecules_plus_process_availability_and_polymer_flags,2016,0.7313803828281943,2.6625180244755517
+0,process_and_polymer_flags,2016,0.41071772267422735,3.5404029660903023
+1,molecule_fingerprints_plus_exact_ids_and_process,2016,0.8080134491574635,2.367659544238958
+1,molecule_fingerprints_plus_exact_ids,2016,0.794329298889697,2.466339592458641
+1,molecules_plus_process_availability_and_polymer_flags,2016,0.8089451266947967,2.360403647015508
+1,process_and_polymer_flags,2016,0.5678088637170484,3.505946402425113
+2,molecule_fingerprints_plus_exact_ids_and_process,2016,0.7508915076922353,2.5055097324693687
+2,molecule_fingerprints_plus_exact_ids,2016,0.7409238282416637,2.555104105577877
+2,molecules_plus_process_availability_and_polymer_flags,2016,0.7621829718252109,2.472064678658693
+2,process_and_polymer_flags,2016,0.5407631431789108,3.3623266033329307
+-1,molecule_fingerprints_plus_exact_ids_and_process,1254,0.8175438123250507,2.349393072178843
+-1,molecule_fingerprints_plus_exact_ids,1254,0.7932112204389667,2.4397385709951203
+-1,molecules_plus_process_availability_and_polymer_flags,1254,0.8106265180058094,2.398130662631361
+-1,process_and_polymer_flags,1254,0.5380891590517051,3.5313843070994815

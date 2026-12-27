@@ -1,0 +1,10 @@
+role,group,n,model,pearson_r
+Donor,unseen full molecule,354,Reference_CDK_ridge,0.6280622867042502
+Donor,unseen full molecule,354,Core3_ridge_smooth,0.6248312565218747
+Donor,unseen full molecule,354,Fixed_average_with_reference,0.6225224813745407
+Acceptor,unseen full molecule,740,Reference_CDK_ridge,0.851329430847666
+Acceptor,unseen full molecule,740,Core3_ridge_smooth,0.8535943818460422
+Acceptor,unseen full molecule,740,Fixed_average_with_reference,0.8526244682455238
+Acceptor,seen core only,38,Reference_CDK_ridge,0.8580964946587868
+Acceptor,seen core only,38,Core3_ridge_smooth,0.8612265720817925
+Acceptor,seen core only,38,Fixed_average_with_reference,0.8968336530369393

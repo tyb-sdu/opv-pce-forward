@@ -1,0 +1,48 @@
+{
+  "paper": {
+    "paper_mean_bias_fraction_of_sse": 0.5567420311578357,
+    "between_paper_mean_r_equal_doi_weight": 0.8736490544757636,
+    "within_doi_centered_r": 0.4185296353412994,
+    "within_exact_pair_in_doi_centered_r": 0.4060739598235476,
+    "same_pair_and_doi_rows_in_repeated_groups": 1100,
+    "ten_largest_error_papers_sse_fraction": 0.3358881678415715,
+    "paper_median_sample_n": 5.0
+  },
+  "recorded_identical_inputs": {
+    "all": {
+      "same_recorded_input_groups": 464,
+      "rows_in_groups": 1472,
+      "groups_spanning_doi": 10,
+      "groups_spread_gt2_pp": 118,
+      "groups_spread_gt5_pp": 33,
+      "variance_within_exact_inputs_fraction": 0.019250389094128472
+    },
+    "train": {
+      "same_recorded_input_groups": 366,
+      "rows_in_groups": 1170,
+      "groups_spanning_doi": 9,
+      "groups_spread_gt2_pp": 98,
+      "groups_spread_gt5_pp": 27,
+      "variance_within_exact_inputs_fraction": 0.01944134585506979
+    },
+    "test": {
+      "same_recorded_input_groups": 99,
+      "rows_in_groups": 301,
+      "groups_spanning_doi": 1,
+      "groups_spread_gt2_pp": 21,
+      "groups_spread_gt5_pp": 7,
+      "variance_within_exact_inputs_fraction": 0.01834863403686377,
+      "descriptive_in_sample_oracle_r": 0.9907832083574772
+    },
+    "cross_paper": {
+      "count": 10,
+      "rows": 50,
+      "span_gt2_pp": 6,
+      "span_gt5_pp": 3
+    }
+  },
+  "source": {
+    "model": "conjugated_core_01/test_predictions.csv",
+    "fixed_split_sha256": "7340e5e0c1d2796784f9e941f4cd569a33364e2d6f582393c9ae6f6b0652abd9"
+  }
+}

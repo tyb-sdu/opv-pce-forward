@@ -1,0 +1,667 @@
+{
+  "top_single": "count3_LightGBM",
+  "shortlist": [
+    "exactRidge_morgan_cdk8_450",
+    "poly_ridge_350",
+    "reference_GBRT",
+    "reference_XGBoost",
+    "radius3_XGBoost",
+    "count3_LightGBM",
+    "radius3_LightGBM",
+    "wide_direct_CatBoost",
+    "identity_CatBoost_morgan",
+    "MLP_multi",
+    "MLP_cdk"
+  ],
+  "global": {
+    "exactRidge_morgan_cdk8_450": 0.0,
+    "poly_ridge_350": 0.13826315058506697,
+    "reference_GBRT": 0.11772799947382974,
+    "reference_XGBoost": 0.14627013696099322,
+    "radius3_XGBoost": 0.0,
+    "count3_LightGBM": 0.2994449230346369,
+    "radius3_LightGBM": 0.2214536294666922,
+    "wide_direct_CatBoost": 0.07684016047878106,
+    "identity_CatBoost_morgan": 0.0,
+    "MLP_multi": 0.0,
+    "MLP_cdk": 0.0
+  },
+  "weights_by_pair_coverage": {
+    "known_pair": {
+      "exactRidge_morgan_cdk8_450": 0.0,
+      "poly_ridge_350": 0.04839210270477343,
+      "reference_GBRT": 0.04120479981584041,
+      "reference_XGBoost": 0.051194547936347624,
+      "radius3_XGBoost": 0.0,
+      "count3_LightGBM": 0.25761398853402434,
+      "radius3_LightGBM": 0.15842173572581802,
+      "wide_direct_CatBoost": 0.2173100950008222,
+      "identity_CatBoost_morgan": 0.0,
+      "MLP_multi": 0.0,
+      "MLP_cdk": 0.225862730282374
+    },
+    "other_pair": {
+      "exactRidge_morgan_cdk8_450": 0.0065028727738707295,
+      "poly_ridge_350": 0.13466470982162954,
+      "reference_GBRT": 0.15706904101937114,
+      "reference_XGBoost": 0.1550865443012831,
+      "radius3_XGBoost": 0.0,
+      "count3_LightGBM": 0.2727559407194199,
+      "radius3_LightGBM": 0.20054131089959554,
+      "wide_direct_CatBoost": 0.03543772065428938,
+      "identity_CatBoost_morgan": 0.0379418598105407,
+      "MLP_multi": 0.0,
+      "MLP_cdk": 0.0
+    }
+  },
+  "candidate_settings": {
+    "reference_GBRT": {
+      "family": "GBRT",
+      "view": "morgan",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "reference_XGBoost": {
+      "family": "XGBoost",
+      "view": "morgan",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "reference_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "reference_CatBoost": {
+      "family": "CatBoost",
+      "view": "cdk7",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "identity_LightGBM_morgan": {
+      "family": "LightGBM",
+      "view": "morgan",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_XGBoost_morgan": {
+      "family": "XGBoost",
+      "view": "morgan",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_CatBoost_morgan": {
+      "family": "CatBoost",
+      "view": "morgan",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_LightGBM_cdk8": {
+      "family": "LightGBM",
+      "view": "cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_XGBoost_cdk8": {
+      "family": "XGBoost",
+      "view": "cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_CatBoost_cdk8": {
+      "family": "CatBoost",
+      "view": "cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_LightGBM_morgan_cdk8": {
+      "family": "LightGBM",
+      "view": "morgan+cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_XGBoost_morgan_cdk8": {
+      "family": "XGBoost",
+      "view": "morgan+cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "identity_CatBoost_morgan_cdk8": {
+      "family": "CatBoost",
+      "view": "morgan+cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "join_LightGBM_morgan_cdk8": {
+      "family": "LightGBM",
+      "view": "morgan+cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "join_XGBoost_morgan_cdk8": {
+      "family": "XGBoost",
+      "view": "morgan+cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "join_LightGBM_cdk7_cdk8": {
+      "family": "LightGBM",
+      "view": "cdk7+cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "join_XGBoost_cdk7_cdk8": {
+      "family": "XGBoost",
+      "view": "cdk7+cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "join_LightGBM_morgan_cdk8_ecfp4": {
+      "family": "LightGBM",
+      "view": "morgan+cdk8+ecfp4",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "join_XGBoost_morgan_cdk8_ecfp4": {
+      "family": "XGBoost",
+      "view": "morgan+cdk8+ecfp4",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "context_LightGBM": {
+      "family": "LightGBM",
+      "view": "morgan+cdk8",
+      "method": "context",
+      "balance": true,
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.035,
+        "n_estimators": 450,
+        "min_child_samples": 30
+      }
+    },
+    "context_XGBoost": {
+      "family": "XGBoost",
+      "view": "morgan+cdk8",
+      "method": "context",
+      "balance": true,
+      "params": {
+        "max_depth": 4,
+        "n_estimators": 400
+      }
+    },
+    "context_CatBoost": {
+      "family": "CatBoost",
+      "view": "cdk8",
+      "method": "context",
+      "balance": true,
+      "params": {
+        "depth": 6,
+        "iterations": 500
+      }
+    },
+    "rowmean_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk8",
+      "method": "context",
+      "balance": false,
+      "params": {}
+    },
+    "rowmean_XGBoost": {
+      "family": "XGBoost",
+      "view": "morgan+cdk8",
+      "method": "context",
+      "balance": false,
+      "params": {}
+    },
+    "residual_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk8",
+      "method": "residual",
+      "balance": true,
+      "params": {
+        "num_leaves": 23,
+        "n_estimators": 450,
+        "learning_rate": 0.035
+      }
+    },
+    "residual_XGBoost": {
+      "family": "XGBoost",
+      "view": "morgan+cdk8",
+      "method": "residual",
+      "balance": true,
+      "params": {
+        "max_depth": 4,
+        "n_estimators": 430
+      }
+    },
+    "residual_CatBoost": {
+      "family": "CatBoost",
+      "view": "morgan+cdk8",
+      "method": "residual",
+      "balance": true,
+      "params": {
+        "depth": 6,
+        "iterations": 500
+      }
+    },
+    "exactRidge_cdk8_90": {
+      "family": "RidgeID",
+      "view": "cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 90,
+        "scale": 3
+      }
+    },
+    "exactRidge_cdk8_220": {
+      "family": "RidgeID",
+      "view": "cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 220,
+        "scale": 6
+      }
+    },
+    "exactRidge_cdk8_450": {
+      "family": "RidgeID",
+      "view": "cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 450,
+        "scale": 9
+      }
+    },
+    "exactRidge_morgan_cdk8_90": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 90,
+        "scale": 3
+      }
+    },
+    "exactRidge_morgan_cdk8_220": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 220,
+        "scale": 6
+      }
+    },
+    "exactRidge_morgan_cdk8_450": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 450,
+        "scale": 9
+      }
+    },
+    "exactRidge_morgan_cdk8_ecfp4_90": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8+ecfp4",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 90,
+        "scale": 3
+      }
+    },
+    "exactRidge_morgan_cdk8_ecfp4_220": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8+ecfp4",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 220,
+        "scale": 6
+      }
+    },
+    "exactRidge_morgan_cdk8_ecfp4_450": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8+ecfp4",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 450,
+        "scale": 9
+      }
+    },
+    "pairCorrection_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk8",
+      "method": "correction",
+      "balance": true,
+      "params": {
+        "num_leaves": 20,
+        "n_estimators": 500,
+        "learning_rate": 0.035
+      }
+    },
+    "pairCorrection_XGBoost": {
+      "family": "XGBoost",
+      "view": "morgan",
+      "method": "correction",
+      "balance": true,
+      "params": {
+        "max_depth": 4,
+        "n_estimators": 330
+      }
+    },
+    "identity_LightGBM_robust": {
+      "family": "LightGBM",
+      "view": "morgan+cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {
+        "objective": "regression_l1",
+        "learning_rate": 0.035,
+        "n_estimators": 500
+      }
+    },
+    "wide_direct_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk4096",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "wide_identity_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk4096",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "wide_direct_XGBoost": {
+      "family": "XGBoost",
+      "view": "cdk4096",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "wide_identity_XGBoost": {
+      "family": "XGBoost",
+      "view": "cdk4096",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "wide_direct_CatBoost": {
+      "family": "CatBoost",
+      "view": "cdk4096",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "wide_identity_CatBoost": {
+      "family": "CatBoost",
+      "view": "cdk4096",
+      "method": "identity",
+      "balance": true,
+      "params": {}
+    },
+    "svd_LightGBM_cdk8": {
+      "family": "LightGBM",
+      "view": "cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {},
+      "encoding": "svd"
+    },
+    "svd_LightGBM_morgan": {
+      "family": "LightGBM",
+      "view": "morgan",
+      "method": "identity",
+      "balance": true,
+      "params": {},
+      "encoding": "svd"
+    },
+    "svd_XGBoost_cdk8": {
+      "family": "XGBoost",
+      "view": "cdk8",
+      "method": "identity",
+      "balance": true,
+      "params": {},
+      "encoding": "svd"
+    },
+    "svd_XGBoost_morgan": {
+      "family": "XGBoost",
+      "view": "morgan",
+      "method": "identity",
+      "balance": true,
+      "params": {},
+      "encoding": "svd"
+    },
+    "wide_ridge_60": {
+      "family": "RidgeID",
+      "view": "cdk4096",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 60,
+        "scale": 3
+      }
+    },
+    "poly_ridge_60": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 60,
+        "scale": 3
+      },
+      "encoding": "poly"
+    },
+    "wide_ridge_150": {
+      "family": "RidgeID",
+      "view": "cdk4096",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 150,
+        "scale": 6
+      }
+    },
+    "poly_ridge_150": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 150,
+        "scale": 6
+      },
+      "encoding": "poly"
+    },
+    "wide_ridge_350": {
+      "family": "RidgeID",
+      "view": "cdk4096",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 350,
+        "scale": 9
+      }
+    },
+    "poly_ridge_350": {
+      "family": "RidgeID",
+      "view": "morgan+cdk8",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 350,
+        "scale": 9
+      },
+      "encoding": "poly"
+    },
+    "wide_LightGBM_moderate": {
+      "family": "LightGBM",
+      "view": "cdk4096",
+      "method": "context",
+      "balance": true,
+      "params": {
+        "num_leaves": 20,
+        "learning_rate": 0.04,
+        "n_estimators": 420,
+        "min_child_samples": 25
+      }
+    },
+    "svd_LightGBM_wide": {
+      "family": "LightGBM",
+      "view": "cdk4096",
+      "method": "identity",
+      "balance": true,
+      "params": {
+        "num_leaves": 24,
+        "n_estimators": 340
+      },
+      "encoding": "svd"
+    },
+    "wide_Context_residual": {
+      "family": "LightGBM",
+      "view": "cdk4096",
+      "method": "residual",
+      "balance": true,
+      "params": {
+        "num_leaves": 20,
+        "n_estimators": 430
+      }
+    },
+    "radius3_LightGBM": {
+      "family": "LightGBM",
+      "view": "radius3",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "radius3_XGBoost": {
+      "family": "XGBoost",
+      "view": "radius3",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "count3_LightGBM": {
+      "family": "LightGBM",
+      "view": "count3",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "count3_XGBoost": {
+      "family": "XGBoost",
+      "view": "count3",
+      "method": "direct",
+      "balance": true,
+      "params": {}
+    },
+    "count_cdk_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk8+count3",
+      "method": "direct",
+      "balance": true,
+      "params": {
+        "n_estimators": 400,
+        "num_leaves": 28,
+        "learning_rate": 0.035
+      }
+    },
+    "count_cdk_XGBoost": {
+      "family": "XGBoost",
+      "view": "cdk8+count3",
+      "method": "direct",
+      "balance": true,
+      "params": {
+        "n_estimators": 340,
+        "max_depth": 5,
+        "colsample_bytree": 0.15
+      }
+    },
+    "count_cdk_ridge": {
+      "family": "RidgeID",
+      "view": "cdk8+count3",
+      "method": "ridge",
+      "balance": true,
+      "params": {
+        "alpha": 350,
+        "scale": 5
+      }
+    },
+    "weighted_LightGBM": {
+      "family": "LightGBM",
+      "view": "cdk4096",
+      "method": "direct",
+      "balance": true,
+      "params": {},
+      "paper_weight": 0.35
+    },
+    "weighted_XGBoost": {
+      "family": "XGBoost",
+      "view": "morgan+cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {},
+      "paper_weight": 0.35
+    },
+    "MLP_cdk": {
+      "family": "MLP",
+      "view": "cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {},
+      "hidden": [
+        80,
+        24
+      ],
+      "alpha": 8.0,
+      "projection": 52
+    },
+    "MLP_multi": {
+      "family": "MLP",
+      "view": "morgan+cdk8",
+      "method": "direct",
+      "balance": true,
+      "params": {},
+      "hidden": [
+        96,
+        24
+      ],
+      "alpha": 12.0,
+      "projection": 36
+    }
+  },
+  "validation_source": "3 grouped DOI blocks within the 6048 training records",
+  "test_reference": "fixed 1254 rows",
+  "train_source_digest": "8b74494597e57a0cd089b7466eb1e3133db84799bd0211dcc5d7926fdbfe6dfa",
+  "split_digest": "7340e5e0c1d2796784f9e941f4cd569a33364e2d6f582393c9ae6f6b0652abd9"
+}

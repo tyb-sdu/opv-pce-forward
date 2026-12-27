@@ -1,0 +1,83 @@
+{
+  "seeds": [
+    42,
+    103,
+    2026,
+    31415,
+    92821
+  ],
+  "models": {
+    "LightGBM_CDK": {
+      "family": "LightGBM",
+      "view": "cdk8",
+      "method": "direct",
+      "params": {}
+    },
+    "CatBoost_CDK": {
+      "family": "CatBoost",
+      "view": "cdk8",
+      "method": "direct",
+      "params": {}
+    },
+    "ExtraTrees_CDK": {
+      "family": "ExtraTrees",
+      "view": "cdk8",
+      "method": "direct",
+      "params": {}
+    },
+    "ElasticNet_CDK": {
+      "family": "ElasticNet",
+      "view": "cdk8",
+      "method": "direct",
+      "params": {}
+    },
+    "CatBoost_Morgan": {
+      "family": "CatBoost",
+      "view": "morgan",
+      "method": "direct",
+      "params": {}
+    },
+    "RandomForest_CDK": {
+      "family": "RandomForest",
+      "view": "cdk8",
+      "method": "direct",
+      "params": {}
+    },
+    "HistGBR_CDK": {
+      "family": "HistGBR",
+      "view": "cdk8",
+      "method": "direct",
+      "params": {}
+    }
+  },
+  "primary_seed": 42,
+  "split_source": "pce_stratified_01",
+  "input_columns": [
+    "Donor_smiles",
+    "Acceptor_smiles",
+    "Is_polymer_donor",
+    "Is_polymer_acceptor",
+    "DA_ratio_num",
+    "Additive_ratio_vol_percent",
+    "Blend_concentration_mg_ml",
+    "Active_layer_thickness_nm",
+    "Annealing_temperature_c",
+    "Annealing_time_min",
+    "Solvent",
+    "Additive",
+    "Spin_coating_rate_rpm"
+  ],
+  "source_hash": "8b74494597e57a0cd089b7466eb1e3133db84799bd0211dcc5d7926fdbfe6dfa",
+  "controls": [
+    "row_plain",
+    "doi_size_matched",
+    "original_DOI_test"
+  ],
+  "assignment_hashes": {
+    "42": "dbf5df79e5292c370182fa9f2327d3b415cf0ecbc9847daf565bd164b652ec9f",
+    "103": "ec43dbd47eea4bfb62771fb291c90f5b5e990d59427cef066f96bd56b22f5a33",
+    "2026": "900758d7ec09a0c4c76d20316af1cf6cdccd926092f690e574d3834c9910419f",
+    "31415": "aa464c3f7a1842b5b207ab2989f01706846f3caaf4371582ec63b0e32c303a23",
+    "92821": "114d1d6f81fba347c5fd2e494370bb42892fff6d91edd3723d11b4c939298218"
+  }
+}

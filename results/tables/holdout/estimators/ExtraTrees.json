@@ -1,0 +1,54 @@
+{
+  "name": "ExtraTrees",
+  "selected": {
+    "n_estimators": 280,
+    "max_features": 0.26,
+    "min_samples_leaf": 4
+  },
+  "validation": [
+    {
+      "option": 1,
+      "parameters": {
+        "n_estimators": 320,
+        "max_features": 0.5,
+        "min_samples_leaf": 2
+      },
+      "n": 1184,
+      "pearson_r": 0.8123132845109466,
+      "mae_pce_pp": 2.406497829355534,
+      "rmse_pce_pp": 3.104496830585887,
+      "r_squared": 0.6377247562282564,
+      "bias_pce_pp": 0.4491413407616248
+    },
+    {
+      "option": 2,
+      "parameters": {
+        "n_estimators": 300,
+        "max_features": 0.15,
+        "min_samples_leaf": 1
+      },
+      "n": 1184,
+      "pearson_r": 0.8092774195137068,
+      "mae_pce_pp": 2.4034719872439387,
+      "rmse_pce_pp": 3.1513232171678434,
+      "r_squared": 0.6267136460201322,
+      "bias_pce_pp": 0.4900072755456318
+    },
+    {
+      "option": 3,
+      "parameters": {
+        "n_estimators": 280,
+        "max_features": 0.26,
+        "min_samples_leaf": 4
+      },
+      "n": 1184,
+      "pearson_r": 0.8160059913753069,
+      "mae_pce_pp": 2.34780206194889,
+      "rmse_pce_pp": 3.0497315012807804,
+      "r_squared": 0.6503935575219162,
+      "bias_pce_pp": 0.43221125139351396
+    }
+  ],
+  "warnings": [],
+  "seconds": 123.55
+}

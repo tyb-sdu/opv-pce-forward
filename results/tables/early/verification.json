@@ -1,0 +1,19 @@
+{
+  "source_labels_and_predictions_verified": true,
+  "old_rows": 6265,
+  "new_rows": 1037,
+  "single_fold_per_historical_doi": true,
+  "shared_dois": 0,
+  "pearson_verification": "Recomputed from saved out-of-fold and holdout predictions",
+  "doi_bootstrap_repetitions": 1200,
+  "cv_model": "CatBoost",
+  "highest_holdout_model": "XGBoost",
+  "added_process_delta_r_interval": [
+    -0.007438692334004032,
+    0.07792236036114754
+  ],
+  "top_test_minus_cv_best_delta_r_interval": [
+    -0.021137257354850825,
+    0.03664946150671944
+  ]
+}

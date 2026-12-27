@@ -1,0 +1,139 @@
+{
+  "models": {
+    "GBRT": {
+      "name": "GBRT",
+      "option": 6,
+      "trees": 100,
+      "parameters": {
+        "max_depth": 6,
+        "learning_rate": 0.04,
+        "max_features": 0.08,
+        "min_samples_leaf": 10,
+        "subsample": 0.9,
+        "loss": "squared_error",
+        "n_estimators": 100
+      },
+      "r0": 0.752418105384179,
+      "r1": 0.8264008404239183,
+      "r2": 0.7726729383088669,
+      "mean_r": 0.783830628038988,
+      "mean_mae": 2.418855943762582
+    },
+    "XGBoost": {
+      "name": "XGBoost",
+      "option": 2,
+      "trees": 240,
+      "parameters": {
+        "max_depth": 6,
+        "learning_rate": 0.04,
+        "min_child_weight": 3,
+        "reg_lambda": 8,
+        "reg_alpha": 3,
+        "subsample": 0.8,
+        "colsample_bytree": 0.15,
+        "gamma": 1.0,
+        "n_estimators": 240
+      },
+      "r0": 0.759382763759417,
+      "r1": 0.8188560486810728,
+      "r2": 0.7781544519881859,
+      "mean_r": 0.7854644214762252,
+      "mean_mae": 2.3840102553105855
+    },
+    "LightGBM": {
+      "name": "LightGBM",
+      "option": 1,
+      "trees": 260,
+      "parameters": {
+        "num_leaves": 42,
+        "max_depth": 6,
+        "learning_rate": 0.025,
+        "min_child_samples": 25,
+        "reg_lambda": 6.0,
+        "reg_alpha": 0.35,
+        "subsample": 1.0,
+        "colsample_bytree": 0.25,
+        "objective": "regression",
+        "n_estimators": 260
+      },
+      "r0": 0.7617481481896883,
+      "r1": 0.8255866632674281,
+      "r2": 0.7759604889993104,
+      "mean_r": 0.7877651001521423,
+      "mean_mae": 2.375138852857283
+    },
+    "CatBoost": {
+      "name": "CatBoost",
+      "option": 3,
+      "trees": 200,
+      "parameters": {
+        "depth": 7,
+        "learning_rate": 0.045,
+        "l2_leaf_reg": 6,
+        "rsm": 0.3,
+        "random_strength": 1.5,
+        "iterations": 200
+      },
+      "r0": 0.7538556488019387,
+      "r1": 0.8158212672736774,
+      "r2": 0.7709463804923435,
+      "mean_r": 0.7802077655226531,
+      "mean_mae": 2.438660040425054
+    },
+    "ExtraTrees": {
+      "name": "ExtraTrees",
+      "option": 1,
+      "trees": 0,
+      "parameters": {
+        "max_features": 0.075,
+        "min_samples_leaf": 1,
+        "max_depth": null,
+        "n_estimators": 240
+      },
+      "r0": 0.7508117686009954,
+      "r1": 0.8159960578171688,
+      "r2": 0.7700480675936164,
+      "mean_r": 0.7789519646705935,
+      "mean_mae": 2.424237143092084
+    },
+    "ElasticNet": {
+      "name": "ElasticNet",
+      "option": 5,
+      "trees": 0,
+      "parameters": {
+        "alpha": 0.25,
+        "l1_ratio": 0.025
+      },
+      "r0": 0.7366153994864083,
+      "r1": 0.8133888666207678,
+      "r2": 0.7560424953665675,
+      "mean_r": 0.7686822538245813,
+      "mean_mae": 2.4829993133342088
+    },
+    "Ridge": {
+      "name": "Ridge",
+      "option": 6,
+      "trees": 0,
+      "parameters": {
+        "alpha": 2000.0
+      },
+      "r0": 0.7380495914490857,
+      "r1": 0.81559716098122,
+      "r2": 0.7556289992414205,
+      "mean_r": 0.7697585838905754,
+      "mean_mae": 2.4998267022331753
+    }
+  },
+  "ensemble": {
+    "GBRT": 0.0529084765822648,
+    "XGBoost": 0.08494463834033626,
+    "LightGBM": 0.3782191841623189,
+    "CatBoost": 0.0,
+    "ExtraTrees": 0.2273499690773539,
+    "ElasticNet": 0.0,
+    "Ridge": 0.2565777318377261
+  },
+  "candidates": 494,
+  "weight_method": "nonnegative sum 1, maximize mean validation r minus 0.002 times squared weight norm",
+  "plan_sha256": "0f7d3041dd9a551f6dadb900da34030eed7a2a7d179e607492d0ce6cbfa49c43"
+}

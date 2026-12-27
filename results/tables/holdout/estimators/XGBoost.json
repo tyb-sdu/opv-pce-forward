@@ -1,0 +1,62 @@
+{
+  "name": "XGBoost",
+  "selected": {
+    "n_estimators": 600,
+    "learning_rate": 0.04,
+    "max_depth": 4,
+    "min_child_weight": 10,
+    "reg_lambda": 10
+  },
+  "validation": [
+    {
+      "option": 1,
+      "parameters": {
+        "n_estimators": 520,
+        "learning_rate": 0.045,
+        "max_depth": 5,
+        "min_child_weight": 4,
+        "reg_lambda": 4
+      },
+      "n": 1184,
+      "pearson_r": 0.8187016262699887,
+      "mae_pce_pp": 2.3300804784390574,
+      "rmse_pce_pp": 2.9883330107907033,
+      "r_squared": 0.6643287078626015,
+      "bias_pce_pp": 0.33847371001219434
+    },
+    {
+      "option": 2,
+      "parameters": {
+        "n_estimators": 600,
+        "learning_rate": 0.04,
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "reg_lambda": 10
+      },
+      "n": 1184,
+      "pearson_r": 0.8249582859099001,
+      "mae_pce_pp": 2.294408674771721,
+      "rmse_pce_pp": 2.92461585382637,
+      "r_squared": 0.6784904515049692,
+      "bias_pce_pp": 0.1854691544771195
+    },
+    {
+      "option": 3,
+      "parameters": {
+        "n_estimators": 410,
+        "learning_rate": 0.05,
+        "max_depth": 7,
+        "min_child_weight": 6,
+        "reg_lambda": 8
+      },
+      "n": 1184,
+      "pearson_r": 0.8138773646507652,
+      "mae_pce_pp": 2.353207645367932,
+      "rmse_pce_pp": 3.0325483891831837,
+      "r_squared": 0.6543220365624408,
+      "bias_pce_pp": 0.31916947774307153
+    }
+  ],
+  "warnings": [],
+  "seconds": 19.52
+}

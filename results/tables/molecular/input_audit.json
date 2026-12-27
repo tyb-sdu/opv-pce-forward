@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "workbook": "OPV_database_b02_renormalized.xlsx",
+      "sha256": "97d88653ebe3a13f86ab968175de77ede7c2b960f94e77c36e843ea81210e138",
+      "records": 6265
+    },
+    {
+      "workbook": "2025.1-2026.7终.xlsx",
+      "sha256": "bf9f3aea1fbd9a4156f93a9f77e729cece3a62ddb86da34efa5ecf4b5dfc8f0b",
+      "records": 1037
+    }
+  ],
+  "target": "PCE_max_percent",
+  "process_columns": [
+    "DA_ratio_num",
+    "Additive_ratio_vol_percent",
+    "Blend_concentration_mg_ml",
+    "Active_layer_thickness_nm",
+    "Annealing_temperature_c",
+    "Annealing_time_min",
+    "Solvent",
+    "Additive",
+    "Spin_coating_rate_rpm"
+  ],
+  "polymer_columns": [
+    "Is_polymer_donor",
+    "Is_polymer_acceptor"
+  ],
+  "target_strata": "[0,2), ..., [16,18), [18,+inf)",
+  "split_seed": 42,
+  "n_train": 5841,
+  "n_test": 1461,
+  "test_seen_pairs": 1342,
+  "morgan": {
+    "radius": 2,
+    "bits_per_role": 1024,
+    "use_chirality": true,
+    "varying_bits": 1669
+  },
+  "extra_trees_for_both": {
+    "max_features": 0.075,
+    "min_samples_leaf": 1,
+    "max_depth": null,
+    "n_estimators": 240,
+    "random_state": 42,
+    "n_jobs": 6
+  }
+}

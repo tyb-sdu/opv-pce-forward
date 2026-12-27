@@ -1,0 +1,47 @@
+{
+  "source_workbooks": [
+    {
+      "data": "data/historical.xlsx",
+      "workbook": "OPV_database_b02_renormalized.xlsx",
+      "sha256": "8e9fc1f8a933cddad21e1b3678d633343cc8cb81dabd1f29ec0a08aa06de3c83"
+    },
+    {
+      "data": "data/recent.xlsx",
+      "workbook": "2025.1-2026.7终.xlsx",
+      "sha256": "bf9f3aea1fbd9a4156f93a9f77e729cece3a62ddb86da34efa5ecf4b5dfc8f0b"
+    }
+  ],
+  "input_columns": [
+    "Donor_smiles",
+    "Acceptor_smiles",
+    "Is_polymer_donor",
+    "Is_polymer_acceptor",
+    "DA_ratio_num",
+    "Additive_ratio_vol_percent",
+    "Blend_concentration_mg_ml",
+    "Active_layer_thickness_nm",
+    "Annealing_temperature_c",
+    "Annealing_time_min",
+    "Solvent",
+    "Additive",
+    "Spin_coating_rate_rpm"
+  ],
+  "target": "PCE_max_percent",
+  "n": 7302,
+  "model_features": 2061,
+  "doi_groups": 676,
+  "baseline_folds": "pooled_01/predictions_oof.csv",
+  "added_models": [
+    "ElasticNet",
+    "PLSRegression",
+    "LinearSVR",
+    "HistGBR",
+    "RandomForest",
+    "CatBoost_depth7",
+    "LightGBM",
+    "LightGBM_regularized"
+  ],
+  "seed": 42,
+  "fold_preprocessing": "fit each training fold only",
+  "failed_models": {}
+}

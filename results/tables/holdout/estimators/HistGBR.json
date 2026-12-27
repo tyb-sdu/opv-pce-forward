@@ -1,0 +1,66 @@
+{
+  "name": "HistGBR",
+  "selected": {
+    "max_iter": 250,
+    "learning_rate": 0.075,
+    "max_leaf_nodes": 31,
+    "l2_regularization": 5,
+    "min_samples_leaf": 12,
+    "max_features": 0.35
+  },
+  "validation": [
+    {
+      "option": 1,
+      "parameters": {
+        "max_iter": 390,
+        "learning_rate": 0.06,
+        "max_leaf_nodes": 23,
+        "l2_regularization": 2,
+        "min_samples_leaf": 14,
+        "max_features": 0.6
+      },
+      "n": 1184,
+      "pearson_r": 0.8185413531397003,
+      "mae_pce_pp": 2.322648427763075,
+      "rmse_pce_pp": 3.0205208539011994,
+      "r_squared": 0.6570586187592516,
+      "bias_pce_pp": 0.4038672863273442
+    },
+    {
+      "option": 2,
+      "parameters": {
+        "max_iter": 320,
+        "learning_rate": 0.06,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 8,
+        "min_samples_leaf": 22,
+        "max_features": 0.45
+      },
+      "n": 1184,
+      "pearson_r": 0.8055227839865691,
+      "mae_pce_pp": 2.415501199200543,
+      "rmse_pce_pp": 3.1034914717877977,
+      "r_squared": 0.6379593563258961,
+      "bias_pce_pp": 0.42008372578650727
+    },
+    {
+      "option": 3,
+      "parameters": {
+        "max_iter": 250,
+        "learning_rate": 0.075,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 5,
+        "min_samples_leaf": 12,
+        "max_features": 0.35
+      },
+      "n": 1184,
+      "pearson_r": 0.8219372089485879,
+      "mae_pce_pp": 2.289973756040094,
+      "rmse_pce_pp": 2.991764427295117,
+      "r_squared": 0.6635573819674223,
+      "bias_pce_pp": 0.35744284158794537
+    }
+  ],
+  "warnings": [],
+  "seconds": 47.64
+}

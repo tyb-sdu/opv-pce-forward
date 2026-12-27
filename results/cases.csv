@@ -1,0 +1,294 @@
+case_id,protocol,stage,model,features,runs,n_min,n_max,mean_r,mean_mae,mean_rmse,mean_r2,weights,entrypoint
+S001,stratified,分层首轮,CDK_role_ridge,CDK、工艺、聚合物标记,5,1461,1461,0.9020562029468397,1.5531533198789387,2.1559738038476572,0.8110610357745515,no-weights,experiments/holdout/stratified/compare_stratified.py
+S002,stratified,分层首轮,CDK_selected_ensemble,CDK、工艺、聚合物标记,5,1461,1461,0.9101789180971493,1.4908667512679532,2.07442275576342,0.8251653409338437,no-weights,experiments/holdout/stratified/compare_stratified.py
+S003,stratified,分层首轮,GBRT_original_Morgan,Morgan、工艺、聚合物标记,5,1461,1461,0.8780656518311492,1.8275014692185418,2.393249794736024,0.7673559245525654,no-weights,experiments/holdout/stratified/compare_stratified.py
+S004,stratified,分层首轮,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,5,1461,1461,0.9029547587825544,1.5737100614542507,2.146662293463536,0.8127804356409649,no-weights,experiments/holdout/stratified/compare_stratified.py
+S005,stratified,分层扩展,CatBoost_CDK,CDK、工艺、聚合物标记,5,1461,1461,0.8842989167354613,1.7350519003805864,2.331253796207766,0.7792083720493493,no-weights,experiments/holdout/stratified_extended/compare_more.py
+S006,stratified,分层扩展,CatBoost_Morgan,Morgan、工艺、聚合物标记,5,1461,1461,0.8677999240102482,1.8992020920258756,2.483117850526097,0.7495710624634647,no-weights,experiments/holdout/stratified_extended/compare_more.py
+S007,stratified,分层扩展,ElasticNet_CDK,CDK、工艺、聚合物标记,5,1461,1461,0.8458509036446105,2.0459970712966458,2.6608609607667546,0.7122297129962182,no-weights,experiments/holdout/stratified_extended/compare_more.py
+S008,stratified,分层扩展,ExtraTrees_CDK,CDK、工艺、聚合物标记,5,1461,1461,0.9318653126532961,1.1058175581425038,1.8134009849154968,0.8662720082509917,no-weights,experiments/holdout/stratified_extended/compare_more.py
+S009,stratified,分层扩展,HistGBR_CDK,CDK、工艺、聚合物标记,5,1461,1461,0.926782301236717,1.2513656423573765,1.86536335914953,0.8586054415752653,no-weights,experiments/holdout/stratified_extended/compare_more.py
+S010,stratified,分层扩展,LightGBM_CDK,CDK、工艺、聚合物标记,5,1461,1461,0.9038481954094341,1.5478647709437428,2.135323769418079,0.8147850621103728,no-weights,experiments/holdout/stratified_extended/compare_more.py
+S011,stratified,分层扩展,RandomForest_CDK,CDK、工艺、聚合物标记,5,1461,1461,0.9191823930510938,1.3452140262491454,1.962189986468062,0.8435963819791612,no-weights,experiments/holdout/stratified_extended/compare_more.py
+S012,stratified,各训练集内重选参数,Ridge,CDK、工艺、聚合物标记,5,1461,1461,0.9067560140902475,1.496028495028624,2.1041027780740524,0.8200664905638122,no-weights,experiments/holdout/stratified_extended/train_only.py
+S013,stratified,各训练集内重选参数,LightGBM,CDK、工艺、聚合物标记,5,1461,1461,0.9226765158334601,1.3063893840573715,1.9163453794910779,0.8507918198558562,no-weights,experiments/holdout/stratified_extended/train_only.py
+S014,stratified,各训练集内重选参数,CatBoost,CDK、工艺、聚合物标记,5,1461,1461,0.9145410376054107,1.4198472442403574,2.0150997415893124,0.8350404211767929,no-weights,experiments/holdout/stratified_extended/train_only.py
+S015,stratified,各训练集内重选参数,Train_only_blend,CDK、工艺、聚合物标记,5,1461,1461,0.9221422355224049,1.3346585923307117,1.9292958569114744,0.8487807471014902,no-weights,experiments/holdout/stratified_extended/train_only.py
+S016,stratified,Morgan 与 CDK 配对,ElasticNet,Morgan、工艺、聚合物标记,5,1461,1461,0.8191713398833063,2.2469675963403755,2.8637823709493038,0.6666787578047118,no-weights,experiments/holdout/fingerprint_comparison/compare_morgan.py
+S017,stratified,Morgan 与 CDK 配对,ExtraTrees,Morgan、工艺、聚合物标记,5,1461,1461,0.9345996714383631,1.0746805851294041,1.7783570616274371,0.8712328787987292,no-weights,experiments/holdout/fingerprint_comparison/compare_morgan.py
+S018,stratified,Morgan 与 CDK 配对,HistGBR,Morgan、工艺、聚合物标记,5,1461,1461,0.927577369498065,1.2535938674253964,1.8561447740797532,0.8599998231041956,no-weights,experiments/holdout/fingerprint_comparison/compare_morgan.py
+S019,stratified,Morgan 与 CDK 配对,LightGBM,Morgan、工艺、聚合物标记,5,1461,1461,0.8938962820678895,1.6666813953487236,2.2413121936219875,0.7959386154681212,no-weights,experiments/holdout/fingerprint_comparison/compare_morgan.py
+S020,stratified,Morgan 与 CDK 配对,RandomForest,Morgan、工艺、聚合物标记,5,1461,1461,0.9173752619293005,1.3896043925847328,1.9866719840112552,0.8396665894706394,no-weights,experiments/holdout/fingerprint_comparison/compare_morgan.py
+S021,stratified,Morgan 与 CDK 配对,RoleRidge,Morgan、工艺、聚合物标记,5,1461,1461,0.9037865395873558,1.5337515345680004,2.1355058833708886,0.8146351188501694,no-weights,experiments/holdout/fingerprint_comparison/compare_morgan.py
+S022,stratified,初次 Chemprop,Chemprop+ExtraTrees,Chemprop 128 维、原工艺与聚合物标记,1,1461,1461,0.9423038207637469,1.0249974291258883,1.6790481456974975,0.885842008285872,encoder+estimator,experiments/molecular/run_chemprop.py
+S023,stratified,增加或删减工艺特征,Joint_QMLACVR_none,Morgan 与 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火、混合膜 RMS 粗糙度,1,1461,1461,0.9547905032101377,0.9056366351733217,1.485206518142946,0.9106789717010588,encoder-only,experiments/molecular/featureset/score.py
+S024,stratified,增加或删减工艺特征,Chemprop_QMLACVR_none,给受体 Chemprop 128 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火、混合膜 RMS 粗糙度,1,1461,1461,0.9532552282905145,0.9160014574944704,1.5093839534870017,0.9077472165961167,encoder-only,experiments/molecular/featureset/score.py
+S025,stratified,增加或删减工艺特征,ChemD_MorganA_QMLACV_none,供体 Chemprop、受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9531883450275797,0.9279767157401978,1.5177997137201291,0.9067156146649225,encoder-only,experiments/molecular/featureset/score.py
+S026,stratified,增加或删减工艺特征,Joint22_QMLACV_none,Morgan 与扩展上下文 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9530755706135208,0.9284661905305134,1.5217917190378172,0.906224269887777,encoder-only,experiments/molecular/featureset/score.py
+S027,stratified,增加或删减工艺特征,Morgan_QMLACVR_none,给受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火、混合膜 RMS 粗糙度,1,1461,1461,0.9528918669228286,0.9172920795576635,1.5152197308360975,0.9070324780375669,no-weights,experiments/molecular/featureset/score.py
+S028,stratified,增加或删减工艺特征,Joint_QMLACV_none,Morgan 与 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9527439071112338,0.9339270106431237,1.5263755692244314,0.9056584877472689,encoder-only,experiments/molecular/featureset/score.py
+S029,stratified,增加或删减工艺特征,Joint_QMLACV_spin,Morgan 与 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火 · 去掉旋涂,1,1461,1461,0.952477480856073,0.928063829456748,1.5304900032486832,0.9051491962042664,encoder-only,experiments/molecular/featureset/score.py
+S030,stratified,增加或删减工艺特征,Morgan_QMLACV_spin,给受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火 · 去掉旋涂,1,1461,1461,0.9520665607706476,0.9331029684778217,1.534952555973617,0.9045952640645685,no-weights,experiments/molecular/featureset/score.py
+S031,stratified,增加或删减工艺特征,Morgan_QMLACV_none,给受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9517092056552539,0.9411567206982517,1.5410628171940406,0.9038341875862375,no-weights,experiments/molecular/featureset/score.py
+S032,stratified,增加或删减工艺特征,Chemprop_QMLACV_none,给受体 Chemprop 128 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9515548431352374,0.9396601555794579,1.5439082949765435,0.9034787311996635,encoder-only,experiments/molecular/featureset/score.py
+S033,stratified,增加或删减工艺特征,BothChem_QMLACV_none,两组 Chemprop 表示 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9515425590039402,0.9393289958905079,1.5445916039328313,0.9033932747736391,encoder-only,experiments/molecular/featureset/score.py
+S034,stratified,增加或删减工艺特征,Chemprop_QMLAV_none,给受体 Chemprop 128 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、溶剂蒸气与真空退火,1,1461,1461,0.9513279932539062,0.945729790763556,1.5477776430436696,0.9029943210990711,encoder-only,experiments/molecular/featureset/score.py
+S035,stratified,增加或删减工艺特征,Chemprop22_QMLACV_none,扩展上下文 Chemprop · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9506437386665573,0.9449536083338771,1.5588959830702642,0.9015956499927653,encoder-only,experiments/molecular/featureset/score.py
+S036,stratified,增加或删减工艺特征,MorganD_ChemA_QMLACV_none,供体 Morgan、受体 Chemprop · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,1,1461,1461,0.9502633664104454,0.9563616350679853,1.5641837968110444,0.9009269377894774,encoder-only,experiments/molecular/featureset/score.py
+S037,stratified,增加或删减工艺特征,Joint_base_none,Morgan 与 Chemprop 拼接 · 基础输入,1,1461,1461,0.9437088124759218,1.0193516636567754,1.659393274055519,0.8884990232054315,encoder-only,experiments/molecular/featureset/score.py
+S038,stratified,增加或删减工艺特征,process_only_QMLACV_none,无分子向量 · 基础工艺＋扩展工艺与器件信息,1,1461,1461,0.8818684915968478,1.5773968699420946,2.3526241777301,0.7758776678655679,no-weights,experiments/molecular/featureset/score.py
+S039,stratified,维度 · 验证选轮,Chemprop 64 维,给受体各 64 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9415532872556109,1.0286180855945322,1.6894992548506744,0.8844164497082186,encoder+estimator,experiments/molecular/dimensions/compare.py
+S040,stratified,维度 · 固定40轮,Chemprop 64 维,给受体各 64 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9419745323016592,1.0236445593887598,1.6827112352648126,0.8853433601677148,encoder+estimator,experiments/molecular/dimensions/fixed.py
+S041,stratified,维度 · 验证选轮,Chemprop 128 维,给受体各 128 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9418293086186591,1.0270109597857096,1.685897406504451,0.8849087501899358,encoder+estimator,experiments/molecular/dimensions/compare.py
+S042,stratified,维度 · 固定40轮,Chemprop 128 维,给受体各 128 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9423599688212412,1.0266835076126728,1.6783587318808706,0.8859357351268871,encoder+estimator,experiments/molecular/dimensions/fixed.py
+S043,stratified,维度 · 验证选轮,Chemprop 256 维,给受体各 256 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9425627679669023,1.0237744254272279,1.6745354699845179,0.8864548146768516,encoder+estimator,experiments/molecular/dimensions/compare.py
+S044,stratified,维度 · 固定40轮,Chemprop 256 维,给受体各 256 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9439066301314585,1.0200716445271014,1.655658099402887,0.8890004195898423,encoder+estimator,experiments/molecular/dimensions/fixed.py
+S045,stratified,维度 · 验证选轮,Chemprop 300 维,给受体各 300 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9438211637986944,1.0203677274582212,1.6567072300893264,0.8888597021771334,encoder+estimator,experiments/molecular/dimensions/compare.py
+S046,stratified,维度 · 固定40轮,Chemprop 300 维,给受体各 300 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9436602769800093,1.025153909089136,1.6581898192318125,0.888660694018426,encoder+estimator,experiments/molecular/dimensions/fixed.py
+S047,stratified,维度 · 验证选轮,Chemprop 512 维,给受体各 512 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9431445930270097,1.0250013818024428,1.666350581383183,0.88756208703226,encoder+estimator,experiments/molecular/dimensions/compare.py
+S048,stratified,维度 · 固定40轮,Chemprop 512 维,给受体各 512 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9437813029319085,1.024464631316799,1.6567705522425749,0.8888512060743359,encoder+estimator,experiments/molecular/dimensions/fixed.py
+S049,stratified,维度 · 验证选轮,Chemprop 1024 维,给受体各 1024 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9427906356069853,1.026932631574205,1.671138875822719,0.886914973068189,encoder+estimator,experiments/molecular/dimensions/compare.py
+S050,stratified,维度 · 固定40轮,Chemprop 1024 维,给受体各 1024 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9432312776667354,1.0255417005342589,1.664328096541013,0.8878348579301751,encoder+estimator,experiments/molecular/dimensions/fixed.py
+S051,stratified,维度 · 验证选轮,Chemprop 2048 维,给受体各 2048 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9442978455481191,1.0166322979322122,1.649717657044263,0.889795515729133,encoder+estimator,experiments/molecular/dimensions/compare.py
+S052,stratified,维度 · 固定40轮,Chemprop 2048 维,给受体各 2048 维 · 原工艺与标记 · ExtraTrees,1,1461,1461,0.9441077033653276,1.0161981688872224,1.6526368590144298,0.8894051534377561,encoder+estimator,experiments/molecular/dimensions/fixed.py
+D001,holdout,最初固定划分,Ridge,Morgan、工艺、聚合物标记,1,1254,1254,0.7558855288352018,2.7227417356828925,3.48547060855845,0.5210747737727746,no-weights,experiments/holdout/train_holdout.py
+D002,holdout,最初固定划分,GBRT,Morgan、工艺、聚合物标记,1,1254,1254,0.7983647347279847,2.4380734344949113,3.0511856211693362,0.6329864306233409,no-weights,experiments/holdout/train_holdout.py
+D003,holdout,增加传统模型,BayesianRidge,Morgan、工艺、聚合物标记,1,1254,1254,0.7039851051095591,2.9858189824756027,3.9276802342971475,0.39184103989277097,no-weights,experiments/holdout/estimators/compare.py
+D004,holdout,增加传统模型,MLP,Morgan、工艺、聚合物标记,1,1254,1254,0.7525406664742506,2.5893797126888556,3.413643200599536,0.5406104463069984,no-weights,experiments/holdout/estimators/compare.py
+D005,holdout,增加传统模型,CatBoost,Morgan、工艺、聚合物标记,1,1254,1254,0.7796359451654008,2.4967787106844614,3.2051775546896355,0.5950055713017204,no-weights,experiments/holdout/estimators/compare.py
+D006,holdout,增加传统模型,AdaBoost,Morgan、工艺、聚合物标记,1,1254,1254,0.7818931608015602,2.6240307608540747,3.210011160899562,0.5937831368931783,no-weights,experiments/holdout/estimators/compare.py
+D007,holdout,增加传统模型,ExtraTrees,Morgan、工艺、聚合物标记,1,1254,1254,0.7896574643341997,2.3520975627155507,3.091908418710595,0.6231243253952521,no-weights,experiments/holdout/estimators/compare.py
+D008,holdout,增加传统模型,LightGBM,Morgan、工艺、聚合物标记,1,1254,1254,0.7917344686476699,2.4069794998883154,3.106013810334122,0.6196778424463247,no-weights,experiments/holdout/estimators/compare.py
+D009,holdout,增加传统模型,HistGBR,Morgan、工艺、聚合物标记,1,1254,1254,0.7922995769759043,2.4374594535745318,3.1068378912842043,0.619476003149052,no-weights,experiments/holdout/estimators/compare.py
+D010,holdout,增加传统模型,RandomForest,Morgan、工艺、聚合物标记,1,1254,1254,0.7925535061220922,2.3661566075848044,3.073791058101722,0.6275280702101995,no-weights,experiments/holdout/estimators/compare.py
+D011,holdout,增加传统模型,ElasticNet,Morgan、工艺、聚合物标记,1,1254,1254,0.7937990771805101,2.4517361618797433,3.084581323135803,0.6249084223186419,no-weights,experiments/holdout/estimators/compare.py
+D012,holdout,增加传统模型,XGBoost,Morgan、工艺、聚合物标记,1,1254,1254,0.7970626020245682,2.3870457565495466,3.059228906301244,0.6310488980992863,no-weights,experiments/holdout/estimators/compare.py
+D013,holdout,调参后测试,Ridge,Morgan、工艺、聚合物标记,1,1254,1254,0.7855959713072935,2.524809343271152,3.148360189186524,0.6092367728748838,estimator,experiments/holdout/tuning/refit.py
+D014,holdout,调参后测试,ElasticNet,Morgan、工艺、聚合物标记,1,1254,1254,0.7869415699875205,2.5102343426208695,3.1376160048887574,0.6118992816300486,estimator,experiments/holdout/tuning/refit.py
+D015,holdout,调参后测试,LightGBM,Morgan、工艺、聚合物标记,1,1254,1254,0.7903917465234148,2.4282203432889804,3.093926790305015,0.6226321223061885,estimator,experiments/holdout/tuning/refit.py
+D016,holdout,调参后测试,CatBoost,Morgan、工艺、聚合物标记,1,1254,1254,0.7919161444516524,2.4381031637729413,3.0896112474353883,0.6236841261705611,estimator,experiments/holdout/tuning/refit.py
+D017,holdout,调参后测试,ExtraTrees,Morgan、工艺、聚合物标记,1,1254,1254,0.7942469610269923,2.327932583884802,3.0655991888672083,0.629510752440994,estimator,experiments/holdout/tuning/refit.py
+D018,holdout,调参后测试,GBRT,Morgan、工艺、聚合物标记,1,1254,1254,0.799057520115984,2.4347829103833023,3.0540127600319655,0.6323059875706853,estimator,experiments/holdout/tuning/refit.py
+D019,holdout,调参后测试,Blend,Morgan、工艺、聚合物标记,1,1254,1254,0.8029305991400625,2.3682767050678764,3.0156728505228743,0.6414800595544353,ensemble,experiments/holdout/tuning/refit.py
+D020,holdout,调参后测试,XGBoost,Morgan、工艺、聚合物标记,1,1254,1254,0.8039881892691045,2.3544951392832365,3.0092631172251094,0.6430024892916271,estimator,experiments/holdout/tuning/refit.py
+D021,holdout,四套指纹对比,GBRT,CDK-path7、工艺、聚合物标记,1,1254,1254,0.7952017612204464,2.4741029453423087,3.081322780785364,0.6257004949350864,no-weights,experiments/holdout/cdk/compare_cdk.py
+D022,holdout,四套指纹对比,XGBoost,CDK-path7、工艺、聚合物标记,1,1254,1254,0.7974865680105179,2.4262325303763674,3.0531477319795677,0.6325142516582904,no-weights,experiments/holdout/cdk/compare_cdk.py
+D023,holdout,四套指纹对比,LightGBM,CDK-path7、工艺、聚合物标记,1,1254,1254,0.8019370683384741,2.4095413239127885,3.0260127703105386,0.6390173105281547,no-weights,experiments/holdout/cdk/compare_cdk.py
+D024,holdout,四套指纹对比,CatBoost,CDK-path7、工艺、聚合物标记,1,1254,1254,0.7948601146685824,2.4342517011375957,3.078980186090531,0.6262694056196934,no-weights,experiments/holdout/cdk/compare_cdk.py
+D025,holdout,四套指纹对比,ExtraTrees,CDK-path7、工艺、聚合物标记,1,1254,1254,0.7755233207229008,2.4761149647755714,3.1938597170195426,0.5978606820810881,no-weights,experiments/holdout/cdk/compare_cdk.py
+D026,holdout,四套指纹对比,ElasticNet,CDK-path7、工艺、聚合物标记,1,1254,1254,0.7935802018327993,2.4841608512901416,3.097478440704406,0.6217652316872582,no-weights,experiments/holdout/cdk/compare_cdk.py
+D027,holdout,四套指纹对比,Ridge,CDK-path7、工艺、聚合物标记,1,1254,1254,0.7964586288932097,2.4585733353068653,3.0776052490042254,0.6266031143743442,no-weights,experiments/holdout/cdk/compare_cdk.py
+D028,holdout,四套指纹对比,Blend,CDK-path7、工艺、聚合物标记,1,1254,1254,0.8088750557891357,2.3756284349930388,2.9912268637920123,0.64726904978194,no-weights,experiments/holdout/cdk/compare_cdk.py
+D029,holdout,四套指纹对比,GBRT,CDK-path8、工艺、聚合物标记,1,1254,1254,0.7918054649556563,2.4766616395753775,3.105909161602926,0.6197034698666668,no-weights,experiments/holdout/cdk/compare_cdk.py
+D030,holdout,四套指纹对比,XGBoost,CDK-path8、工艺、聚合物标记,1,1254,1254,0.8005098451981043,2.4277152566407856,3.039512356020329,0.6357893091607201,no-weights,experiments/holdout/cdk/compare_cdk.py
+D031,holdout,四套指纹对比,LightGBM,CDK-path8、工艺、聚合物标记,1,1254,1254,0.8062400845122907,2.3752595129401004,2.992680955195184,0.64692602818472,no-weights,experiments/holdout/cdk/compare_cdk.py
+D032,holdout,四套指纹对比,CatBoost,CDK-path8、工艺、聚合物标记,1,1254,1254,0.7872257433640247,2.500764299180126,3.1303408696811323,0.6136969597481573,no-weights,experiments/holdout/cdk/compare_cdk.py
+D033,holdout,四套指纹对比,ExtraTrees,CDK-path8、工艺、聚合物标记,1,1254,1254,0.7733144591487078,2.486808889787161,3.201753676764515,0.5958703663571013,no-weights,experiments/holdout/cdk/compare_cdk.py
+D034,holdout,四套指纹对比,ElasticNet,CDK-path8、工艺、聚合物标记,1,1254,1254,0.8055188439526497,2.4146379995113665,3.022018963581699,0.6399695495377626,no-weights,experiments/holdout/cdk/compare_cdk.py
+D035,holdout,四套指纹对比,Ridge,CDK-path8、工艺、聚合物标记,1,1254,1254,0.8073377817541437,2.3952660757758033,3.0072625805210462,0.6434769903256194,no-weights,experiments/holdout/cdk/compare_cdk.py
+D036,holdout,四套指纹对比,Blend,CDK-path8、工艺、聚合物标记,1,1254,1254,0.8116636570823288,2.3613152619971784,2.971953705538427,0.6517998583283768,no-weights,experiments/holdout/cdk/compare_cdk.py
+D037,holdout,四套指纹对比,GBRT,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7906889690566702,2.4828795315918932,3.1026006463295,0.6205132467572405,no-weights,experiments/holdout/cdk/compare_cdk.py
+D038,holdout,四套指纹对比,XGBoost,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7931128286648704,2.4348453079768158,3.0769389354112646,0.626764780648807,no-weights,experiments/holdout/cdk/compare_cdk.py
+D039,holdout,四套指纹对比,LightGBM,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7880292272967842,2.4633485542411018,3.1069494327169545,0.6194486795774955,no-weights,experiments/holdout/cdk/compare_cdk.py
+D040,holdout,四套指纹对比,CatBoost,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7857255507382637,2.4912043732351408,3.131027860886634,0.6135273833834524,no-weights,experiments/holdout/cdk/compare_cdk.py
+D041,holdout,四套指纹对比,ExtraTrees,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7916570516216377,2.351677843349134,3.0782825852723055,0.6264387378126696,no-weights,experiments/holdout/cdk/compare_cdk.py
+D042,holdout,四套指纹对比,ElasticNet,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7868286443354052,2.5331109943343897,3.141994669717124,0.6108153065826211,no-weights,experiments/holdout/cdk/compare_cdk.py
+D043,holdout,四套指纹对比,Ridge,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7872512852196647,2.5359058917957915,3.142118729808263,0.6107845724491727,no-weights,experiments/holdout/cdk/compare_cdk.py
+D044,holdout,四套指纹对比,Blend,CDK-ECFP4、工艺、聚合物标记,1,1254,1254,0.7992611186689607,2.407547836390719,3.040568622998284,0.6355361300153433,no-weights,experiments/holdout/cdk/compare_cdk.py
+D045,holdout,多种指纹、交互项与集成,exactRidge_morgan_cdk8_450,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.8105459624514104,2.3687571397569127,2.9708587541648566,0.6520563845244778,no-weights,experiments/holdout/multiview/experiment.py
+D046,holdout,多种指纹、交互项与集成,poly_ridge_350,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.8109877080319309,2.3319674491748086,2.9571764838786483,0.655253908468594,no-weights,experiments/holdout/multiview/experiment.py
+D047,holdout,多种指纹、交互项与集成,radius3_XGBoost,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.8004164085200285,2.380735107637098,3.031331990271358,0.6377471017617795,no-weights,experiments/holdout/multiview/experiment.py
+D048,holdout,多种指纹、交互项与集成,count3_LightGBM,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.7918486892019692,2.383381806121474,3.0797246265160823,0.6260886614900479,no-weights,experiments/holdout/multiview/experiment.py
+D049,holdout,多种指纹、交互项与集成,radius3_LightGBM,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.7886051052766286,2.4255671616608754,3.102649225375505,0.6205013630178426,no-weights,experiments/holdout/multiview/experiment.py
+D050,holdout,多种指纹、交互项与集成,wide_direct_CatBoost,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.7962935445592453,2.4248076441615862,3.064260795755308,0.6298341815548283,no-weights,experiments/holdout/multiview/experiment.py
+D051,holdout,多种指纹、交互项与集成,identity_CatBoost_morgan,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.7948145266340474,2.626178968152887,3.2504149384520757,0.5834928378069881,no-weights,experiments/holdout/multiview/experiment.py
+D052,holdout,多种指纹、交互项与集成,MLP_multi,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.7975479054206251,2.4670598182887873,3.0657545632329986,0.6294731963306859,no-weights,experiments/holdout/multiview/experiment.py
+D053,holdout,多种指纹、交互项与集成,MLP_cdk,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.7979758021278041,2.5306731203812607,3.107045194773499,0.6194252205933922,no-weights,experiments/holdout/multiview/experiment.py
+D054,holdout,多种指纹、交互项与集成,Global_blend,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.8054006454864872,2.351675646993241,2.995219978280834,0.6463266704427654,no-weights,experiments/holdout/multiview/experiment.py
+D055,holdout,多种指纹、交互项与集成,Coverage_blend,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.805605420487798,2.3731430148172636,3.002687191649897,0.6445610263560877,no-weights,experiments/holdout/multiview/experiment.py
+D056,holdout,多种指纹、交互项与集成,Process_coverage_blend,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.8065424173884478,2.3552748094284723,2.9907082389003925,0.6473913535725482,no-weights,experiments/holdout/multiview/experiment.py
+D057,holdout,多种指纹、交互项与集成,Calibrated_blend,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.8069802203093512,2.3450968139181074,2.9880817984553683,0.6480104035655601,no-weights,experiments/holdout/multiview/experiment.py
+D058,holdout,多种指纹、交互项与集成,New_and_prior_blend,Morgan 或 CDK，不同指纹、交互及融合,1,1254,1254,0.8122279550859458,2.341286564799709,2.959405640704339,0.6547339646930758,no-weights,experiments/holdout/multiview/experiment.py
+D059,holdout,工艺交互与论文加权,Equal_blend_with_previous_best,指纹、工艺交互或论文权重,1,1254,1254,0.8111726824179643,2.3325818232281836,2.961568976895056,0.6542289987618677,no-weights,experiments/holdout/interactions/compare_interactions.py
+D060,holdout,工艺交互与论文加权,New_blend,指纹、工艺交互或论文权重,1,1254,1254,0.8079728285131907,2.3328402146264238,2.9786538060927805,0.6502280937758675,no-weights,experiments/holdout/interactions/compare_interactions.py
+D061,holdout,工艺交互与论文加权,DOI_XGBoost_0_40,指纹、工艺交互或论文权重,1,1254,1254,0.8066390648954916,2.3407601407893726,2.9954260921766003,0.6462779932193969,no-weights,experiments/holdout/interactions/compare_interactions.py
+D062,holdout,工艺交互与论文加权,DOI_LightGBM_1_40,指纹、工艺交互或论文权重,1,1254,1254,0.7962392171975591,2.3654771441650153,3.053455186519819,0.6324402356848923,no-weights,experiments/holdout/interactions/compare_interactions.py
+D063,holdout,工艺交互与论文加权,DOI_LightGBM_1_12,指纹、工艺交互或论文权重,1,1254,1254,0.7949141148054368,2.383539924095918,3.063147859634666,0.6301030203539646,no-weights,experiments/holdout/interactions/compare_interactions.py
+D064,holdout,工艺交互与论文加权,bilinear_cdk8_32,指纹、工艺交互或论文权重,1,1254,1254,0.7909356404994157,2.408965075326006,3.0857380096331686,0.6246270585516437,no-weights,experiments/holdout/interactions/compare_interactions.py
+D065,holdout,工艺交互与论文加权,bilinear_morgan_cdk8_32,指纹、工艺交互或论文权重,1,1254,1254,0.7668398659071483,2.446063134927266,3.234107022880893,0.5876617359384222,no-weights,experiments/holdout/interactions/compare_interactions.py
+D066,holdout,工艺交互与论文加权,DOI_bilinear_8_16,指纹、工艺交互或论文权重,1,1254,1254,0.6816850111597401,2.534053619759865,3.7739836645852414,0.4385062902500947,no-weights,experiments/holdout/interactions/compare_interactions.py
+D067,holdout,工艺缺失值填补,Fixed_average_with_previous_best,工艺插补和辅助特征,1,1254,1254,0.806909651997368,2.3339598296544084,2.982886706760664,0.6492332808029215,no-weights,experiments/holdout/interactions/impute_process.py
+D068,holdout,工艺缺失值填补,LightGBM_imputed_aux,工艺插补和辅助特征,1,1254,1254,0.7973091468409801,2.3471803310015296,3.041854485384507,0.6352277998730245,no-weights,experiments/holdout/interactions/impute_process.py
+D069,holdout,工艺缺失值填补,LightGBM_imputed,工艺插补和辅助特征,1,1254,1254,0.7959834346645364,2.3507729274209503,3.0540083591844738,0.6323070472677028,no-weights,experiments/holdout/interactions/impute_process.py
+D070,holdout,工艺缺失值填补,XGBoost_imputed,工艺插补和辅助特征,1,1254,1254,0.794315178455361,2.3835904211305925,3.066362983746246,0.629326114447189,no-weights,experiments/holdout/interactions/impute_process.py
+D071,holdout,工艺缺失值填补,Ridge_blended_imputation,工艺插补和辅助特征,1,1254,1254,0.7855402108028576,2.385791168642501,3.1321338828548813,0.6132542956180083,no-weights,experiments/holdout/interactions/impute_process.py
+D072,holdout,工艺缺失值填补,Ridge_imputed,工艺插补和辅助特征,1,1254,1254,0.7473809545194474,2.4392721043464043,3.4031866513921507,0.5434205070187315,no-weights,experiments/holdout/interactions/impute_process.py
+D073,holdout,联合填补旋涂参数,Fixed_average_with_previous_best,联合填补旋涂工艺,1,1254,1254,0.8069825734686156,2.336016345919094,2.9845788270712306,0.6488352047788745,no-weights,experiments/holdout/interactions/impute_joint_spin.py
+D074,holdout,联合填补旋涂参数,LightGBM_imputed,联合填补旋涂工艺,1,1254,1254,0.797578263615094,2.353016944462474,3.045139750149211,0.6344394515836915,no-weights,experiments/holdout/interactions/impute_joint_spin.py
+D075,holdout,联合填补旋涂参数,XGBoost_imputed,联合填补旋涂工艺,1,1254,1254,0.7935143397329367,2.393282397977473,3.0706152983803015,0.6282973289325761,no-weights,experiments/holdout/interactions/impute_joint_spin.py
+D076,holdout,联合填补旋涂参数,LightGBM_imputed_aux,联合填补旋涂工艺,1,1254,1254,0.7872675936551584,2.4067061486277646,3.1155442646903784,0.6173403101044033,no-weights,experiments/holdout/interactions/impute_joint_spin.py
+D077,holdout,联合填补旋涂参数,Ridge_blended_imputation,联合填补旋涂工艺,1,1254,1254,0.787059390650693,2.3820588911342737,3.1218178597585378,0.6157976782124491,no-weights,experiments/holdout/interactions/impute_joint_spin.py
+D078,holdout,联合填补旋涂参数,Ridge_imputed,联合填补旋涂工艺,1,1254,1254,0.7517465353828957,2.435610277030721,3.379874436216728,0.5496543252486199,no-weights,experiments/holdout/interactions/impute_joint_spin.py
+D079,holdout,给体与受体分开建模,cdk_additive,材料角色、结构标识、工艺及残差,1,1254,1254,0.8175438123250507,2.3493930721788456,2.9331480720312246,0.6608335867086839,no-weights,experiments/holdout/roles/role_effects.py
+D080,holdout,给体与受体分开建模,XGBoost_roles_residual,材料角色、结构标识、工艺及残差,1,1254,1254,0.8146849242735978,2.2966688211283968,2.93081194211285,0.6613736353215482,no-weights,experiments/holdout/roles/role_effects.py
+D081,holdout,给体与受体分开建模,CatBoost_roles_residual,材料角色、结构标识、工艺及残差,1,1254,1254,0.8146259211115583,2.303795710843004,2.9404745783662616,0.659137110260892,no-weights,experiments/holdout/roles/role_effects.py
+D082,holdout,给体与受体分开建模,multi_additive,材料角色、结构标识、工艺及残差,1,1254,1254,0.812741450997636,2.3554394006957837,2.9557207302815534,0.6555932469131345,no-weights,experiments/holdout/roles/role_effects.py
+D083,holdout,给体与受体分开建模,LightGBM_roles_residual,材料角色、结构标识、工艺及残差,1,1254,1254,0.8126157624141412,2.350994419277532,2.955567284516597,0.6556290056269742,no-weights,experiments/holdout/roles/role_effects.py
+D084,holdout,给体与受体分开建模,Average_with_previous_best,材料角色、结构标识、工艺及残差,1,1254,1254,0.8125107788114403,2.336022985983796,2.954623899192973,0.6558488095850457,no-weights,experiments/holdout/roles/role_effects.py
+D085,holdout,给体与受体分开建模,multi_adaptive_scale,材料角色、结构标识、工艺及残差,1,1254,1254,0.8109772519725096,2.361568130876916,2.970140522041185,0.6522246012552086,no-weights,experiments/holdout/roles/role_effects.py
+D086,holdout,给体与受体分开建模,Role_ensemble,材料角色、结构标识、工艺及残差,1,1254,1254,0.8108688382528665,2.3355853475560777,2.962503159219556,0.654010827849747,no-weights,experiments/holdout/roles/role_effects.py
+D087,holdout,给体与受体分开建模,multi_with_pair,材料角色、结构标识、工艺及残差,1,1254,1254,0.810287609619055,2.3816808667099028,2.9747064894812194,0.6511545160584387,no-weights,experiments/holdout/roles/role_effects.py
+D088,holdout,给体与受体分开建模,multi_robust,材料角色、结构标识、工艺及残差,1,1254,1254,0.8100781893497802,2.329404698674024,2.9577775555936205,0.6551137489719027,no-weights,experiments/holdout/roles/role_effects.py
+D089,holdout,给体与受体分开建模,LightGBM_roles,材料角色、结构标识、工艺及残差,1,1254,1254,0.8084583963813579,2.3580311158674494,2.9835255454469203,0.6490830187461691,no-weights,experiments/holdout/roles/role_effects.py
+D090,holdout,给体与受体分开建模,multi_paper_adjusted,材料角色、结构标识、工艺及残差,1,1254,1254,0.8061736850413227,2.400785520613364,3.001472832881445,0.644848464324745,no-weights,experiments/holdout/roles/role_effects.py
+D091,holdout,给体与受体分开建模,morgan_additive,材料角色、结构标识、工艺及残差,1,1254,1254,0.8051562951154937,2.406500179463274,3.0227684065978475,0.63979095650633,no-weights,experiments/holdout/roles/role_effects.py
+D092,holdout,给体与受体分开建模,XGBoost_roles_shallow,材料角色、结构标识、工艺及残差,1,1254,1254,0.8040452215298305,2.430719125109536,3.030023226977103,0.6380598361980216,no-weights,experiments/holdout/roles/role_effects.py
+D093,holdout,给体与受体分开建模,CatBoost_roles,材料角色、结构标识、工艺及残差,1,1254,1254,0.8018173414442794,2.4071497596336457,3.0287330656235096,0.6383679934379982,no-weights,experiments/holdout/roles/role_effects.py
+D094,holdout,给体与受体分开建模,LightGBM_roles_shallow,材料角色、结构标识、工艺及残差,1,1254,1254,0.7981070311810621,2.470512776329218,3.064293121375927,0.6298263715779848,no-weights,experiments/holdout/roles/role_effects.py
+D095,holdout,给体与受体分开建模,XGBoost_roles,材料角色、结构标识、工艺及残差,1,1254,1254,0.7965850566227459,2.407715428566819,3.0608628910082434,0.6306546670852159,no-weights,experiments/holdout/roles/role_effects.py
+D096,holdout,无折叠子结构指纹,Unfolded_Ridge_exact_id_r2,未折叠子结构及工艺,1,1254,1254,0.8097362646536317,2.3795270377987747,2.972511374539234,0.6516691707990847,no-weights,experiments/holdout/roles/unfolded.py
+D097,holdout,无折叠子结构指纹,Unfolded_with_previous,未折叠子结构及工艺,1,1254,1254,0.8097153441374354,2.3350200469211786,2.9687232276536895,0.6525564256357904,no-weights,experiments/holdout/roles/unfolded.py
+D098,holdout,无折叠子结构指纹,Unfolded_XGBoost_r2,未折叠子结构及工艺,1,1254,1254,0.8074617203581714,2.3401517414985853,2.9840467712707794,0.6489603967227144,no-weights,experiments/holdout/roles/unfolded.py
+D099,holdout,无折叠子结构指纹,Unfolded_Ridge_exact_id_r3,未折叠子结构及工艺,1,1254,1254,0.8064296168262377,2.398427148236188,2.9938055877216105,0.6466606119316662,no-weights,experiments/holdout/roles/unfolded.py
+D100,holdout,无折叠子结构指纹,Unfolded_LightGBM_r2,未折叠子结构及工艺,1,1254,1254,0.8057888294415595,2.343915792499985,2.998500076445572,0.6455516232291802,no-weights,experiments/holdout/roles/unfolded.py
+D101,holdout,无折叠子结构指纹,Unfolded_Ridge_r2,未折叠子结构及工艺,1,1254,1254,0.805389910301875,2.392432325560666,3.0080526819460034,0.6432896263461156,no-weights,experiments/holdout/roles/unfolded.py
+D102,holdout,无折叠子结构指纹,Unfolded_Ridge_r3,未折叠子结构及工艺,1,1254,1254,0.8014101168125788,2.4035066080928464,3.0294863231744804,0.6381880925306356,no-weights,experiments/holdout/roles/unfolded.py
+D103,holdout,无折叠子结构指纹,Unfolded_train_selected_average,未折叠子结构及工艺,1,1254,1254,0.8009536360591735,2.36343321448583,3.028967229263397,0.6383120728014549,no-weights,experiments/holdout/roles/unfolded.py
+D104,holdout,无折叠子结构指纹,Unfolded_XGBoost_r3,未折叠子结构及工艺,1,1254,1254,0.7997896615080525,2.358764802726642,3.0333514264060875,0.6372642841300332,no-weights,experiments/holdout/roles/unfolded.py
+D105,holdout,无折叠子结构指纹,Unfolded_Ridge_binary_r3,未折叠子结构及工艺,1,1254,1254,0.7946846066973157,2.4555629249419635,3.079680466315889,0.6260993844495217,no-weights,experiments/holdout/roles/unfolded.py
+D106,holdout,无折叠子结构指纹,Unfolded_LightGBM_r3,未折叠子结构及工艺,1,1254,1254,0.7936663701735057,2.3907815406350466,3.078852207301769,0.6263004734355773,no-weights,experiments/holdout/roles/unfolded.py
+D107,holdout,无折叠子结构指纹,Unfolded_LightGBM_binary_r3,未折叠子结构及工艺,1,1254,1254,0.7871757306591627,2.446757404164712,3.124653606248088,0.6150993701972899,no-weights,experiments/holdout/roles/unfolded.py
+D108,holdout,分子图模型,Graph_residual_conservative,图网络、CDK 或两者融合,1,1254,1254,0.8094411060347627,2.351022392495777,2.966571933555256,0.6530597952203836,no-weights,experiments/holdout/graph/graph_model.py
+D109,holdout,分子图模型,Fixed_CDK_graph_blend,图网络、CDK 或两者融合,1,1254,1254,0.805134195902221,2.4394291880780954,3.0376142963768777,0.6362440385316122,no-weights,experiments/holdout/graph/graph_model.py
+D110,holdout,分子图模型,Graph_and_CDK,图网络、CDK 或两者融合,1,1254,1254,0.7870212980035964,2.4323806805655743,3.107467400938524,0.6193217834527953,no-weights,experiments/holdout/graph/graph_model.py
+D111,holdout,分子图模型,Graph_residual,图网络、CDK 或两者融合,1,1254,1254,0.7647279890344885,2.611327144629231,3.308234364621346,0.5685431181079224,no-weights,experiments/holdout/graph/graph_model.py
+D112,holdout,分子图模型,Graph_only,图网络、CDK 或两者融合,1,1254,1254,0.7532839009784197,2.6494217281389942,3.339963036332286,0.5602273827323997,no-weights,experiments/holdout/graph/graph_model.py
+D113,holdout,同体系工艺差异,rank0_weight0_alpha280,工艺差异、结构及交互,1,1254,1254,0.8174270943916546,2.3510858039387044,2.9348686616753152,0.6604355588120587,no-weights,experiments/holdout/graph/contrasts.py
+D114,holdout,同体系工艺差异,rank0_weight0_alpha160,工艺差异、结构及交互,1,1254,1254,0.8173370836285462,2.3480528313076072,2.9323477653887364,0.6610186439210166,no-weights,experiments/holdout/graph/contrasts.py
+D115,holdout,同体系工艺差异,Contrast_and_CDK_equal_blend,工艺差异、结构及交互,1,1254,1254,0.8167219781330083,2.3582503106710075,2.939760772409396,0.6593025804410972,no-weights,experiments/holdout/graph/contrasts.py
+D116,holdout,同体系工艺差异,Train_selected_average,工艺差异、结构及交互,1,1254,1254,0.8156571248167593,2.367686829739197,2.9478341247993205,0.6574287223739746,no-weights,experiments/holdout/graph/contrasts.py
+D117,holdout,同体系工艺差异,rank0_weight1_alpha160,工艺差异、结构及交互,1,1254,1254,0.8155350170124752,2.362170642132929,2.9451873787672858,0.6580436091595617,no-weights,experiments/holdout/graph/contrasts.py
+D118,holdout,同体系工艺差异,rank0_weight1_alpha280,工艺差异、结构及交互,1,1254,1254,0.8153626962720301,2.3718122194603746,2.95023745053823,0.6568699080374362,no-weights,experiments/holdout/graph/contrasts.py
+D119,holdout,同体系工艺差异,rank0_weight3_alpha160,工艺差异、结构及交互,1,1254,1254,0.8138855468775373,2.3680019731719044,2.9552614059300994,0.6557002814614454,no-weights,experiments/holdout/graph/contrasts.py
+D120,holdout,同体系工艺差异,rank0_weight3_alpha280,工艺差异、结构及交互,1,1254,1254,0.8131997916696628,2.3822820170858074,2.9641740897288322,0.6536204236063377,no-weights,experiments/holdout/graph/contrasts.py
+D121,holdout,同体系工艺差异,rank0_weight8_alpha160,工艺差异、结构及交互,1,1254,1254,0.8119150404142882,2.364999888718434,2.9656172060851134,0.6532830697953802,no-weights,experiments/holdout/graph/contrasts.py
+D122,holdout,同体系工艺差异,rank0_weight8_alpha280,工艺差异、结构及交互,1,1254,1254,0.810753689389768,2.3826330356117156,2.9778955028208927,0.650406160403777,no-weights,experiments/holdout/graph/contrasts.py
+D123,holdout,同体系工艺差异,rank12_weight0_alpha280,工艺差异、结构及交互,1,1254,1254,0.8076729198439999,2.370104657373496,2.9866723060555986,0.6483423955803542,no-weights,experiments/holdout/graph/contrasts.py
+D124,holdout,同体系工艺差异,rank12_weight0_alpha160,工艺差异、结构及交互,1,1254,1254,0.8073480968635433,2.3637417611884364,2.985896121444944,0.648525151319951,no-weights,experiments/holdout/graph/contrasts.py
+D125,holdout,同体系工艺差异,rank12_weight1_alpha280,工艺差异、结构及交互,1,1254,1254,0.8045297947322477,2.3931630196297524,3.0082042330086667,0.64325368203016,no-weights,experiments/holdout/graph/contrasts.py
+D126,holdout,同体系工艺差异,rank12_weight1_alpha160,工艺差异、结构及交互,1,1254,1254,0.8035270178567037,2.387449928078779,3.010819353712341,0.6426331522232639,no-weights,experiments/holdout/graph/contrasts.py
+D127,holdout,同体系工艺差异,rank12_weight3_alpha280,工艺差异、结构及交互,1,1254,1254,0.7993685488825357,2.418682931578234,3.040208832862451,0.6356223788478593,no-weights,experiments/holdout/graph/contrasts.py
+D128,holdout,同体系工艺差异,rank12_weight3_alpha160,工艺差异、结构及交互,1,1254,1254,0.7975577076290454,2.4143326013352193,3.047603078546325,0.6338477809372499,no-weights,experiments/holdout/graph/contrasts.py
+D129,holdout,同体系工艺差异,rank12_weight8_alpha280,工艺差异、结构及交互,1,1254,1254,0.790668941023311,2.4542688854460013,3.0923759856077666,0.6230103324240791,no-weights,experiments/holdout/graph/contrasts.py
+D130,holdout,同体系工艺差异,rank12_weight8_alpha160,工艺差异、结构及交互,1,1254,1254,0.7876402194462925,2.455540044386045,3.1079972694998315,0.6191919499967388,no-weights,experiments/holdout/graph/contrasts.py
+D131,holdout,共轭核心,Fixed_average_with_reference,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.819973217651364,2.3459010514348364,2.92118856946535,0.6635937556942824,no-weights,experiments/holdout/conjugation/compare_cores.py
+D132,holdout,共轭核心,Whole_CDK_smooth_2,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8188714354501638,2.3375138668699575,2.925592667273043,0.6625786327050434,no-weights,experiments/holdout/conjugation/compare_cores.py
+D133,holdout,共轭核心,Core3_ridge_smooth,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8187669352880537,2.3392865489195813,2.9252000451460938,0.6626691922739595,no-weights,experiments/holdout/conjugation/compare_cores.py
+D134,holdout,共轭核心,Core1_full_smooth,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8170190383715221,2.347323341549641,2.935736180005778,0.6602347853204285,no-weights,experiments/holdout/conjugation/compare_cores.py
+D135,holdout,共轭核心,Whole_CDK_smooth_5,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8168548108723386,2.3661547416810276,2.9437052101668617,0.658387702371248,no-weights,experiments/holdout/conjugation/compare_cores.py
+D136,holdout,共轭核心,Training_selected_ensemble,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8156399438124193,2.3616395104371004,2.9497309120606436,0.6569877247734461,no-weights,experiments/holdout/conjugation/compare_cores.py
+D137,holdout,共轭核心,Core1_ridge_smooth,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8135647154118949,2.368517288165361,2.958676568832375,0.6549040615153588,no-weights,experiments/holdout/conjugation/compare_cores.py
+D138,holdout,共轭核心,LightGBM_core1,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8010555253929553,2.4026183328791504,3.0361989795657425,0.6365829294767702,no-weights,experiments/holdout/conjugation/compare_cores.py
+D139,holdout,共轭核心,LightGBM_core3,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.8006957647884009,2.390773420228101,3.0296754150800345,0.638142924584064,no-weights,experiments/holdout/conjugation/compare_cores.py
+D140,holdout,共轭核心,XGBoost_core3_full,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.7986289947161179,2.4293344055035853,3.050086376372569,0.633250829538181,no-weights,experiments/holdout/conjugation/compare_cores.py
+D141,holdout,共轭核心,XGBoost_core1_full,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.7985281782056292,2.437700664971244,3.0588466709608784,0.6311410895266536,no-weights,experiments/holdout/conjugation/compare_cores.py
+D142,holdout,共轭核心,LightGBM_core1_full,分子核心或完整 CDK 指纹及工艺,1,1254,1254,0.7924130106094294,2.4315998920315107,3.083429690471761,0.6251884519432505,no-weights,experiments/holdout/conjugation/compare_cores.py
+D143,holdout,固定测试集输入消融,molecule_fingerprints_plus_exact_ids,分子指纹及精确结构标识,1,1254,1254,0.7932112204389667,2.4397385709951203,,,no-weights,experiments/holdout/diagnostics/diagnose.py
+D144,holdout,固定测试集输入消融,molecules_plus_process_availability_and_polymer_flags,分子信息、工艺可用性、聚合物标记,1,1254,1254,0.8106265180058094,2.398130662631361,,,no-weights,experiments/holdout/diagnostics/diagnose.py
+D145,holdout,固定测试集输入消融,process_and_polymer_flags,工艺及聚合物标记,1,1254,1254,0.5380891590517051,3.531384307099481,,,no-weights,experiments/holdout/diagnostics/diagnose.py
+U001,unseen,严格分子隔离 · Morgan,Morgan 1024 位,原工艺与标记 · ExtraTrees,1,1350,1350,0.8018945020538617,2.6284448883474107,3.1765375914135587,0.6178211143340744,estimator,experiments/molecular/unseen/evaluate.py
+U002,unseen,严格分子隔离 · 固定40轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.7940831412749837,2.8226959749953577,3.396780683711418,0.5629876546196082,encoder+estimator,experiments/molecular/unseen/evaluate.py
+U003,unseen,严格分子隔离 · 验证选轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.7911632974738431,2.7663771852896124,3.3343490904838555,0.5789042828789372,encoder+estimator,experiments/molecular/unseen/evaluate.py
+U004,unseen,严格分子隔离 · 固定40轮,Chemprop 2048 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.7674289932411502,2.6361395237540877,3.301854878415139,0.5870716942024805,encoder+estimator,experiments/molecular/unseen/evaluate.py
+U005,unseen,严格分子隔离 · 验证选轮,Chemprop 2048 维,原工艺与标记 · ExtraTrees,1,1350,1350,0.7609771952087161,2.6424421212225524,3.346610791828734,0.5758015221266914,encoder+estimator,experiments/molecular/unseen/evaluate.py
+O001,oof,合并表首轮,Ensemble,扩展特征的树模型与相似度核岭回归,1,7302,7302,0.8139192812801668,2.231689948188965,2.883763826056261,0.6620531125768028,no-weights,experiments/train_pooled.py
+O002,oof,合并表首轮,CatBoost_Extended,分子二维描述符和器件工艺,1,7302,7302,0.8069034657068893,2.257826309362934,2.9372269165039437,0.6494063303676734,no-weights,experiments/train_pooled.py
+O003,oof,合并表首轮,CatBoost_Extended_ID,分子二维描述符和器件工艺，含供受体结构ID,1,7302,7302,0.8062576835361017,2.2884824043753844,2.9352416134509,0.6498801102109331,no-weights,experiments/train_pooled.py
+O004,oof,合并表首轮,XGBoost_Extended,分子二维描述符和器件工艺,1,7302,7302,0.803843558922819,2.279873534660247,2.9598129794306627,0.6439937585598703,no-weights,experiments/train_pooled.py
+O005,oof,合并表首轮,Tanimoto_KRR,分子指纹相似度和工艺,1,7302,7302,0.7985603121904784,2.314243498898826,2.990234936374913,0.6366378439045255,no-weights,experiments/train_pooled.py
+O006,oof,合并表首轮,CatBoost,工艺和分子指纹,1,7302,7302,0.7961688538715493,2.3117627628953676,3.0112299653816623,0.6315174564961863,no-weights,experiments/train_pooled.py
+O007,oof,合并表首轮,XGBoost,工艺和分子指纹,1,7302,7302,0.7955651417958376,2.321940088025579,3.0147526995497573,0.6306548021372387,no-weights,experiments/train_pooled.py
+O008,oof,合并表首轮,GBRT,工艺和分子指纹,1,7302,7302,0.788131828035058,2.3751709018390983,3.0565501616791715,0.620342375259906,no-weights,experiments/train_pooled.py
+O009,oof,合并表首轮,ExtraTrees,工艺和分子指纹,1,7302,7302,0.7868858613020047,2.351765514140064,3.0778003483218446,0.6150450040405895,no-weights,experiments/train_pooled.py
+O010,oof,合并表首轮,CatBoost_Molecule_Only,仅分子指纹和聚合物标记,1,7302,7302,0.7839020648538908,2.380496596271492,3.0908296657394234,0.6117788289796391,no-weights,experiments/train_pooled.py
+O011,oof,合并表首轮,Ridge,工艺和分子指纹,1,7302,7302,0.7314723293836141,2.636752598469038,3.508969135980122,0.49963356641295653,no-weights,experiments/train_pooled.py
+O012,oof,合并表首轮,CatBoost_Process_Only,仅活性层工艺,1,7302,7302,0.6120633827032638,3.1643659001575632,3.933936004739911,0.37109701958893815,no-weights,experiments/train_pooled.py
+O013,oof,特征扩展与融合,Refined_Ensemble_with_Bands,分子和工艺的扩展特征或融合,1,7302,7302,0.8173173694094059,2.202671932822982,2.859825151248528,0.6676405481681487,no-weights,experiments/refine_pooled.py
+O014,oof,特征扩展与融合,Refined_Ensemble,分子和工艺的扩展特征或融合,1,7302,7302,0.8170071708520311,2.2011378339123313,2.861452032777873,0.6672622989937504,no-weights,experiments/refine_pooled.py
+O015,oof,特征扩展与融合,CatBoost_DOI_Weighted,分子和工艺的扩展特征或融合,1,7302,7302,0.807706718530865,2.247970764730098,2.9284514188905417,0.6514981251100109,no-weights,experiments/refine_pooled.py
+O016,oof,特征扩展与融合,CatBoost_Refined,分子和工艺的扩展特征或融合,1,7302,7302,0.8064965086559879,2.2520834983836435,2.9377624427423994,0.6492784756051392,no-weights,experiments/refine_pooled.py
+O017,oof,特征扩展与融合,MultiKernel_SVR,分子和工艺的扩展特征或融合,1,7302,7302,0.8060680895852572,2.2423483100968395,2.9527724654509133,0.6456854099363634,no-weights,experiments/refine_pooled.py
+O018,oof,特征扩展与融合,MultiKernel_Ridge,分子和工艺的扩展特征或融合,1,7302,7302,0.805304220342638,2.2705974346044373,2.944885952004443,0.647575548899997,no-weights,experiments/refine_pooled.py
+O019,oof,特征扩展与融合,CatBoost_PCE_Bands,分子和工艺的扩展特征或融合,1,7302,7302,0.8035861314081524,2.2863406218936566,2.954051220730242,0.6453784579000788,no-weights,experiments/refine_pooled.py
+O020,oof,特征扩展与融合,XGBoost_Refined,分子和工艺的扩展特征或融合,1,7302,7302,0.8000717243425716,2.2733818402496455,2.985900461482744,0.637690498744045,no-weights,experiments/refine_pooled.py
+O021,oof,相似工艺与近邻,Ensemble_with_Analogues,分子和工艺的扩展特征或融合,1,7302,7302,0.8166991245020659,2.2091698122372643,2.8640996259980755,0.6666462749416808,no-weights,experiments/analogue_pooled.py
+O022,oof,相似工艺与近邻,CatBoost_with_Analogues,分子和工艺的扩展特征或融合,1,7302,7302,0.8072332255858092,2.245645800139725,2.930588021531467,0.650989404592566,no-weights,experiments/analogue_pooled.py
+O023,oof,相似工艺与近邻,Nearest_Experimental_Analogues,分子和工艺的扩展特征或融合,1,7302,7302,0.7533849651901159,2.573944651658667,3.447063496069169,0.5171328753863252,no-weights,experiments/analogue_pooled.py
+O024,oof,限定输入的传统模型,LightGBM_regularized,Morgan、工艺、聚合物标记,1,7302,7302,0.8002135439811247,2.286729948748821,2.983298767094822,0.6383216034603285,no-weights,experiments/strict_models.py
+O025,oof,限定输入的传统模型,CatBoost_depth7,Morgan、工艺、聚合物标记,1,7302,7302,0.7996142066680063,2.2895903489774074,2.985303698725523,0.6378353067934451,no-weights,experiments/strict_models.py
+O026,oof,限定输入的传统模型,RandomForest,Morgan、工艺、聚合物标记,1,7302,7302,0.7945533029827971,2.319468157719287,3.0213590691025076,0.6290343014923587,no-weights,experiments/strict_models.py
+O027,oof,限定输入的传统模型,LightGBM,Morgan、工艺、聚合物标记,1,7302,7302,0.7920719586421027,2.3273890279561513,3.044072311112224,0.6234358245548272,no-weights,experiments/strict_models.py
+O028,oof,限定输入的传统模型,HistGBR,Morgan、工艺、聚合物标记,1,7302,7302,0.7883946752807709,2.343663527408173,3.0694958088368924,0.6171195772358901,no-weights,experiments/strict_models.py
+O029,oof,限定输入的传统模型,ElasticNet,Morgan、工艺、聚合物标记,1,7302,7302,0.7644181395229458,2.4251188643150057,3.2170743216629893,0.5794174403696175,no-weights,experiments/strict_models.py
+O030,oof,限定输入的传统模型,LinearSVR,Morgan、工艺、聚合物标记,1,7302,7302,0.7333572011434336,2.6190188428183654,3.4870420485569062,0.5058674762207596,no-weights,experiments/strict_models.py
+O031,oof,限定输入的传统模型,PLSRegression,Morgan、工艺、聚合物标记,1,7302,7302,0.726319635696194,2.6643816301525676,3.5625424512582664,0.4842382063208506,no-weights,experiments/strict_models.py
+C001,controls,简单随机或论文等量对照,row_plain,CDK 角色岭回归,5,1461,1461,0.8892736684896001,1.58442171859754,2.271332253703533,0.7887433121725983,no-weights,experiments/holdout/stratified_extended/compare_more.py
+C002,controls,简单随机或论文等量对照,doi_size_matched,CDK 角色岭回归,5,1254,1254,0.8175014175397296,2.351573928542573,2.9338453630506334,0.6606703031929618,no-weights,experiments/holdout/stratified_extended/compare_more.py
+C003,controls,相同测试行剔除重叠,doi_purge,CDK 角色岭回归,1,1461,1461,0.790560448730937,2.3813583921368107,3.0440486349096934,0.6247824054966115,no-weights,experiments/holdout/stratified_extended/direct_controls.py
+C004,controls,相同测试行剔除重叠,doi_random_same_count_and_PCE,CDK 角色岭回归,1,1461,1461,0.9030484447514183,1.5502172101534946,2.148256888077523,0.8131244658450884,no-weights,experiments/holdout/stratified_extended/direct_controls.py
+C005,controls,相同测试行剔除重叠,pair_purge,CDK 角色岭回归,1,1461,1461,0.8241677425572302,2.203586878210935,2.822714848433583,0.6773630996247988,no-weights,experiments/holdout/stratified_extended/direct_controls.py
+C006,controls,相同测试行剔除重叠,pair_random_same_count_and_PCE,CDK 角色岭回归,1,1461,1461,0.9050923337522028,1.5422549145170106,2.1327515629072424,0.8158123279521557,no-weights,experiments/holdout/stratified_extended/direct_controls.py
+C007,controls,相同测试行剔除重叠,exact_input_purge,CDK 角色岭回归,1,1461,1461,0.9030412034316173,1.5543914643028618,2.148712808196405,0.8130451370114052,no-weights,experiments/holdout/stratified_extended/direct_controls.py
+C008,controls,相同测试行剔除重叠,exact_input_random_same_count_and_PCE,CDK 角色岭回归,1,1461,1461,0.9047934575933414,1.5489446864587988,2.139576017954391,0.8146317014078546,no-weights,experiments/holdout/stratified_extended/direct_controls.py
+R001,transfer,新组合五块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,5,1460,1461,0.7939872370729038,2.3746782428881414,3.0105647239815623,0.6265351011603352,no-weights,experiments/molecular/transfer/forward.py
+R002,transfer,全新分子九块,LightGBM（Morgan）,原工艺与标记，推断时不提供实测膜厚,9,716,870,0.6794433590750357,2.779784322700247,3.391430500894652,0.3868137293702753,no-weights,experiments/molecular/transfer/forward.py
+H001,single-oof,最初基线,CatBoost,只用分子与聚合物标记,1,6265,6265,0.7142487722999129,2.4169774449137145,3.1137584414403996,0.5056267450386425,no-weights,experiments/train.py
+H002,single-oof,最初基线,CatBoost,分子与工艺,1,6265,6265,0.7322904713095242,2.3371488910543503,3.024187258808518,0.5336601907780023,no-weights,experiments/train.py
+H003,single-oof,最初基线,ExtraTrees,分子与工艺,1,6265,6265,0.7199451351684032,2.38787621297402,3.080612201179242,0.5160960197087142,no-weights,experiments/train.py
+H004,single-oof,最初基线,GBRT,分子与工艺,1,6265,6265,0.7291873328005065,2.3879561733202346,3.031622946757976,0.5313641555709824,no-weights,experiments/train.py
+H005,single-oof,最初基线,Median,训练集 PCE 中位数，全体预测相同，r 无定义,1,6265,6265,-0.09222954683000807,3.6966648044692736,4.451205198544892,-0.010276760699739151,no-weights,experiments/train.py
+H006,single-oof,最初基线,Ridge,分子与工艺,1,6265,6265,0.6339173474586102,2.753129969965365,3.612740168951146,0.33448386699476995,no-weights,experiments/train.py
+H007,single-oof,最初基线,XGBoost,分子与工艺,1,6265,6265,0.7289622317142124,2.3688868787048154,3.040324192360992,0.5286701744906486,no-weights,experiments/train.py
+H008,single-oof,最初基线,CatBoost,只用工艺,1,6265,6265,0.44762343654956477,3.2523510266938924,4.0314350322687815,0.17128640620597246,no-weights,experiments/train.py
+H009,single-oof,扩展分子与器件特征,Blend_diverse,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7538309423909729,2.285826268885717,2.9117532569923084,0.5676910050534313,no-weights,experiments/improve.py
+H010,single-oof,扩展分子与器件特征,Blend_device,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7490988685130786,2.2888770094178317,2.9353120786424625,0.5606671321710843,no-weights,experiments/improve.py
+H011,single-oof,扩展分子与器件特征,XGB_2D_device,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7464851609741797,2.304773596379606,2.950201082078146,0.5561989065209427,no-weights,experiments/improve.py
+H012,single-oof,扩展分子与器件特征,XGB_2D_device_recent_weight,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7419422511654076,2.3184389147811,2.972643118583318,0.5494212788801507,no-weights,experiments/improve.py
+H013,single-oof,扩展分子与器件特征,Cat_2D_device,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7370592675703911,2.3407986383634434,3.0000052522115506,0.5410882662759678,no-weights,experiments/improve.py
+H014,single-oof,扩展分子与器件特征,Blend_baseline,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7370358421184345,2.327694001737828,2.9979041617545663,0.5417308500939092,no-weights,experiments/improve.py
+H015,single-oof,扩展分子与器件特征,Cat_2D_device_ID,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7369002608768361,2.3556266011282596,2.995582489346353,0.5424403716828523,no-weights,experiments/improve.py
+H016,single-oof,扩展分子与器件特征,Cat_2D,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7330285454289724,2.335385353776573,3.021479564597939,0.5344948879804727,no-weights,experiments/improve.py
+H017,single-oof,扩展分子与器件特征,Tanimoto_KRR,基线、二维描述符、器件特征或融合，见配置名,1,6265,6265,0.7273082206363329,2.4091529172186226,3.039589404583986,0.5288979696351688,no-weights,experiments/improve.py
+Y001,year,扩展分子与器件特征,Blend_diverse,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6865509609604465,2.909300279924709,3.53897160177415,0.4574763930095145,no-weights,experiments/improve.py
+Y002,year,扩展分子与器件特征,Blend_device,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6858010827261202,2.822973595621148,3.5062215683409423,0.46747107863342174,no-weights,experiments/improve.py
+Y003,year,扩展分子与器件特征,XGB_2D_device,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6673742446097375,2.892265623543517,3.5887528284409322,0.4421061412956522,no-weights,experiments/improve.py
+Y004,year,扩展分子与器件特征,XGB_2D_device_recent_weight,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6711594821283962,2.8583910316714536,3.5812337657820215,0.4444414620166133,no-weights,experiments/improve.py
+Y005,year,扩展分子与器件特征,Cat_2D_device,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6942701826037668,2.7956547842545865,3.4651830638686145,0.47986407440764245,no-weights,experiments/improve.py
+Y006,year,扩展分子与器件特征,Blend_baseline,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6571252754636089,2.9931150472857717,3.6404762858744397,0.42590878925225273,no-weights,experiments/improve.py
+Y007,year,扩展分子与器件特征,Cat_2D_device_ID,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6696244978855743,2.994709347104124,3.6264984011027463,0.43030885928160933,no-weights,experiments/improve.py
+Y008,year,扩展分子与器件特征,Cat_2D,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.653472535724636,2.966526424446721,3.6459652937931155,0.42417628691299725,no-weights,experiments/improve.py
+Y009,year,扩展分子与器件特征,Base_CatBoost,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6481633572192168,3.0294552630899987,3.672953239211563,0.41562008112577775,no-weights,experiments/improve.py
+Y010,year,扩展分子与器件特征,Base_XGBoost,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6537404588224366,2.9892474920822387,3.6518898770687604,0.4223033742164075,no-weights,experiments/improve.py
+Y011,year,扩展分子与器件特征,Tanimoto_KRR,基线、二维描述符、器件特征或融合，见配置名,1,918,918,0.6914067668105182,2.960583783617183,3.557071137183778,0.45191289246403277,no-weights,experiments/improve.py
+B001,cross-table,最初基线,CatBoost,只用分子与聚合物标记,1,1037,1037,0.6138332574371965,2.9693254532469906,3.494966069069818,0.19817702419906658,no-weights,experiments/train.py
+B002,cross-table,最初基线,CatBoost,分子与工艺,1,1037,1037,0.6371102835684969,2.7279149601736536,3.2842236382203827,0.29195963990397555,no-weights,experiments/train.py
+B003,cross-table,最初基线,ExtraTrees,分子与工艺,1,1037,1037,0.514146835753748,2.849061571465074,3.568435264329395,0.16411176208693345,no-weights,experiments/train.py
+B004,cross-table,最初基线,GBRT,分子与工艺,1,1037,1037,0.6219813234961434,3.0143664411298836,3.526209529898778,0.18377705581934634,no-weights,experiments/train.py
+B005,cross-table,最初基线,Median,训练集 PCE 中位数，全体预测相同，r 无定义,1,1037,1037,,7.11136162005786,7.610088336662281,-2.8016485485120697,no-weights,experiments/train.py
+B006,cross-table,最初基线,Ridge,分子与工艺,1,1037,1037,0.5283965238022124,3.0710008153233908,3.688614409789722,0.10686093350908799,no-weights,experiments/train.py
+B007,cross-table,最初基线,XGBoost,分子与工艺,1,1037,1037,0.6437913692909034,2.742485755351977,3.2975123645126145,0.2862182586901546,no-weights,experiments/train.py
+B008,cross-table,最初基线,CatBoost,只用工艺,1,1037,1037,0.3668833488375535,4.986567182617837,5.685541568935093,-1.1219553798300792,no-weights,experiments/train.py
+B009,cross-table,扩展分子与器件特征,Blend_diverse,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6710064009350369,2.973032929427232,3.4568438792861564,0.21557378126224425,no-weights,experiments/improve.py
+B010,cross-table,扩展分子与器件特征,Blend_device,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6612016512331576,2.9088747794774203,3.4062785584189994,0.23835448222812594,no-weights,experiments/improve.py
+B011,cross-table,扩展分子与器件特征,XGB_2D_device,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6434551679332753,2.9553091666296107,3.4664272301942898,0.2112184489393727,no-weights,experiments/improve.py
+B012,cross-table,扩展分子与器件特征,XGB_2D_device_recent_weight,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6298167835327733,2.8624511806318824,3.413840525487076,0.2349690095864575,no-weights,experiments/improve.py
+B013,cross-table,扩展分子与器件特征,Cat_2D_device,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6564944514522805,2.8820778984895266,3.3901481289214312,0.24555094589222293,no-weights,experiments/improve.py
+B014,cross-table,扩展分子与器件特征,Blend_baseline,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.648372368017795,2.728086984096818,3.270844803829134,0.29771653184308056,no-weights,experiments/improve.py
+B015,cross-table,扩展分子与器件特征,Cat_2D_device_ID,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6679485332768416,3.05468743011293,3.5338586790434334,0.1802320692435765,no-weights,experiments/improve.py
+B016,cross-table,扩展分子与器件特征,Cat_2D,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6160806448068655,2.9390424714650782,3.4651729110947858,0.2117891834137856,no-weights,experiments/improve.py
+B017,cross-table,扩展分子与器件特征,Base_XGBoost,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6437913548268306,2.7424857872564745,3.297512390004488,0.2862182476541786,no-weights,experiments/improve.py
+B018,cross-table,扩展分子与器件特征,Tanimoto_KRR,基线、二维描述符、器件特征或融合，见配置名,1,1037,1037,0.6240957549390284,2.9881497721058263,3.506131096995563,0.19304582957164773,no-weights,experiments/improve.py
+B019,cross-table,常数偏移校准,Base_CatBoost 校准后,校准不改变相关系数,1,1037,1037,0.6371102835684967,2.3481366396800687,3.040482695871539,0.39315519110194286,no-weights,experiments/calibrate_improvement.py
+B020,cross-table,常数偏移校准,Base_XGBoost 校准后,校准不改变相关系数,1,1037,1037,0.6437913548268308,2.480065769594684,3.10919506426415,0.3654168907257067,no-weights,experiments/calibrate_improvement.py
+B021,cross-table,常数偏移校准,Cat_2D_device 校准后,校准不改变相关系数,1,1037,1037,0.6564944514522805,2.5368090624301125,3.1239487157478485,0.35938019572345914,no-weights,experiments/calibrate_improvement.py
+B022,cross-table,常数偏移校准,Blend_diverse 校准后,校准不改变相关系数,1,1037,1037,0.671006400935037,2.538712899985868,3.1036543760857183,0.3676765715890866,no-weights,experiments/calibrate_improvement.py

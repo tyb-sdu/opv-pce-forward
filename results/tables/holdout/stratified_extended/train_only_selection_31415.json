@@ -1,0 +1,48 @@
+{
+  "inner_train_size": 4672,
+  "inner_validation_size": 1169,
+  "choices": {
+    "Ridge": {
+      "choice": 180.0,
+      "train_validation_r": 0.9004636675556467,
+      "all_r": [
+        0.9004636675556467,
+        0.885410626834838,
+        0.8597341665622588
+      ]
+    },
+    "LightGBM": {
+      "choice": {
+        "n_estimators": 450,
+        "learning_rate": 0.035,
+        "num_leaves": 36,
+        "max_depth": 7,
+        "reg_lambda": 10.0,
+        "min_child_samples": 15
+      },
+      "train_validation_r": 0.9150021907956325,
+      "all_r": [
+        0.9042306782269052,
+        0.9150021907956325
+      ]
+    },
+    "CatBoost": {
+      "choice": {
+        "iterations": 650,
+        "depth": 7,
+        "learning_rate": 0.045,
+        "l2_leaf_reg": 8
+      },
+      "train_validation_r": 0.9040318507691625,
+      "all_r": [
+        0.8843996536515442,
+        0.9040318507691625
+      ]
+    }
+  },
+  "weights": {
+    "Ridge": 0.3074123654709804,
+    "LightGBM": 0.5874157338080817,
+    "CatBoost": 0.10517190072093813
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "train": 6048,
+  "test": 1254,
+  "unique_canonical_molecules": 1297,
+  "input_columns": [
+    "Donor_smiles",
+    "Acceptor_smiles",
+    "Is_polymer_donor",
+    "Is_polymer_acceptor",
+    "DA_ratio_num",
+    "Additive_ratio_vol_percent",
+    "Blend_concentration_mg_ml",
+    "Active_layer_thickness_nm",
+    "Annealing_temperature_c",
+    "Annealing_time_min",
+    "Solvent",
+    "Additive",
+    "Spin_coating_rate_rpm"
+  ],
+  "verified_predictions": 40128,
+  "fingerprint_bits_per_molecule": 1024,
+  "cdk_version": "2.13",
+  "cdk_algorithms": {
+    "CDK-path7": "Fingerprinter(1024,7)",
+    "CDK-path8": "Fingerprinter(1024,8)",
+    "CDK-ECFP4": "CircularFingerprinter(CLASS_ECFP4,1024), SMILES stereo parsing"
+  },
+  "cdk_sha256": "c45271036a4d036018db6fdcbfa99ebd2f2dd6ab432c7708408b547071c2b354",
+  "split_sha256": "7340e5e0c1d2796784f9e941f4cd569a33364e2d6f582393c9ae6f6b0652abd9",
+  "model_settings_sha256": "6330b476faf25f06fad2805fc7dae37164b565a7ed14119b34705201c07f4987",
+  "diagnostics": {
+    "CDK-path7": {
+      "unique_bit_vectors": 1100,
+      "min_active_bits": 49,
+      "median_active_bits": 383.0,
+      "max_active_bits": 585
+    },
+    "CDK-path8": {
+      "unique_bit_vectors": 1143,
+      "min_active_bits": 54,
+      "median_active_bits": 523.0,
+      "max_active_bits": 759
+    },
+    "CDK-ECFP4": {
+      "unique_bit_vectors": 1230,
+      "min_active_bits": 22,
+      "median_active_bits": 74.0,
+      "max_active_bits": 103
+    },
+    "Morgan": {
+      "Donor": 67.0,
+      "Acceptor": 77.0
+    }
+  },
+  "test_intervals": "5000 paired DOI bootstrap draws, descriptive, 95%, no multiplicity adjustment",
+  "source_sha256": "8b74494597e57a0cd089b7466eb1e3133db84799bd0211dcc5d7926fdbfe6dfa"
+}

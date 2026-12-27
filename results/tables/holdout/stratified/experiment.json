@@ -1,0 +1,53 @@
+{
+  "seeds": [
+    42,
+    103,
+    2026,
+    31415,
+    92821
+  ],
+  "primary_seed": 42,
+  "test_fraction": 0.2,
+  "pce_bins": [
+    "[0, 2)",
+    "[2, 4)",
+    "[4, 6)",
+    "[6, 8)",
+    "[8, 10)",
+    "[10, 12)",
+    "[12, 14)",
+    "[14, 16)",
+    "[16, 18)",
+    "[18, +inf)"
+  ],
+  "sample_unit": "row",
+  "source_hash": "8b74494597e57a0cd089b7466eb1e3133db84799bd0211dcc5d7926fdbfe6dfa",
+  "fixed_previous_split_hash": "7340e5e0c1d2796784f9e941f4cd569a33364e2d6f582393c9ae6f6b0652abd9",
+  "frozen_config_sha256": "5cd756c25d57794235681816f41fe12d709e0e588b7678b1ab6efd5130ed298a",
+  "original_reference": {
+    "CDK_role_ridge": {
+      "old_r": 0.8175438123250507,
+      "old_mae": 2.349393072178843
+    },
+    "CDK_selected_ensemble": {
+      "old_r": 0.8199732176513637,
+      "old_mae": 2.3459010514348364
+    },
+    "XGBoost_tuned_Morgan": {
+      "old_r": 0.8039881892691045,
+      "old_mae": 2.3544951392832365
+    },
+    "GBRT_original_Morgan": {
+      "old_r": 0.7983647347279849,
+      "old_mae": 2.438073434494911
+    }
+  },
+  "weights": {
+    "LightGBM_core1": 0.333772390334819,
+    "LightGBM_core1_full": 0.13471260088248221,
+    "XGBoost_core1_full": 0.15192039831723922,
+    "Whole_CDK_smooth_5": 0.29980744996678504,
+    "Whole_CDK_smooth_2": 0.06190880598400353,
+    "Core1_ridge_smooth": 0.017878354514671117
+  }
+}

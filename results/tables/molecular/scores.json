@@ -1,0 +1,16 @@
+{
+  "Morgan+ExtraTrees": {
+    "n": 1461,
+    "pearson_r": 0.9436340803678559,
+    "mae_pce_pp": 1.0240422775227878
+  },
+  "Chemprop+ExtraTrees": {
+    "n": 1461,
+    "pearson_r": 0.9423038207637466,
+    "mae_pce_pp": 1.0249974291258883
+  },
+  "chemprop_minus_morgan": {
+    "pearson_r": -0.001330259604109263,
+    "mae_pce_pp": 0.0009551516031005569
+  }
+}
