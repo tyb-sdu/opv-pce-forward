@@ -52,8 +52,18 @@ def dependencies():
 
 def cdk(rows):
     java = shutil.which("java")
+    java_home = os.environ.get("OPV_JAVA_HOME") or os.environ.get("JAVA_HOME")
+    if java_home:
+        for name in ("java", "java.exe"):
+            candidate = Path(java_home) / "bin" / name
+            if candidate.is_file():
+                java = str(candidate)
+                break
     if java is None:
-        raise RuntimeError("CDK requires Java 17 on PATH")
+        raise RuntimeError(
+            "CDK requires Java 17. Install it and add it to PATH, "
+            "or set OPV_JAVA_HOME."
+        )
     compiler, classpath = dependencies()
     smiles = canonical(rows)
     unique, lookup = np.unique(smiles.ravel(), return_inverse=True)

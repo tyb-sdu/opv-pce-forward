@@ -47,7 +47,7 @@ python verify.py 002
 
 ### CDK 与 Chemprop
 
-- **003、007** 需要 Java 17，可用 `java -version` 检查。首次运行从 Maven Central 下载 [依赖清单](train/opv/cdk_checksums.txt) 中的 Java 文件，并核对下载内容是否完整。默认缓存目录为 `~/.cache/opv-cdk/2.13`，也可用环境变量 `OPV_CDK_DIR` 指定已准备好的目录。SMILES 只在本地进程之间传递。
+- **003、007** 需要 Java 17，可用 `java -version` 检查。首次运行从 Maven Central 下载 [依赖清单](train/opv/cdk_checksums.txt) 中的 Java 文件，并核对下载内容是否完整。默认缓存目录为 `~/.cache/opv-cdk/2.13`，也可用环境变量 `OPV_CDK_DIR` 指定已准备好的目录。若 Java 不在 PATH 中，可设置 OPV_JAVA_HOME 指向 Java 17 的安装目录。SMILES 只在本地进程之间传递。
 - **001** 需要额外的 Python 依赖。参考环境为 PyTorch 2.9.1、CUDA 12.8、Chemprop 2.3.1 和 RTX 5090。下列命令从原表开始训练。可加 `--device cpu` 在 CPU 上运行，表中参考值来自 GPU。
 
 ```bash
