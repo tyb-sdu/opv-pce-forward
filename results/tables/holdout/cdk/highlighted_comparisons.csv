@@ -1,7 +1,0 @@
-cdk,morgan,delta_r,low,high
-CDK-path8:Ridge,Morgan:Ridge,0.02,0.00,0.05
-CDK-path8:Ridge,Morgan:XGBoost,0.00,-0.02,0.03
-CDK-path8:LightGBM,Morgan:LightGBM,0.02,-0.01,0.04
-CDK-path8:Blend,Morgan:Blend,0.01,-0.01,0.03
-CDK-path8:Blend,Morgan:XGBoost,0.01,-0.01,0.03
-CDK-path7:LightGBM,Morgan:LightGBM,0.01,-0.01,0.04

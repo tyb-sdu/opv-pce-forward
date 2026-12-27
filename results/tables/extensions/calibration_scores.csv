@@ -1,9 +1,0 @@
-model,offset_pce_pp,score,n,pearson_r,mae_pce_pp,rmse_pce_pp,mean_bias_pce_pp
-Base_CatBoost,0.9114746439515073,before,1037,0.64,2.73,3.28,-1.30
-Base_CatBoost,0.9114746439515073,after,1037,0.64,2.35,3.04,-0.39
-Base_XGBoost,0.5948493003845217,before,1037,0.64,2.74,3.30,-1.31
-Base_XGBoost,0.5948493003845217,after,1037,0.64,2.48,3.11,-0.72
-Cat_2D_device,0.6649845155721934,before,1037,0.66,2.88,3.39,-1.64
-Cat_2D_device,0.6649845155721934,after,1037,0.66,2.54,3.12,-0.97
-Blend_diverse,0.8680180106601192,before,1037,0.67,2.97,3.46,-1.77
-Blend_diverse,0.8680180106601192,after,1037,0.67,2.54,3.10,-0.90

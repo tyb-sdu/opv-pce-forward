@@ -1,4 +1,0 @@
-model,mean_r_CDK,mean_r_Morgan,min_r_CDK,min_r_Morgan,max_r_CDK,max_r_Morgan,std_r_CDK,std_r_Morgan,mean_mae_pp_CDK,mean_mae_pp_Morgan,mean_rmse_pp_CDK,mean_rmse_pp_Morgan,mean_R2_CDK,mean_R2_Morgan,delta_mean_r_Morgan_minus_CDK
-LightGBM,,0.89,,0.89,,0.90,,0.00,,1.67,,2.24,,0.80,
-CatBoost,0.88,0.87,0.88,0.86,0.89,0.87,0.00,0.00,1.74,1.90,2.33,2.48,0.78,0.75,-0.02
-ElasticNet,0.85,0.82,0.83,0.80,0.85,0.83,0.01,0.01,2.05,2.25,2.66,2.86,0.71,0.67,-0.03

@@ -1,2 +1,0 @@
-model,test_n,validation_r,r,mae,selected,includes_roughness
-process_only_QMLACV_none,1461,0.86,0.88,1.58,False,False

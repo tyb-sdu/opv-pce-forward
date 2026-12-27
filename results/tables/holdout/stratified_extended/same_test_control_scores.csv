@@ -1,3 +1,0 @@
-model,n,pearson_r,mae_pce_pp,rmse_pce_pp,r_squared
-doi_purge,1461,0.79,2.38,3.04,0.62
-pair_purge,1461,0.82,2.20,2.82,0.68

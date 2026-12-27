@@ -1,7 +1,0 @@
-model,n,pearson_r,mae_pce_pp,rmse_pce_pp,r_squared
-CDK_reference,1254,0.82,2.35,2.93,0.66
-Graph_residual_conservative,1254,0.81,2.35,2.97,0.65
-Fixed_CDK_graph_blend,1254,0.81,2.44,3.04,0.64
-Graph_and_CDK,1254,0.79,2.43,3.11,0.62
-Graph_residual,1254,0.76,2.61,3.31,0.57
-Graph_only,1254,0.75,2.65,3.34,0.56

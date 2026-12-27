@@ -1,5 +1,0 @@
-model,comparator,delta_r,low95,high95
-Previous_Ensemble,Previous_Ensemble,0.00,0.00,0.00
-Nearest_Experimental_Analogues,Previous_Ensemble,-0.06,-0.08,-0.04
-CatBoost_with_Analogues,Previous_Ensemble,-0.01,-0.02,0.00
-Ensemble_with_Analogues,Previous_Ensemble,0.00,0.00,0.01

@@ -1,2 +1,0 @@
-model,n,pearson_r,mae_pce_pp,rmse_pce_pp,r2
-LightGBM,1461,0.92,1.39,1.98,0.84

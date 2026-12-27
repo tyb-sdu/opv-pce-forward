@@ -1,9 +1,0 @@
-{
-  "name": "BayesianRidge",
-  "selected": {
-    "max_iter": 500
-  },
-  "validation": [],
-  "warnings": [],
-  "seconds": 7.71
-}

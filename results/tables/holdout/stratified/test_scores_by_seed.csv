@@ -1,6 +1,0 @@
-seed,model,n,pearson_r,mae_pce_pp,rmse_pce_pp,r_squared
-42,GBRT_original_Morgan,1461,0.88,1.79,2.36,0.77
-103,GBRT_original_Morgan,1461,0.87,1.83,2.43,0.76
-2026,GBRT_original_Morgan,1461,0.88,1.83,2.38,0.77
-31415,GBRT_original_Morgan,1461,0.88,1.84,2.39,0.77
-92821,GBRT_original_Morgan,1461,0.87,1.84,2.41,0.76

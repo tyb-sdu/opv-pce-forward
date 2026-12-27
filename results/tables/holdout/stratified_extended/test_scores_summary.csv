@@ -1,5 +1,0 @@
-model,mean_r,sd_r,min_r,max_r,mean_mae,mean_rmse,mean_R2
-CatBoost_CDK,0.88,0.00,0.88,0.89,1.74,2.33,0.78
-GBRT_original_Morgan,0.88,0.00,0.87,0.88,1.83,2.39,0.77
-CatBoost_Morgan,0.87,0.00,0.86,0.87,1.90,2.48,0.75
-ElasticNet_CDK,0.85,0.01,0.83,0.85,2.05,2.66,0.71

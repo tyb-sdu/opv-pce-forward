@@ -1,2 +1,0 @@
-model,mean_r,sd_r,min_r,max_r,mean_mae,mean_rmse,mean_R2,old_r,old_mae
-GBRT_original_Morgan,0.88,0.00,0.87,0.88,1.83,2.39,0.77,0.80,2.44

@@ -1,4 +1,0 @@
-split,mean_r,sd_r,mean_mae,mean_train_doi,mean_train_pairs,mean_same_DOI_pair,mean_same_input
-doi_size_matched,0.82,0.00,2.35,0.0,160.0,0.0,7.0
-original_DOI_test,0.82,,2.35,0.0,160.0,0.0,7.0
-row_plain,0.89,0.02,1.58,1441.2,1321.0,1296.8,261.0

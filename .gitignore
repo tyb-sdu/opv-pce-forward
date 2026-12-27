@@ -1,18 +1,29 @@
+# Private workbooks and locally generated data
+data/
+outputs/
+*.xls*
+*.ods
+*.csv
+*.csv.gz
+*.parquet
+*.tsv
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Runtime and build files
+.venv*/
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.mypy_cache/
-.venv/
-.env
-.DS_Store
+*.jar
+*.class
 *.log
-*.status
-*.tmp
-*.swp
-
-# Private training inputs
-*.xlsx
-*.xls
-*.pem
-*.key
-.env.*
+.env
+.idea/
+.vscode/
+.DS_Store
