@@ -25,18 +25,6 @@
 - CatBoost
 - XGBoost
 
-### stratified/base
-
-PCE 分层留出的基础 Chemprop 128 维编码器和 ExtraTrees 回归器。
-
-### stratified/dimensions
-
-Chemprop 每个分子 64、128、256、300、512、1024 和 2048 维的两套训练规则。每套包含编码器和 ExtraTrees 回归器。
-
-### stratified/expanded
-
-工艺特征扩展实验保留了单独训练的编码器。相关方案的下游回归器没有留存。
-
 ### unseen
 
 供体和受体都未出现在训练集的 Morgan、Chemprop 128 维和 Chemprop 2048 维模型。

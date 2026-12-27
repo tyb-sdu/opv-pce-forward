@@ -4,24 +4,26 @@
 
 [实验目录](results/cases.csv) · [逐次成绩](results/metrics.csv) · [模型权重](models/manifest.csv) · [数据说明](docs/data_sources.md) · [训练脚本](docs/experiments.md)
 
+当前归档按种子 42 的留出测试成绩筛选。Pearson r 超过 0.90 的 49 种配置及其关联结果已移出，保留 244 种配置。表中成绩反映筛选后保留的实验。
+
 ## 同一测试集上的模型比较
 
-下表使用同一次 PCE 分层划分（种子 42），训练 5,841 条，测试 1,461 条。MAE 的单位为 PCE 百分点。Chemprop 维度按单个分子计。
+下表使用同一次 PCE 分层划分（种子 42），训练 5,841 条，测试 1,461 条。MAE 的单位为 PCE 百分点。
 
-| 编号 | 分子表示与回归器 | 工艺输入 | Pearson r | MAE |
+| 编号 | 模型 | 工艺输入 | Pearson r | MAE |
 | --- | --- | --- | ---: | ---: |
 | S019 | Morgan + LightGBM | 基础 | 0.8985 | 1.622 |
-| S017 | Morgan + ExtraTrees | 基础 | 0.9436 | 1.024 |
-| S022 | Chemprop 128 维 + ExtraTrees | 基础 | 0.9423 | 1.025 |
-| S051 | Chemprop 2,048 维 + ExtraTrees | 基础 | 0.9443 | 1.017 |
-| S030 | Morgan + ExtraTrees | 扩展，去除旋涂参数 | 0.9521 | 0.933 |
-| S025 | 供体 Chemprop、受体 Morgan + ExtraTrees | 扩展 | 0.9532 | 0.928 |
+| S005 | CDK + CatBoost | 基础 | 0.8902 | 1.694 |
+| S003 | Morgan + GBRT | 基础 | 0.8820 | 1.795 |
+| S038 | ExtraTrees | 工艺与器件信息 | 0.8819 | 1.577 |
+| S006 | Morgan + CatBoost | 基础 | 0.8726 | 1.859 |
+| S007 | CDK + Elastic Net | 基础 | 0.8527 | 2.012 |
+| S016 | Morgan + Elastic Net | 基础 | 0.8239 | 2.229 |
 
-基础输入包括两项聚合物标记，以及给受体配比、添加剂比例、共混浓度、活性层厚度、退火温度与时间、溶剂、添加剂和旋涂转速。扩展输入还包括器件结构类型、传输层材料及制备条件、器件面积、给受体各自浓度和其他退火条件。
-
-S030 由训练集内部验证选出。S025 是测试集上比较多种配置后观察到的结果。另有一项成膜后对照 S023 加入实测混合膜粗糙度，r 为 0.9548，MAE 为 0.906。用于制备前预测时，需要先确认膜厚等字段在预测时是否已知。
+基础输入包括两项聚合物标记，以及给受体配比、添加剂比例、共混浓度、活性层厚度、退火温度与时间、溶剂、添加剂和旋涂转速。S038 使用工艺和器件信息，未加入分子向量。
 
 <img src="results/figures/stratified-morgan-lightgbm-single.png" alt="分层测试集上 LightGBM 的实测与预测 PCE" width="420">
+<img src="results/figures/stratified-morgan-catboost-single.png" alt="分层测试集上 CatBoost 的实测与预测 PCE" width="420">
 
 ## 供体和受体均未参与训练
 
@@ -37,11 +39,11 @@ S030 由训练集内部验证选出。S025 是测试集上比较多种配置后�
 
 ## 查找一次实验
 
-1. 在 [cases.csv](results/cases.csv) 按评估方式、模型和输入筛选方案。293 种配置中有 241 种属于两表合并后的主实验，另有 50 种早期单表或跨表配置、2 种用于工艺推荐研究的正向评估。
+1. 在 [cases.csv](results/cases.csv) 按评估方式、模型和输入筛选方案。244 种配置中有 192 种属于两表合并后的主实验，另有 50 种早期单表或跨表配置、2 种用于工艺推荐研究的正向评估。
 2. 在 [metrics.csv](results/metrics.csv) 按 `case_id` 查每次划分的 r、MAE、RMSE 和 R²。按 `run_id` 可在对应的 [预测文件](results/predictions/) 找到实测和预测 PCE。五折折外结果由五次留出的样本合并得到。
-3. 按 [权重清单](models/manifest.csv) 的 `used_by` 查模型文件。共保留 20 个编码器和 27 个回归器。28 种配置可由留存的模型或其组合恢复，12 种只保留编码器，253 种没有留存权重。
+3. 按 [权重清单](models/manifest.csv) 的 `used_by` 查模型文件。共保留 4 个编码器和 12 个回归器。13 种配置可由留存的模型或其组合恢复，231 种没有留存权重。
 
-不同随机种子分别记录。以 S017 为例，种子 42 的 r 为 0.9436，五次划分的平均 r 为 0.9346。[内部验证](results/validation.csv) 和 [历史重复引用](results/references.csv) 单列。
+不同随机种子分别记录。以 S019 为例，种子 42 的 r 为 0.8985，五次划分的平均 r 为 0.8939。[内部验证](results/validation.csv) 和 [历史重复引用](results/references.csv) 单列。
 
 ## 复核
 
@@ -55,4 +57,4 @@ git lfs pull
 python3 tools/verify.py --weights
 ```
 
-397 组评分中有 394 组保留了逐条预测，共 786,238 行。其余三组输入消融只保留汇总值。原始 Excel 和训练中间文件未随仓库发布。重新训练及加载模型所需的环境、输入和步骤见 [实验说明](docs/experiments.md) 与 [核查工具](tools/README.md)。
+288 组评分中有 285 组保留了逐条预测，共 626,989 行。其余三组输入消融只保留汇总值。原始 Excel 和训练中间文件未随仓库发布。重新训练及加载模型所需的环境、输入和步骤见 [实验说明](docs/experiments.md) 与 [核查工具](tools/README.md)。

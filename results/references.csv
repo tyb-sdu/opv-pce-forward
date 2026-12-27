@@ -265,101 +265,31 @@ p263,p190,D079,固定测试集输入消融,molecule_fingerprints_plus_exact_ids_
 p264,p264,D143,固定测试集输入消融,molecule_fingerprints_plus_exact_ids,分子指纹及精确结构标识,42,results/tables/holdout/diagnostics/matched_ablation.csv,
 p265,p265,D144,固定测试集输入消融,molecules_plus_process_availability_and_polymer_flags,分子信息、工艺可用性、聚合物标记,42,results/tables/holdout/diagnostics/matched_ablation.csv,
 p266,p266,D145,固定测试集输入消融,process_and_polymer_flags,工艺及聚合物标记,42,results/tables/holdout/diagnostics/matched_ablation.csv,
-p267,p267,S001,分层首轮,CDK_role_ridge,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_role_ridge
-p268,p268,S002,分层首轮,CDK_selected_ensemble,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_selected_ensemble
 p269,p269,S003,分层首轮,GBRT_original_Morgan,Morgan、工艺、聚合物标记,42,results/tables/holdout/stratified/test_scores_by_seed.csv,GBRT_original_Morgan
-p270,p270,S004,分层首轮,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,42,results/tables/holdout/stratified/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p271,p271,S001,分层首轮,CDK_role_ridge,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_role_ridge
-p272,p272,S002,分层首轮,CDK_selected_ensemble,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_selected_ensemble
 p273,p273,S003,分层首轮,GBRT_original_Morgan,Morgan、工艺、聚合物标记,103,results/tables/holdout/stratified/test_scores_by_seed.csv,GBRT_original_Morgan
-p274,p274,S004,分层首轮,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,103,results/tables/holdout/stratified/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p275,p275,S001,分层首轮,CDK_role_ridge,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_role_ridge
-p276,p276,S002,分层首轮,CDK_selected_ensemble,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_selected_ensemble
 p277,p277,S003,分层首轮,GBRT_original_Morgan,Morgan、工艺、聚合物标记,2026,results/tables/holdout/stratified/test_scores_by_seed.csv,GBRT_original_Morgan
-p278,p278,S004,分层首轮,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,2026,results/tables/holdout/stratified/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p279,p279,S001,分层首轮,CDK_role_ridge,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_role_ridge
-p280,p280,S002,分层首轮,CDK_selected_ensemble,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_selected_ensemble
 p281,p281,S003,分层首轮,GBRT_original_Morgan,Morgan、工艺、聚合物标记,31415,results/tables/holdout/stratified/test_scores_by_seed.csv,GBRT_original_Morgan
-p282,p282,S004,分层首轮,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,31415,results/tables/holdout/stratified/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p283,p283,S001,分层首轮,CDK_role_ridge,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_role_ridge
-p284,p284,S002,分层首轮,CDK_selected_ensemble,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified/test_scores_by_seed.csv,CDK_selected_ensemble
 p285,p285,S003,分层首轮,GBRT_original_Morgan,Morgan、工艺、聚合物标记,92821,results/tables/holdout/stratified/test_scores_by_seed.csv,GBRT_original_Morgan
-p286,p286,S004,分层首轮,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,92821,results/tables/holdout/stratified/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p287,p267,S001,分层扩展,CDK_role_ridge,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_role_ridge
-p288,p268,S002,分层扩展,CDK_selected_ensemble,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_selected_ensemble
 p289,p289,S005,分层扩展,CatBoost_CDK,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_CDK
 p290,p290,S006,分层扩展,CatBoost_Morgan,Morgan、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_Morgan
 p291,p291,S007,分层扩展,ElasticNet_CDK,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ElasticNet_CDK
-p292,p292,S008,分层扩展,ExtraTrees_CDK,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ExtraTrees_CDK
 p293,p269,S003,分层扩展,GBRT_original_Morgan,Morgan、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,GBRT_original_Morgan
-p294,p294,S009,分层扩展,HistGBR_CDK,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,HistGBR_CDK
-p295,p295,S010,分层扩展,LightGBM_CDK,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,LightGBM_CDK
-p296,p296,S011,分层扩展,RandomForest_CDK,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,RandomForest_CDK
-p297,p270,S004,分层扩展,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p298,p271,S001,分层扩展,CDK_role_ridge,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_role_ridge
-p299,p272,S002,分层扩展,CDK_selected_ensemble,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_selected_ensemble
 p300,p300,S005,分层扩展,CatBoost_CDK,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_CDK
 p301,p301,S006,分层扩展,CatBoost_Morgan,Morgan、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_Morgan
 p302,p302,S007,分层扩展,ElasticNet_CDK,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ElasticNet_CDK
-p303,p303,S008,分层扩展,ExtraTrees_CDK,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ExtraTrees_CDK
 p304,p273,S003,分层扩展,GBRT_original_Morgan,Morgan、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,GBRT_original_Morgan
-p305,p305,S009,分层扩展,HistGBR_CDK,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,HistGBR_CDK
-p306,p306,S010,分层扩展,LightGBM_CDK,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,LightGBM_CDK
-p307,p307,S011,分层扩展,RandomForest_CDK,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,RandomForest_CDK
-p308,p274,S004,分层扩展,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p309,p275,S001,分层扩展,CDK_role_ridge,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_role_ridge
-p310,p276,S002,分层扩展,CDK_selected_ensemble,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_selected_ensemble
 p311,p311,S005,分层扩展,CatBoost_CDK,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_CDK
 p312,p312,S006,分层扩展,CatBoost_Morgan,Morgan、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_Morgan
 p313,p313,S007,分层扩展,ElasticNet_CDK,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ElasticNet_CDK
-p314,p314,S008,分层扩展,ExtraTrees_CDK,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ExtraTrees_CDK
 p315,p277,S003,分层扩展,GBRT_original_Morgan,Morgan、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,GBRT_original_Morgan
-p316,p316,S009,分层扩展,HistGBR_CDK,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,HistGBR_CDK
-p317,p317,S010,分层扩展,LightGBM_CDK,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,LightGBM_CDK
-p318,p318,S011,分层扩展,RandomForest_CDK,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,RandomForest_CDK
-p319,p278,S004,分层扩展,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p320,p279,S001,分层扩展,CDK_role_ridge,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_role_ridge
-p321,p280,S002,分层扩展,CDK_selected_ensemble,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_selected_ensemble
 p322,p322,S005,分层扩展,CatBoost_CDK,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_CDK
 p323,p323,S006,分层扩展,CatBoost_Morgan,Morgan、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_Morgan
 p324,p324,S007,分层扩展,ElasticNet_CDK,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ElasticNet_CDK
-p325,p325,S008,分层扩展,ExtraTrees_CDK,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ExtraTrees_CDK
 p326,p281,S003,分层扩展,GBRT_original_Morgan,Morgan、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,GBRT_original_Morgan
-p327,p327,S009,分层扩展,HistGBR_CDK,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,HistGBR_CDK
-p328,p328,S010,分层扩展,LightGBM_CDK,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,LightGBM_CDK
-p329,p329,S011,分层扩展,RandomForest_CDK,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,RandomForest_CDK
-p330,p282,S004,分层扩展,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p331,p283,S001,分层扩展,CDK_role_ridge,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_role_ridge
-p332,p284,S002,分层扩展,CDK_selected_ensemble,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CDK_selected_ensemble
 p333,p333,S005,分层扩展,CatBoost_CDK,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_CDK
 p334,p334,S006,分层扩展,CatBoost_Morgan,Morgan、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,CatBoost_Morgan
 p335,p335,S007,分层扩展,ElasticNet_CDK,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ElasticNet_CDK
-p336,p336,S008,分层扩展,ExtraTrees_CDK,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,ExtraTrees_CDK
 p337,p285,S003,分层扩展,GBRT_original_Morgan,Morgan、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,GBRT_original_Morgan
-p338,p338,S009,分层扩展,HistGBR_CDK,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,HistGBR_CDK
-p339,p339,S010,分层扩展,LightGBM_CDK,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,LightGBM_CDK
-p340,p340,S011,分层扩展,RandomForest_CDK,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,RandomForest_CDK
-p341,p286,S004,分层扩展,XGBoost_tuned_Morgan,Morgan、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/test_scores_by_seed.csv,XGBoost_tuned_Morgan
-p342,p342,S012,各训练集内重选参数,Ridge,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Ridge
-p343,p343,S013,各训练集内重选参数,LightGBM,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,LightGBM
-p344,p344,S014,各训练集内重选参数,CatBoost,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,CatBoost
-p345,p345,S015,各训练集内重选参数,Train_only_blend,CDK、工艺、聚合物标记,42,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Train_only_blend
-p346,p346,S012,各训练集内重选参数,Ridge,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Ridge
-p347,p347,S013,各训练集内重选参数,LightGBM,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,LightGBM
-p348,p348,S014,各训练集内重选参数,CatBoost,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,CatBoost
-p349,p349,S015,各训练集内重选参数,Train_only_blend,CDK、工艺、聚合物标记,103,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Train_only_blend
-p350,p350,S012,各训练集内重选参数,Ridge,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Ridge
-p351,p351,S013,各训练集内重选参数,LightGBM,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,LightGBM
-p352,p352,S014,各训练集内重选参数,CatBoost,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,CatBoost
-p353,p353,S015,各训练集内重选参数,Train_only_blend,CDK、工艺、聚合物标记,2026,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Train_only_blend
-p354,p354,S012,各训练集内重选参数,Ridge,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Ridge
-p355,p355,S013,各训练集内重选参数,LightGBM,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,LightGBM
-p356,p356,S014,各训练集内重选参数,CatBoost,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,CatBoost
-p357,p357,S015,各训练集内重选参数,Train_only_blend,CDK、工艺、聚合物标记,31415,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Train_only_blend
-p358,p358,S012,各训练集内重选参数,Ridge,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Ridge
-p359,p359,S013,各训练集内重选参数,LightGBM,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,LightGBM
-p360,p360,S014,各训练集内重选参数,CatBoost,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,CatBoost
-p361,p361,S015,各训练集内重选参数,Train_only_blend,CDK、工艺、聚合物标记,92821,results/tables/holdout/stratified_extended/train_only_scores_by_seed.csv,Train_only_blend
 p362,p289,S005,Morgan 与 CDK 配对,CatBoost,CDK、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,CatBoost_CDK
 p363,p290,S006,Morgan 与 CDK 配对,CatBoost,Morgan、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,CatBoost_Morgan
 p364,p300,S005,Morgan 与 CDK 配对,CatBoost,CDK、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,CatBoost_CDK
@@ -380,113 +310,25 @@ p378,p324,S007,Morgan 与 CDK 配对,ElasticNet,CDK、工艺、聚合物标记,3
 p379,p379,S016,Morgan 与 CDK 配对,ElasticNet,Morgan、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ElasticNet_Morgan
 p380,p335,S007,Morgan 与 CDK 配对,ElasticNet,CDK、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ElasticNet_CDK
 p381,p381,S016,Morgan 与 CDK 配对,ElasticNet,Morgan、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ElasticNet_Morgan
-p382,p292,S008,Morgan 与 CDK 配对,ExtraTrees,CDK、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_CDK
-p383,p383,S017,Morgan 与 CDK 配对,ExtraTrees,Morgan、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_Morgan
-p384,p303,S008,Morgan 与 CDK 配对,ExtraTrees,CDK、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_CDK
-p385,p385,S017,Morgan 与 CDK 配对,ExtraTrees,Morgan、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_Morgan
-p386,p314,S008,Morgan 与 CDK 配对,ExtraTrees,CDK、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_CDK
-p387,p387,S017,Morgan 与 CDK 配对,ExtraTrees,Morgan、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_Morgan
-p388,p325,S008,Morgan 与 CDK 配对,ExtraTrees,CDK、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_CDK
-p389,p389,S017,Morgan 与 CDK 配对,ExtraTrees,Morgan、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_Morgan
-p390,p336,S008,Morgan 与 CDK 配对,ExtraTrees,CDK、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_CDK
-p391,p391,S017,Morgan 与 CDK 配对,ExtraTrees,Morgan、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,ExtraTrees_Morgan
-p392,p294,S009,Morgan 与 CDK 配对,HistGBR,CDK、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_CDK
-p393,p393,S018,Morgan 与 CDK 配对,HistGBR,Morgan、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_Morgan
-p394,p305,S009,Morgan 与 CDK 配对,HistGBR,CDK、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_CDK
-p395,p395,S018,Morgan 与 CDK 配对,HistGBR,Morgan、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_Morgan
-p396,p316,S009,Morgan 与 CDK 配对,HistGBR,CDK、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_CDK
-p397,p397,S018,Morgan 与 CDK 配对,HistGBR,Morgan、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_Morgan
-p398,p327,S009,Morgan 与 CDK 配对,HistGBR,CDK、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_CDK
-p399,p399,S018,Morgan 与 CDK 配对,HistGBR,Morgan、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_Morgan
-p400,p338,S009,Morgan 与 CDK 配对,HistGBR,CDK、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_CDK
-p401,p401,S018,Morgan 与 CDK 配对,HistGBR,Morgan、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,HistGBR_Morgan
-p402,p295,S010,Morgan 与 CDK 配对,LightGBM,CDK、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_CDK
 p403,p403,S019,Morgan 与 CDK 配对,LightGBM,Morgan、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_Morgan
-p404,p306,S010,Morgan 与 CDK 配对,LightGBM,CDK、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_CDK
 p405,p405,S019,Morgan 与 CDK 配对,LightGBM,Morgan、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_Morgan
-p406,p317,S010,Morgan 与 CDK 配对,LightGBM,CDK、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_CDK
 p407,p407,S019,Morgan 与 CDK 配对,LightGBM,Morgan、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_Morgan
-p408,p328,S010,Morgan 与 CDK 配对,LightGBM,CDK、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_CDK
 p409,p409,S019,Morgan 与 CDK 配对,LightGBM,Morgan、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_Morgan
-p410,p339,S010,Morgan 与 CDK 配对,LightGBM,CDK、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_CDK
 p411,p411,S019,Morgan 与 CDK 配对,LightGBM,Morgan、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,LightGBM_Morgan
-p412,p296,S011,Morgan 与 CDK 配对,RandomForest,CDK、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_CDK
-p413,p413,S020,Morgan 与 CDK 配对,RandomForest,Morgan、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_Morgan
-p414,p307,S011,Morgan 与 CDK 配对,RandomForest,CDK、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_CDK
-p415,p415,S020,Morgan 与 CDK 配对,RandomForest,Morgan、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_Morgan
-p416,p318,S011,Morgan 与 CDK 配对,RandomForest,CDK、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_CDK
-p417,p417,S020,Morgan 与 CDK 配对,RandomForest,Morgan、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_Morgan
-p418,p329,S011,Morgan 与 CDK 配对,RandomForest,CDK、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_CDK
-p419,p419,S020,Morgan 与 CDK 配对,RandomForest,Morgan、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_Morgan
-p420,p340,S011,Morgan 与 CDK 配对,RandomForest,CDK、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_CDK
-p421,p421,S020,Morgan 与 CDK 配对,RandomForest,Morgan、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RandomForest_Morgan
-p422,p267,S001,Morgan 与 CDK 配对,RoleRidge,CDK、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_CDK
-p423,p423,S021,Morgan 与 CDK 配对,RoleRidge,Morgan、工艺、聚合物标记,42,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_Morgan
-p424,p271,S001,Morgan 与 CDK 配对,RoleRidge,CDK、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_CDK
-p425,p425,S021,Morgan 与 CDK 配对,RoleRidge,Morgan、工艺、聚合物标记,103,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_Morgan
-p426,p275,S001,Morgan 与 CDK 配对,RoleRidge,CDK、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_CDK
-p427,p427,S021,Morgan 与 CDK 配对,RoleRidge,Morgan、工艺、聚合物标记,2026,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_Morgan
-p428,p279,S001,Morgan 与 CDK 配对,RoleRidge,CDK、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_CDK
-p429,p429,S021,Morgan 与 CDK 配对,RoleRidge,Morgan、工艺、聚合物标记,31415,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_Morgan
-p430,p283,S001,Morgan 与 CDK 配对,RoleRidge,CDK、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_CDK
-p431,p431,S021,Morgan 与 CDK 配对,RoleRidge,Morgan、工艺、聚合物标记,92821,results/tables/holdout/fingerprint_comparison/paired_scores.csv,RoleRidge_Morgan
-p432,p267,S001,分层对照复核,CDK_role_ridge,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,CDK_role_ridge
 p433,p433,C001,简单随机或论文等量对照,row_plain,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
 p434,p434,C002,简单随机或论文等量对照,doi_size_matched,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
-p435,p271,S001,分层对照复核,CDK_role_ridge,CDK 角色岭回归,103,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,CDK_role_ridge
 p436,p436,C001,简单随机或论文等量对照,row_plain,CDK 角色岭回归,103,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
 p437,p437,C002,简单随机或论文等量对照,doi_size_matched,CDK 角色岭回归,103,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
-p438,p275,S001,分层对照复核,CDK_role_ridge,CDK 角色岭回归,2026,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,CDK_role_ridge
 p439,p439,C001,简单随机或论文等量对照,row_plain,CDK 角色岭回归,2026,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
 p440,p440,C002,简单随机或论文等量对照,doi_size_matched,CDK 角色岭回归,2026,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
-p441,p279,S001,分层对照复核,CDK_role_ridge,CDK 角色岭回归,31415,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,CDK_role_ridge
 p442,p442,C001,简单随机或论文等量对照,row_plain,CDK 角色岭回归,31415,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
 p443,p443,C002,简单随机或论文等量对照,doi_size_matched,CDK 角色岭回归,31415,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
-p444,p283,S001,分层对照复核,CDK_role_ridge,CDK 角色岭回归,92821,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,CDK_role_ridge
 p445,p445,C001,简单随机或论文等量对照,row_plain,CDK 角色岭回归,92821,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
 p446,p446,C002,简单随机或论文等量对照,doi_size_matched,CDK 角色岭回归,92821,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,prediction
 p447,p190,D079,原论文划分复核,CDK_role_ridge,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/control_scores_by_seed.csv,cdk_additive
-p448,p267,S001,相同测试行剔除重叠,original,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,original
 p449,p449,C003,相同测试行剔除重叠,doi_purge,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,doi_purge
-p450,p450,C004,相同测试行剔除重叠,doi_random_same_count_and_PCE,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,doi_random_same_count_and_PCE
 p451,p451,C005,相同测试行剔除重叠,pair_purge,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,pair_purge
-p452,p452,C006,相同测试行剔除重叠,pair_random_same_count_and_PCE,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,pair_random_same_count_and_PCE
-p453,p453,C007,相同测试行剔除重叠,exact_input_purge,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,exact_input_purge
-p454,p454,C008,相同测试行剔除重叠,exact_input_random_same_count_and_PCE,CDK 角色岭回归,42,results/tables/holdout/stratified_extended/same_test_control_scores.csv,exact_input_random_same_count_and_PCE
-p455,p383,S017,初次 Chemprop,Morgan+ExtraTrees,Morgan 1024 位、原工艺与聚合物标记,42,results/tables/molecular/scores.json,Morgan_ExtraTrees
-p456,p456,S022,初次 Chemprop,Chemprop+ExtraTrees,Chemprop 128 维、原工艺与聚合物标记,42,results/tables/molecular/scores.json,Chemprop_ExtraTrees
-p457,p457,S023,增加或删减工艺特征,Joint_QMLACVR_none,Morgan 与 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火、混合膜 RMS 粗糙度,42,results/tables/molecular/featureset/test_scores.csv,Joint_QMLACVR_none
-p458,p458,S024,增加或删减工艺特征,Chemprop_QMLACVR_none,给受体 Chemprop 128 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火、混合膜 RMS 粗糙度,42,results/tables/molecular/featureset/test_scores.csv,Chemprop_QMLACVR_none
-p459,p459,S025,增加或删减工艺特征,ChemD_MorganA_QMLACV_none,供体 Chemprop、受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,ChemD_MorganA_QMLACV_none
-p460,p460,S026,增加或删减工艺特征,Joint22_QMLACV_none,Morgan 与扩展上下文 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,Joint22_QMLACV_none
-p461,p461,S027,增加或删减工艺特征,Morgan_QMLACVR_none,给受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火、混合膜 RMS 粗糙度,42,results/tables/molecular/featureset/test_scores.csv,Morgan_QMLACVR_none
-p462,p462,S028,增加或删减工艺特征,Joint_QMLACV_none,Morgan 与 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,Joint_QMLACV_none
-p463,p463,S029,增加或删减工艺特征,Joint_QMLACV_spin,Morgan 与 Chemprop 拼接 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火 · 去掉旋涂,42,results/tables/molecular/featureset/test_scores.csv,Joint_QMLACV_spin
-p464,p464,S030,增加或删减工艺特征,Morgan_QMLACV_spin,给受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火 · 去掉旋涂,42,results/tables/molecular/featureset/test_scores.csv,Morgan_QMLACV_spin
-p465,p465,S031,增加或删减工艺特征,Morgan_QMLACV_none,给受体 Morgan · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,Morgan_QMLACV_none
-p466,p466,S032,增加或删减工艺特征,Chemprop_QMLACV_none,给受体 Chemprop 128 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,Chemprop_QMLACV_none
-p467,p467,S033,增加或删减工艺特征,BothChem_QMLACV_none,两组 Chemprop 表示 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,BothChem_QMLACV_none
-p468,p468,S034,增加或删减工艺特征,Chemprop_QMLAV_none,给受体 Chemprop 128 · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,Chemprop_QMLAV_none
-p469,p469,S035,增加或删减工艺特征,Chemprop22_QMLACV_none,扩展上下文 Chemprop · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,Chemprop22_QMLACV_none
-p470,p470,S036,增加或删减工艺特征,MorganD_ChemA_QMLACV_none,供体 Morgan、受体 Chemprop · 基础输入＋器件结构类型、传输层材料、传输层厚度与浓度、器件面积、给受体各自浓度、溶剂蒸气与真空退火,42,results/tables/molecular/featureset/test_scores.csv,MorganD_ChemA_QMLACV_none
-p471,p471,S037,增加或删减工艺特征,Joint_base_none,Morgan 与 Chemprop 拼接 · 基础输入,42,results/tables/molecular/featureset/test_scores.csv,Joint_base_none
-p472,p383,S017,增加或删减工艺特征,Morgan_base_none,给受体 Morgan · 基础输入,42,results/tables/molecular/featureset/test_scores.csv,Morgan_base_none
-p473,p456,S022,增加或删减工艺特征,Chemprop_base_none,给受体 Chemprop 128 · 基础输入,42,results/tables/molecular/featureset/test_scores.csv,Chemprop_base_none
 p474,p474,S038,增加或删减工艺特征,process_only_QMLACV_none,无分子向量 · 基础工艺＋扩展工艺与器件信息,42,results/tables/molecular/featureset/test_scores.csv,process_only_QMLACV_none
-p475,p475,S039,维度 · 验证选轮,Chemprop 64 维,给受体各 64 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,selected_64
-p476,p476,S040,维度 · 固定40轮,Chemprop 64 维,给受体各 64 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,fixed40_64
-p477,p477,S041,维度 · 验证选轮,Chemprop 128 维,给受体各 128 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,selected_128
-p478,p478,S042,维度 · 固定40轮,Chemprop 128 维,给受体各 128 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,fixed40_128
-p479,p479,S043,维度 · 验证选轮,Chemprop 256 维,给受体各 256 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,selected_256
-p480,p480,S044,维度 · 固定40轮,Chemprop 256 维,给受体各 256 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,fixed40_256
-p481,p481,S045,维度 · 验证选轮,Chemprop 300 维,给受体各 300 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,selected_300
-p482,p482,S046,维度 · 固定40轮,Chemprop 300 维,给受体各 300 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,fixed40_300
-p483,p483,S047,维度 · 验证选轮,Chemprop 512 维,给受体各 512 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,selected_512
-p484,p484,S048,维度 · 固定40轮,Chemprop 512 维,给受体各 512 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,fixed40_512
-p485,p485,S049,维度 · 验证选轮,Chemprop 1024 维,给受体各 1024 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,selected_1024
-p486,p486,S050,维度 · 固定40轮,Chemprop 1024 维,给受体各 1024 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,fixed40_1024
-p487,p487,S051,维度 · 验证选轮,Chemprop 2048 维,给受体各 2048 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,selected_2048
-p488,p488,S052,维度 · 固定40轮,Chemprop 2048 维,给受体各 2048 维 · 原工艺与标记 · ExtraTrees,42,results/tables/molecular/dimensions/comparison.csv,fixed40_2048
 p489,p489,U001,严格分子隔离 · Morgan,Morgan 1024 位,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,Morgan
 p490,p490,U002,严格分子隔离 · 固定40轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,fixed40_128
 p491,p491,U003,严格分子隔离 · 验证选轮,Chemprop 128 维,原工艺与标记 · ExtraTrees,42,results/tables/molecular/unseen/summary.csv,selected_128

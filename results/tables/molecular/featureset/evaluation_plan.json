@@ -1,147 +1,12 @@
 {
-  "winner": [
-    "Morgan",
-    "QMLACV",
-    "spin"
-  ],
   "by_molecule": [
-    [
-      "Morgan",
-      "QMLACV",
-      "spin"
-    ],
-    [
-      "Joint",
-      "QMLACV",
-      "spin"
-    ],
-    [
-      "ChemD_MorganA",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "MorganD_ChemA",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Joint22",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Chemprop22",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Chemprop",
-      "QMLAV",
-      "none"
-    ],
-    [
-      "BothChem",
-      "QMLACV",
-      "none"
-    ],
     [
       "process_only",
       "QMLACV",
       "none"
     ]
   ],
-  "separate_morphology_arm": [
-    "Morgan",
-    "QMLACVR",
-    "none"
-  ],
   "evaluation": [
-    [
-      "Morgan",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Chemprop",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Joint",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Chemprop22",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Joint22",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Morgan",
-      "",
-      "none"
-    ],
-    [
-      "Chemprop",
-      "",
-      "none"
-    ],
-    [
-      "Joint",
-      "",
-      "none"
-    ],
-    [
-      "Morgan",
-      "QMLACVR",
-      "none"
-    ],
-    [
-      "Chemprop",
-      "QMLACVR",
-      "none"
-    ],
-    [
-      "Joint",
-      "QMLACVR",
-      "none"
-    ],
-    [
-      "Morgan",
-      "QMLACV",
-      "spin"
-    ],
-    [
-      "Joint",
-      "QMLACV",
-      "spin"
-    ],
-    [
-      "ChemD_MorganA",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "MorganD_ChemA",
-      "QMLACV",
-      "none"
-    ],
-    [
-      "Chemprop",
-      "QMLAV",
-      "none"
-    ],
-    [
-      "BothChem",
-      "QMLACV",
-      "none"
-    ],
     [
       "process_only",
       "QMLACV",
@@ -219,42 +84,7 @@
     ]
   },
   "representations": {
-    "Morgan": [
-      "md",
-      "ma"
-    ],
-    "Chemprop": [
-      "cd",
-      "ca"
-    ],
-    "Joint": [
-      "md",
-      "ma",
-      "cd",
-      "ca"
-    ],
-    "MorganD_ChemA": [
-      "md",
-      "ca"
-    ],
-    "ChemD_MorganA": [
-      "cd",
-      "ma"
-    ],
-    "process_only": [],
-    "Chemprop22": [
-      "new"
-    ],
-    "Joint22": [
-      "md",
-      "ma",
-      "new"
-    ],
-    "BothChem": [
-      "cd",
-      "ca",
-      "new"
-    ]
+    "process_only": []
   },
   "parameters": {
     "max_features": 0.075,

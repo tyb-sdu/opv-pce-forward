@@ -7,20 +7,8 @@
     92821
   ],
   "models": {
-    "LightGBM_CDK": {
-      "family": "LightGBM",
-      "view": "cdk8",
-      "method": "direct",
-      "params": {}
-    },
     "CatBoost_CDK": {
       "family": "CatBoost",
-      "view": "cdk8",
-      "method": "direct",
-      "params": {}
-    },
-    "ExtraTrees_CDK": {
-      "family": "ExtraTrees",
       "view": "cdk8",
       "method": "direct",
       "params": {}
@@ -34,18 +22,6 @@
     "CatBoost_Morgan": {
       "family": "CatBoost",
       "view": "morgan",
-      "method": "direct",
-      "params": {}
-    },
-    "RandomForest_CDK": {
-      "family": "RandomForest",
-      "view": "cdk8",
-      "method": "direct",
-      "params": {}
-    },
-    "HistGBR_CDK": {
-      "family": "HistGBR",
-      "view": "cdk8",
       "method": "direct",
       "params": {}
     }

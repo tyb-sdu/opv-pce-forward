@@ -52,12 +52,14 @@ def check_scores():
     runs = read('results/metrics.csv')
     aliases = read('results/references.csv')
     valid = read('results/validation.csv')
-    expected = (293, 397, 507, 1105)
+    expected = (244, 288, 349, 739)
     check(tuple(map(len, (cases, runs, aliases, valid))) == expected, 'Ledger size')
     records = {r['run_id']: r for r in runs}
     check(len(records) == len(runs), 'Duplicate run')
     grouped = defaultdict(list)
     for run in runs:
+        if run['seed_or_block'] == '42' and run['pearson_r']:
+            check(float(run['pearson_r']) <= 0.90, run['run_id'] + ' Pearson r cutoff')
         grouped[run['case_id']].append(run)
         for field in ('entrypoint', 'score_file'):
             check((ROOT / run[field]).is_file(), run[field])
@@ -97,7 +99,13 @@ def check_scores():
 
 def check_weights(grouped, full):
     manifest = read('models/manifest.csv')
-    check(len({w['path'] for w in manifest}) == 47, 'Incomplete checkpoint manifest')
+    archived = {
+        path.relative_to(ROOT).as_posix()
+        for path in (ROOT / 'models').rglob('*')
+        if path.is_file() and path.suffix in {'.joblib', '.pt', '.pkl'}
+    }
+    listed = {item['path'] for item in manifest}
+    check(len(manifest) == len(listed) == 16 and listed == archived, 'Checkpoint manifest mismatch')
     by_case = defaultdict(Counter)
     for item in manifest:
         for code in item['used_by'].split():
@@ -118,7 +126,7 @@ def check_weights(grouped, full):
         elif models['encoder']:
             label = 'encoder-only'
         check(all(entry['weights'] == label for entry in entries), code + ' weights')
-    print('47 checkpoints:', 'SHA-256 verified' if full else 'index verified')
+    print(f'{len(manifest)} checkpoints:', 'SHA-256 verified' if full else 'index verified')
 
 
 if __name__ == '__main__':

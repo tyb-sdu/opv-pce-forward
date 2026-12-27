@@ -32,22 +32,6 @@
   "doi_split_hash": "7340e5e0c1d2796784f9e941f4cd569a33364e2d6f582393c9ae6f6b0652abd9",
   "source_hash": "8b74494597e57a0cd089b7466eb1e3133db84799bd0211dcc5d7926fdbfe6dfa",
   "models": {
-    "ExtraTrees": [
-      "ExtraTrees_CDK",
-      "ExtraTrees_CDK"
-    ],
-    "HistGBR": [
-      "HistGBR_CDK",
-      "HistGBR_CDK"
-    ],
-    "RandomForest": [
-      "RandomForest_CDK",
-      "RandomForest_CDK"
-    ],
-    "LightGBM": [
-      "LightGBM_CDK",
-      "LightGBM_CDK"
-    ],
     "CatBoost": [
       "CatBoost_CDK",
       "CatBoost_CDK"
@@ -56,9 +40,9 @@
       "ElasticNet_CDK",
       "ElasticNet_CDK"
     ],
-    "RoleRidge": [
-      "CDK_role_ridge",
-      null
+    "LightGBM": [
+      null,
+      "LightGBM_CDK"
     ]
   }
 }
