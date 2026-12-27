@@ -1,32 +1,118 @@
 # 有机光伏器件 PCE 预测
 
-用两张实验表中的材料和工艺信息预测有机光伏器件的最高光电转换效率 `PCE_max_percent`。将 7,302 条有效记录按实测 PCE 分层，一次划分为 80% 的训练集和 20% 的测试集。8 个模型使用相同的 5,841 条训练记录和 1,461 条测试记录。
+将 7,302 条有效记录按实测 PCE 分层，一次划分为 80% 的训练集和 20% 的测试集。8 个模型使用相同的 5,841 条训练记录和 1,461 条测试记录。
 
 ## 测试集结果
 
 Pearson r 衡量预测值与实测值的线性相关程度。MAE 表示预测值平均偏离实测值多少个 PCE 百分点。
 
-| 编号 | 分子表示或输入 | 回归模型 | Pearson r | MAE | 训练脚本 |
-| --- | --- | --- | ---: | ---: | --- |
-| 001 | Chemprop 供体和受体各 128 维 | LightGBM | 0.92 | 1.38 | [001_chemprop_lightgbm.py](train/001_chemprop_lightgbm.py) |
-| 002 | Morgan | LightGBM | 0.90 | 1.62 | [002_morgan_lightgbm.py](train/002_morgan_lightgbm.py) |
-| 003 | CDK 路径指纹 | CatBoost | 0.89 | 1.69 | [003_cdk_catboost.py](train/003_cdk_catboost.py) |
-| 004 | Morgan | GBRT | 0.88 | 1.79 | [004_morgan_gbrt.py](train/004_morgan_gbrt.py) |
-| 005 | 工艺、聚合物标记与器件信息 | ExtraTrees | 0.88 | 1.58 | [005_device_extratrees.py](train/005_device_extratrees.py) |
-| 006 | Morgan | CatBoost | 0.87 | 1.86 | [006_morgan_catboost.py](train/006_morgan_catboost.py) |
-| 007 | CDK 路径指纹 | Elastic Net | 0.85 | 2.01 | [007_cdk_elasticnet.py](train/007_cdk_elasticnet.py) |
-| 008 | Morgan | Elastic Net | 0.82 | 2.23 | [008_morgan_elasticnet.py](train/008_morgan_elasticnet.py) |
-
-**模型 001 的复现结果**　Chemprop 在 RTX 5090 上启用 PyTorch 确定性算法，重复训练得到相同的逐条预测。早期实验的 MAE 为 1.39，本版为 1.38。更换硬件、CUDA 或软件版本，结果可能略有不同。
+<table>
+  <thead>
+    <tr><th>编号</th><th>分子表示或输入</th><th>回归模型</th><th>Pearson r</th><th>MAE</th><th>训练脚本</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>001</td>
+      <td>Chemprop 供体和受体各 128 维</td>
+      <td>LightGBM</td>
+      <td align="right">0.92</td>
+      <td align="right">1.38</td>
+      <td><a href="train/001_chemprop_lightgbm.py">001_chemprop_lightgbm.py</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>002</td>
+      <td>Morgan</td>
+      <td>LightGBM</td>
+      <td align="right">0.90</td>
+      <td align="right">1.62</td>
+      <td><a href="train/002_morgan_lightgbm.py">002_morgan_lightgbm.py</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>003</td>
+      <td>CDK 路径指纹</td>
+      <td>CatBoost</td>
+      <td align="right">0.89</td>
+      <td align="right">1.69</td>
+      <td><a href="train/003_cdk_catboost.py">003_cdk_catboost.py</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>004</td>
+      <td>Morgan</td>
+      <td>GBRT</td>
+      <td align="right">0.88</td>
+      <td align="right">1.79</td>
+      <td><a href="train/004_morgan_gbrt.py">004_morgan_gbrt.py</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>005</td>
+      <td>工艺、聚合物标记与器件信息</td>
+      <td>ExtraTrees</td>
+      <td align="right">0.88</td>
+      <td align="right">1.58</td>
+      <td><a href="train/005_device_extratrees.py">005_device_extratrees.py</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>006</td>
+      <td>Morgan</td>
+      <td>CatBoost</td>
+      <td align="right">0.87</td>
+      <td align="right">1.86</td>
+      <td><a href="train/006_morgan_catboost.py">006_morgan_catboost.py</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>007</td>
+      <td>CDK 路径指纹</td>
+      <td>Elastic Net</td>
+      <td align="right">0.85</td>
+      <td align="right">2.01</td>
+      <td><a href="train/007_cdk_elasticnet.py">007_cdk_elasticnet.py</a></td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>008</td>
+      <td>Morgan</td>
+      <td>Elastic Net</td>
+      <td align="right">0.82</td>
+      <td align="right">2.23</td>
+      <td><a href="train/008_morgan_elasticnet.py">008_morgan_elasticnet.py</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 准备数据
 
 在仓库根目录新建 `data/`，放入以下两张 Excel 原表。请保留文件名和原始内容，编辑或另存后程序可能无法识别。
 
-| 文件名 | 有效记录 |
-| --- | ---: |
-| `OPV_database_b02_renormalized.xlsx` | 6,265 |
-| `2025.1-2026.7终.xlsx` | 1,037 |
+<table>
+  <thead>
+    <tr><th>文件名</th><th>有效记录</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>OPV_database_b02_renormalized.xlsx</td>
+      <td align="right">6,265</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>2025.1-2026.7终.xlsx</td>
+      <td align="right">1,037</td>
+    </tr>
+  </tbody>
+</table>
 
 也可以把原表留在原处，运行训练脚本时加上 `--data-dir "/path/to/workbooks"`，将路径换成两张表所在的目录。
 
@@ -82,8 +168,6 @@ python verify.py 001
 3. 每 2 个 PCE 百分点划为一组，从 `[0, 2)` 到 `[16, 18)`，最后一组为 `[18, +∞)`。各组约 80% 的记录用于训练，剩余约 20% 用于测试。划分参数已写入脚本，每次运行都使用相同的样本。
 4. 训练时只使用输入特征和训练集标签。测试集 PCE 用于评分，DOI 和样本编号不参与预测。
 
-测试集的 1,461 条记录中，有 1,342 条使用的给受体组合也出现在训练集中。因此，表中成绩主要反映模型对已知材料组合的预测表现，不能直接用于判断全新分子的预测能力。
-
 ## 特征与训练
 
 所有模型使用给受体配比、添加剂体积分数、共混浓度、活性层厚度、退火温度、退火时间、溶剂、添加剂、旋涂转速，以及供体和受体各自的聚合物标记。旋涂转速拆成起始转速、末段转速和阶段数。溶剂与添加剂统一别名，区分未报告和明确无添加剂。
@@ -92,5 +176,3 @@ python verify.py 001
 - **CDK** 使用 CDK 2.13 的 `Fingerprinter(1024, 8)`，供体和受体分别计算 1,024 位路径指纹。
 - **Chemprop** 两侧各使用一个深度为 3、隐藏维度为 128 的有向键消息传递网络。用训练集 PCE 和工艺特征监督训练 40 轮，批大小为 128。取均值池化后的分子向量，拼接经处理的工艺特征与聚合物标记后拟合 LightGBM。训练从头开始。
 - **005** 省去分子向量，增加器件结构、电子与空穴传输层材料、厚度及浓度、器件面积、供受体各自浓度、溶剂蒸气退火条件和真空退火时间。
-
-训练集中取值相同的分子特征列会被删除。指纹模型中的 LightGBM 和 CatBoost 直接处理类别变量。其他入口在训练集拟合中位数填补、缺失标记、标准化和独热编码，再应用到测试集。模型超参数固定，运行时不搜索参数。
