@@ -1,11 +1,11 @@
-"""007 | CDK path-8 fingerprints and Elastic Net."""
+"""007 | Morgan fingerprints and Elastic Net."""
 from opv.cli import run
 from opv.fingerprints import elastic_net
-from opv.cdk import cdk
+from opv.molecules import morgan
 
 
 def predict(split):
-    return elastic_net(split, cdk)
+    return elastic_net(split, morgan)
 
 
 if __name__ == "__main__":
