@@ -94,7 +94,7 @@ Pearson r 衡量预测值与实测值的线性相关程度。MAE 表示预测值
 
 ## 准备数据
 
-在仓库根目录新建 `data/`，放入以下两张 Excel 原表。请保留文件名和原始内容，编辑或另存后程序可能无法识别。
+在仓库根目录新建 `data/`，放入以下两张 Excel 原表。
 
 <table>
   <thead>
@@ -114,11 +114,10 @@ Pearson r 衡量预测值与实测值的线性相关程度。MAE 表示预测值
   </tbody>
 </table>
 
-也可以把原表留在原处，运行训练脚本时加上 `--data-dir "/path/to/workbooks"`，将路径换成两张表所在的目录。
 
-## 训练与复核
+## 训练
 
-以下命令在仓库根目录执行，测试环境为 Ubuntu 24.04 和 Python 3.12.3。每个脚本都从原表开始训练，无需其他模型的输出、预训练权重或额外实验数据。
+以下命令在仓库根目录执行，测试环境为 Ubuntu 24.04 和 Python 3.12.3。
 
 ### 以 002 Morgan + LightGBM 为例
 
@@ -127,10 +126,9 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python train/002_morgan_lightgbm.py
-python verify.py 002
 ```
 
-训练完成后，`outputs/002/predictions.csv` 保存测试集每条记录的编号、实测值和预测值，`outputs/002/metrics.json` 保存样本数、Pearson r 和 MAE。再次运行同一个模型会更新这两个文件。若要保留多次结果，可在训练和复核命令中用 `--output-dir` 指定相同的新目录。
+训练完成后，`outputs/002/predictions.csv` 保存测试集每条记录的编号、实测值和预测值，`outputs/002/metrics.json` 保存样本数、Pearson r 和 MAE。再次运行同一个模型会更新这两个文件。
 
 ### 运行其他模型
 
@@ -142,7 +140,6 @@ python verify.py 002
 ```bash
 python -m pip install -r requirements-chemprop.txt
 python train/001_chemprop_lightgbm.py
-python verify.py 001
 ```
 
 ### 一次运行全部模型
@@ -155,11 +152,9 @@ python verify.py 001
     for model in train/00[1-8]_*.py; do
         python "$model"
     done
-    python verify.py all
 )
 ```
 
-[verify.py](verify.py) 先确认测试样本、顺序和实测 PCE 与原实验一致，再根据逐条预测重算 Pearson r 和 MAE，并与上表及运行结果核对到小数点后两位。
 
 ## 数据划分
 
