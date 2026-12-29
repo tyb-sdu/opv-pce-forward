@@ -1,0 +1,7 @@
+id,model,train_samples,test_samples,pearson_r,mae_pce_pp
+001,LightGBM,5841,1461,0.92,1.38
+008,Lasso,5841,1461,0.83,2.10
+009,ElasticNet,5841,1461,0.84,2.08
+010,Linear Regression,5841,1461,0.86,1.88
+011,Decision Tree,5841,1461,0.87,1.73
+012,Huber,5841,1461,0.85,1.89
