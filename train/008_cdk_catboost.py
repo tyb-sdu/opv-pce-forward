@@ -1,4 +1,4 @@
-"""003 | CDK path-8 fingerprints and CatBoost."""
+"""008 | CDK path-8 fingerprints and CatBoost."""
 from opv.boost import catboost
 from opv.cli import run
 from opv.data import CATEGORICAL
@@ -14,4 +14,4 @@ def predict(split):
 
 
 if __name__ == "__main__":
-    run("003", predict)
+    run("008", predict)

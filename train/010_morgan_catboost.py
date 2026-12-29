@@ -1,4 +1,4 @@
-"""005 | Morgan fingerprints and CatBoost."""
+"""010 | Morgan fingerprints and CatBoost."""
 from opv.boost import catboost
 from opv.cli import run
 from opv.data import CATEGORICAL
@@ -14,4 +14,4 @@ def predict(split):
 
 
 if __name__ == "__main__":
-    run("005", predict)
+    run("010", predict)

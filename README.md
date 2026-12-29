@@ -25,47 +25,47 @@ Pearson r 衡量预测值与实测值的线性相关程度。MAE 表示预测值
   </tbody>
   <tbody>
     <tr>
-      <td>008</td>
+      <td>002</td>
       <td>Lasso</td>
       <td align="right">0.83</td>
       <td align="right">2.10</td>
-      <td><a href="train/chemprop_models/008_chemprop_lasso.py">008_chemprop_lasso.py</a></td>
+      <td><a href="train/chemprop_models/002_chemprop_lasso.py">002_chemprop_lasso.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>009</td>
+      <td>003</td>
       <td>ElasticNet</td>
       <td align="right">0.84</td>
       <td align="right">2.08</td>
-      <td><a href="train/chemprop_models/009_chemprop_elasticnet.py">009_chemprop_elasticnet.py</a></td>
+      <td><a href="train/chemprop_models/003_chemprop_elasticnet.py">003_chemprop_elasticnet.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>010</td>
+      <td>004</td>
       <td>Linear Regression</td>
       <td align="right">0.86</td>
       <td align="right">1.88</td>
-      <td><a href="train/chemprop_models/010_chemprop_linear_regression.py">010_chemprop_linear_regression.py</a></td>
+      <td><a href="train/chemprop_models/004_chemprop_linear_regression.py">004_chemprop_linear_regression.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>011</td>
+      <td>005</td>
       <td>Decision Tree</td>
       <td align="right">0.87</td>
       <td align="right">1.73</td>
-      <td><a href="train/chemprop_models/011_chemprop_decision_tree.py">011_chemprop_decision_tree.py</a></td>
+      <td><a href="train/chemprop_models/005_chemprop_decision_tree.py">005_chemprop_decision_tree.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>012</td>
+      <td>006</td>
       <td>Huber 回归</td>
       <td align="right">0.85</td>
       <td align="right">1.89</td>
-      <td><a href="train/chemprop_models/012_chemprop_huber.py">012_chemprop_huber.py</a></td>
+      <td><a href="train/chemprop_models/006_chemprop_huber.py">006_chemprop_huber.py</a></td>
     </tr>
   </tbody>
 </table>
@@ -80,62 +80,62 @@ Huber 回归在第 300 次迭代时仍未收敛，表中列出的是该次迭代
   </thead>
   <tbody>
     <tr>
-      <td>002</td>
+      <td>007</td>
       <td>Morgan</td>
       <td>LightGBM</td>
       <td align="right">0.90</td>
       <td align="right">1.62</td>
-      <td><a href="train/002_morgan_lightgbm.py">002_morgan_lightgbm.py</a></td>
+      <td><a href="train/007_morgan_lightgbm.py">007_morgan_lightgbm.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>003</td>
+      <td>008</td>
       <td>CDK 路径指纹</td>
       <td>CatBoost</td>
       <td align="right">0.89</td>
       <td align="right">1.69</td>
-      <td><a href="train/003_cdk_catboost.py">003_cdk_catboost.py</a></td>
+      <td><a href="train/008_cdk_catboost.py">008_cdk_catboost.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>004</td>
+      <td>009</td>
       <td>Morgan</td>
       <td>GBRT</td>
       <td align="right">0.88</td>
       <td align="right">1.79</td>
-      <td><a href="train/004_morgan_gbrt.py">004_morgan_gbrt.py</a></td>
+      <td><a href="train/009_morgan_gbrt.py">009_morgan_gbrt.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>005</td>
+      <td>010</td>
       <td>Morgan</td>
       <td>CatBoost</td>
       <td align="right">0.87</td>
       <td align="right">1.86</td>
-      <td><a href="train/005_morgan_catboost.py">005_morgan_catboost.py</a></td>
+      <td><a href="train/010_morgan_catboost.py">010_morgan_catboost.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>006</td>
+      <td>011</td>
       <td>CDK 路径指纹</td>
       <td>Elastic Net</td>
       <td align="right">0.85</td>
       <td align="right">2.01</td>
-      <td><a href="train/006_cdk_elasticnet.py">006_cdk_elasticnet.py</a></td>
+      <td><a href="train/011_cdk_elasticnet.py">011_cdk_elasticnet.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <td>007</td>
+      <td>012</td>
       <td>Morgan</td>
       <td>Elastic Net</td>
       <td align="right">0.82</td>
       <td align="right">2.23</td>
-      <td><a href="train/007_morgan_elasticnet.py">007_morgan_elasticnet.py</a></td>
+      <td><a href="train/012_morgan_elasticnet.py">012_morgan_elasticnet.py</a></td>
     </tr>
   </tbody>
 </table>
@@ -176,31 +176,31 @@ python -m pip install -r requirements.txt
 
 ### 运行 Chemprop 模型
 
-安装 [Chemprop 依赖](requirements-chemprop.txt) 后，运行所选模型的脚本。以下以 008 Lasso 为例。
+安装 [Chemprop 依赖](requirements-chemprop.txt) 后，运行所选模型的脚本。以下以 002 Lasso 为例。
 
 ```bash
 python -m pip install -r requirements-chemprop.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=3
-python train/chemprop_models/008_chemprop_lasso.py
+python train/chemprop_models/002_chemprop_lasso.py
 ```
 
-运行 001 或 009–012 时，将最后一行的脚本名换成 [Chemprop 结果表](#chemprop) 中对应的文件名。测试环境使用 Chemprop 2.3.1、PyTorch 2.9.1 和 CUDA 12.8。使用 CPU 时，在命令末尾加上 `--device cpu`。
+运行其他 Chemprop 模型时，将最后一行的脚本名换成 [Chemprop 结果表](#chemprop) 中对应的文件名。测试环境使用 Chemprop 2.3.1、PyTorch 2.9.1 和 CUDA 12.8。使用 CPU 时，在命令末尾加上 `--device cpu`。
 
 ### 运行 Morgan 模型
 
-002、004、005 和 007 使用基础环境即可运行。以下以 002 LightGBM 为例。
+007、009、010 和 012 使用基础环境即可运行。以下以 007 LightGBM 为例。
 
 ```bash
-python train/002_morgan_lightgbm.py
+python train/007_morgan_lightgbm.py
 ```
 
 ### 运行 CDK 模型
 
-003 和 006 需要 Java 17。可用 `java -version` 检查，或将 `OPV_JAVA_HOME` 指向 Java 17 的安装目录。首次运行会从 Maven Central 下载 [Java 依赖](train/opv/cdk_checksums.txt)。指纹在运行脚本的机器上计算，原表和 SMILES 不会上传。
+008 和 011 需要 Java 17。可用 `java -version` 检查，或将 `OPV_JAVA_HOME` 指向 Java 17 的安装目录。首次运行会从 Maven Central 下载 [Java 依赖](train/opv/cdk_checksums.txt)。指纹在运行脚本的机器上计算，原表和 SMILES 不会上传。
 
 ```bash
-python train/003_cdk_catboost.py
-python train/006_cdk_elasticnet.py
+python train/008_cdk_catboost.py
+python train/011_cdk_elasticnet.py
 ```
 
 ### 一次运行全部模型
@@ -218,7 +218,7 @@ python train/006_cdk_elasticnet.py
 
 ### 查看结果
 
-每个模型的输出按编号分别保存。以 008 Lasso 为例，`outputs/008/metrics.json` 记录样本数、Pearson r 和 MAE，`outputs/008/predictions.csv` 记录每个测试样本的编号、实测值和预测值。再次运行同一模型会更新这两个文件。
+每个模型的输出按编号分别保存。以 002 Lasso 为例，`outputs/002/metrics.json` 记录样本数、Pearson r 和 MAE，`outputs/002/predictions.csv` 记录每个测试样本的编号、实测值和预测值。再次运行同一模型会更新这两个文件。
 
 ## 数据划分
 

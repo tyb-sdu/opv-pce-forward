@@ -1,21 +1,20 @@
-"""009 | Chemprop and ElasticNet."""
-from sklearn.linear_model import ElasticNet
+"""006 | Chemprop and HuberRegressor."""
+from sklearn.linear_model import HuberRegressor
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from _features import features
 from opv.cli import run
-from opv.data import SEED
 
 
 def predict(split, device):
     train, test = features(split, device)
     model = make_pipeline(
         StandardScaler(),
-        ElasticNet(alpha=0.01, l1_ratio=0.5, max_iter=10000, random_state=SEED),
+        HuberRegressor(epsilon=1.35, alpha=0.0001, max_iter=300),
     )
     return model.fit(train, split.y_train).predict(test)
 
 
 if __name__ == "__main__":
-    run("009", predict, chemprop=True)
+    run("006", predict, chemprop=True)

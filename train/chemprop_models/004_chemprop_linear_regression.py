@@ -1,4 +1,4 @@
-"""010 | Chemprop and LinearRegression."""
+"""004 | Chemprop and LinearRegression."""
 from sklearn.linear_model import LinearRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
@@ -17,4 +17,4 @@ def predict(split, device):
 
 
 if __name__ == "__main__":
-    run("010", predict, chemprop=True)
+    run("004", predict, chemprop=True)

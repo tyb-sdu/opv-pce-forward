@@ -1,4 +1,4 @@
-"""002 | Morgan fingerprints and LightGBM with native categorical features."""
+"""007 | Morgan fingerprints and LightGBM with native categorical features."""
 from opv.boost import lightgbm
 from opv.cli import run
 from opv.data import CATEGORICAL
@@ -14,4 +14,4 @@ def predict(split):
 
 
 if __name__ == "__main__":
-    run("002", predict)
+    run("007", predict)

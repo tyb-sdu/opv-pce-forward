@@ -1,4 +1,4 @@
-"""008 | Chemprop and Lasso."""
+"""002 | Chemprop and Lasso."""
 from sklearn.linear_model import Lasso
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
@@ -18,4 +18,4 @@ def predict(split, device):
 
 
 if __name__ == "__main__":
-    run("008", predict, chemprop=True)
+    run("002", predict, chemprop=True)
