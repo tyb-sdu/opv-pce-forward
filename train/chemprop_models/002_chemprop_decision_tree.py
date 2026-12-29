@@ -1,4 +1,4 @@
-"""005 | Chemprop and decision tree regression."""
+"""002 | Chemprop and decision tree regression."""
 from sklearn.tree import DecisionTreeRegressor
 
 from _features import features
@@ -13,4 +13,4 @@ def predict(split, device):
 
 
 if __name__ == "__main__":
-    run("005", predict, chemprop=True)
+    run("002", predict, chemprop=True)

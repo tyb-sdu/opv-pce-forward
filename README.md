@@ -26,46 +26,46 @@ Pearson r 衡量预测值与实测值的线性相关程度。MAE 表示预测值
   <tbody>
     <tr>
       <td>002</td>
-      <td>Lasso</td>
-      <td align="right">0.83</td>
-      <td align="right">2.10</td>
-      <td><a href="train/chemprop_models/002_chemprop_lasso.py">002_chemprop_lasso.py</a></td>
+      <td>Decision Tree</td>
+      <td align="right">0.87</td>
+      <td align="right">1.73</td>
+      <td><a href="train/chemprop_models/002_chemprop_decision_tree.py">002_chemprop_decision_tree.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td>003</td>
-      <td>ElasticNet</td>
-      <td align="right">0.84</td>
-      <td align="right">2.08</td>
-      <td><a href="train/chemprop_models/003_chemprop_elasticnet.py">003_chemprop_elasticnet.py</a></td>
+      <td>Linear Regression</td>
+      <td align="right">0.86</td>
+      <td align="right">1.88</td>
+      <td><a href="train/chemprop_models/003_chemprop_linear_regression.py">003_chemprop_linear_regression.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td>004</td>
-      <td>Linear Regression</td>
-      <td align="right">0.86</td>
-      <td align="right">1.88</td>
-      <td><a href="train/chemprop_models/004_chemprop_linear_regression.py">004_chemprop_linear_regression.py</a></td>
+      <td>Huber 回归</td>
+      <td align="right">0.85</td>
+      <td align="right">1.89</td>
+      <td><a href="train/chemprop_models/004_chemprop_huber.py">004_chemprop_huber.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td>005</td>
-      <td>Decision Tree</td>
-      <td align="right">0.87</td>
-      <td align="right">1.73</td>
-      <td><a href="train/chemprop_models/005_chemprop_decision_tree.py">005_chemprop_decision_tree.py</a></td>
+      <td>ElasticNet</td>
+      <td align="right">0.84</td>
+      <td align="right">2.08</td>
+      <td><a href="train/chemprop_models/005_chemprop_elasticnet.py">005_chemprop_elasticnet.py</a></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td>006</td>
-      <td>Huber 回归</td>
-      <td align="right">0.85</td>
-      <td align="right">1.89</td>
-      <td><a href="train/chemprop_models/006_chemprop_huber.py">006_chemprop_huber.py</a></td>
+      <td>Lasso</td>
+      <td align="right">0.83</td>
+      <td align="right">2.10</td>
+      <td><a href="train/chemprop_models/006_chemprop_lasso.py">006_chemprop_lasso.py</a></td>
     </tr>
   </tbody>
 </table>
@@ -176,12 +176,12 @@ python -m pip install -r requirements.txt
 
 ### 运行 Chemprop 模型
 
-安装 [Chemprop 依赖](requirements-chemprop.txt) 后，运行所选模型的脚本。以下以 002 Lasso 为例。
+安装 [Chemprop 依赖](requirements-chemprop.txt) 后，运行所选模型的脚本。以下以 006 Lasso 为例。
 
 ```bash
 python -m pip install -r requirements-chemprop.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=3
-python train/chemprop_models/002_chemprop_lasso.py
+python train/chemprop_models/006_chemprop_lasso.py
 ```
 
 运行其他 Chemprop 模型时，将最后一行的脚本名换成 [Chemprop 结果表](#chemprop) 中对应的文件名。测试环境使用 Chemprop 2.3.1、PyTorch 2.9.1 和 CUDA 12.8。使用 CPU 时，在命令末尾加上 `--device cpu`。
@@ -218,7 +218,7 @@ python train/011_cdk_elasticnet.py
 
 ### 查看结果
 
-每个模型的输出按编号分别保存。以 002 Lasso 为例，`outputs/002/metrics.json` 记录样本数、Pearson r 和 MAE，`outputs/002/predictions.csv` 记录每个测试样本的编号、实测值和预测值。再次运行同一模型会更新这两个文件。
+每个模型的输出按编号分别保存。以 006 Lasso 为例，`outputs/006/metrics.json` 记录样本数、Pearson r 和 MAE，`outputs/006/predictions.csv` 记录每个测试样本的编号、实测值和预测值。再次运行同一模型会更新这两个文件。
 
 ## 数据划分
 

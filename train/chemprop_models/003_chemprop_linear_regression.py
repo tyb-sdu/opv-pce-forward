@@ -1,21 +1,20 @@
-"""002 | Chemprop and Lasso."""
-from sklearn.linear_model import Lasso
+"""003 | Chemprop and LinearRegression."""
+from sklearn.linear_model import LinearRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from _features import features
 from opv.cli import run
-from opv.data import SEED
 
 
 def predict(split, device):
     train, test = features(split, device)
     model = make_pipeline(
         StandardScaler(),
-        Lasso(alpha=0.01, max_iter=10000, random_state=SEED),
+        LinearRegression(),
     )
     return model.fit(train, split.y_train).predict(test)
 
 
 if __name__ == "__main__":
-    run("002", predict, chemprop=True)
+    run("003", predict, chemprop=True)
